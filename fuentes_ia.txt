@@ -20,13 +20,13 @@ OpenAI | https://openai.com/news/rss.xml | oficial
 Google DeepMind | https://deepmind.google/blog/rss.xml | oficial
 Google IA | https://blog.google/technology/ai/rss/ | oficial
 Hugging Face | https://huggingface.co/blog/feed.xml | oficial
-Microsoft IA | https://blogs.microsoft.com/ai/feed/ | oficial
+Microsoft IA | https://news.google.com/rss/search?q=site:blogs.microsoft.com+AI+when:2d&hl=en-US&gl=US&ceid=US:en | oficial
 NVIDIA | https://blogs.nvidia.com/feed/ | filtrar
 
 # --- Medios especializados en IA (en inglés) ---
 TechCrunch IA | https://techcrunch.com/category/artificial-intelligence/feed/ | todo
 The Verge IA | https://www.theverge.com/rss/ai-artificial-intelligence/index.xml | todo
-VentureBeat IA | https://venturebeat.com/category/ai/feed/ | todo
+VentureBeat IA | https://news.google.com/rss/search?q=site:venturebeat.com+AI+when:2d&hl=en-US&gl=US&ceid=US:en | todo
 MIT Technology Review IA | https://www.technologyreview.com/topic/artificial-intelligence/feed | todo
 Ars Technica IA | https://arstechnica.com/ai/feed/ | todo
 Wired IA | https://www.wired.com/feed/tag/ai/latest/rss | todo
