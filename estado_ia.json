@@ -1,0 +1,768 @@
+{
+  "alertados": [
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUDFjSVMyZlBQdmhPeE5sRFhfTm1rcUNxd3dZS1hHNjRFR0tIaExIS2huVzdNZzNidGxpV0VyeGhIRy14ckxBRzJ3ZkVma3pOSW51ZHgzazlSNklaNVQybXUybm9RUlpGSS1Oa3UxdzBDd2NtZTI0Wk1iaFBhUjNrVHp0YzFJZUZMNmtNallGVGlHMFlaRXBRY2NNa3M?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxObTAxbXFiZ1ByRE9lMnE4NFpEaXFUdlktWnVRVUdVWmVlbU00TzdCSUkwTTdLeUszeFRyaVpCbzgxMERqME9QeFE3WkZVUklnUU1KNTlCd012RFUyUWthcktjbmFjWmhGRkJoSWlsSnBOdURfS1pRV0ZqRzJOa2VUdngzQlZkQ1paOHlzajRtSmRjTW5lVzY2MDQ4Q3o2VUdYd0JzVFFZQV9wd0U3cXc?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQmF5RGYyWXcxVUlrNTg5N21SMU5uNTVSdVhPdUhBR0ltV3NLWUVyWXlscjJtcW5USEJWRmFkcmdUMFdfRTRGSklTdjR2M3FsUnBDNHR1d0hSTFp5SHBVN0J6LVhlN2tUVnlLWkhzR3B5UUdlUm51aWV0cnJJWWVmUTh2bmxPdjg1QXRYbFZ2VmFZcm9iU0hiOVFn?oc=5",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb3NDekgzZGV5RHI5VnlsbXIyd2ZFQVJ5a2s4M1E0bmJBX1FUU3dFcy0wajNEajBEdFh4dFhXUUdOanBMVG12LXJOMUVKb0cxM0Q2WlJGeDZCTG8yS2E0djlzZHJJWlVGN05GYVN2TUMwbmVjb2Vud05ldklrQnp1TXBMalhoRU9KNzhxWHJESnc0U1M5VDBybXdYM1QzU18xS2ZKMWY2Y2ZKZFFBaWRXRWRpUDQ4eTFibjkyRnBIMEkyRkJWWDVZb1VVZzJMZUMxaDNYRzhnRG1CVFlzaDhEX1l3bG9XQ1RzZ2dQTWhLMlcwUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN3JyRHhaMUFJSFA2V0hDeWhKUEZQSjlFdHgyalZBblNtd3FUb0Z2bEVoWldBVEREaHJSUkNXeUhDS01SODJMTkhrTS1mODczNVRNMmY5X0hfS2JjU3VIdlo0RHJGNWpITVNLT2w5Q0J0Rm5IWldSTGhuQkNKb1diZXJqQnRWNW9zM2JhNjZCNThyMU5tNUpZVHQwcmJfZzhpbGprcA?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1c0VJYVZwRW5ZWHV2b3FxNVpxVTlkaHhoWERvWVRqcTlqNlFlVEJXOGZwRmZpSmhBamo1ZWZ1Q0VnS0dJVHJFc1dwajZMWnZHSjRhbDBueFJScXZrMndHSUVabEVfQWVkYVdmSXZfdEhoN21SMGhMYlpfdw?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeGl0d3NUdkNzU3dLUERXLUk0V0lzMzB2SGZzRnBraXpiYTB5VDNMd3RWRVhhMFpWX0VJR3hFcTJ5ckgxMi04d3lfR050dzlfU09pLUU5Q3R6ekVWSlNnMFVXMlRNbVJid3dkQjNRM0xpU2k2T1pBT2R4WUppeUpqT0ZoR0VnR3lBLURjVjg1UG1ZVm5XVGRYakFVcmc1eE0yTjRfa3AxLUxfd1FWamhVY29PSGhyTWZqV0NaNXJR?oc=5",
+    "https://news.google.com/rss/articles/CBMilgJBVV95cUxORHRON2gyNm84VjFRRjJ4aGVfTlZiTFVtQUdCc3JVQk96bko3MHd5Qk43UHRGdDhmSThQLUwybEo3bnVMUUdneHplRkZHbjRUcDhPbldHMDJ5My1tUDBWbEk4Q05Ud3RBVjY1QWpDd0RBanRRYzRxOVZIaHNEVHc1dXlUZ25fd3pHOXpGdzFKUVU1RlVjSGJ5MjVMN3VKUmV5TDBuaUQxQU5DVS1CN2V6WjNHa2VCUE4yYUJ0M2t1S01OdlpiYkN2WmpJOFpKaGktTldKQWhFbTJjNnlEN0k1N1doYjZyNnEwVTNYSkw3WVpRR081a2xObWYxX2dpNXhvaEM1WXVrY3JtSV9heFU4a1dkel9yQQ?oc=5",
+    "https://devnull.land/amd-specific-llama-cpp",
+    "https://news.google.com/rss/articles/CBMiugJBVV95cUxQaGVFM3VYbnFXRHNESXhENktHd3QyanNHUDN5bDA3NHVHZW1NaEcxWUJuZm9LRXBVb3ZkbEhMdGtVb3hUc20yU0pPRFQ3cFdpZTFVdVZYdVJFN0tXbVVXVEhpejBaVDBLZEpNTG9hRnhxUl9SU2JxekJCOEtQMVBIbW9UMHhjWTgtd0ROcTg4YUVfSFR1Q1ZpaWFZM2xnUXFlaENJQnFBOFZQYW9rV1V3NDd1SU95UjdaNU5ULURvc3MxM29UQXJjekJRR1lrODhwMEtoMmJ1Tl9YZG81R1RxTlVLREREVXBiS1hIcVlITmt1MEdwaF83ZTNHNklFV2hnVHFONDVwQVZZVmNXX0ZFMlhMVnc4R1BhcTBTSDM0T19wMmhZRVNNRHZ3Ykl1OGI5UWh0Q2lnTm5CUQ?oc=5",
+    "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVhGY0FFV0VlZF9RZkppTHFZLTJRZ25HSWFZSnZ1Q3g4VnY1aVhPQjR6QllOOG5xTktMd015SW9hMS1pS25oNUdLZDBBTklCWTlteF94QTJPNVBXV0pnMFoyUEY4LWlBdkY0RVoyMVppd0gxQ3hOd1BCN2d4N01nUTNSNHNJdC1ZYl9VLVZlZDM0bDJ1UERtZTJDcUhFaU1VRWFabnc3MVZjb29O?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWXotWmhsTEN6dnZfVklNTTZvQmllWGxYRlJzdC1pUnI2RV91OVdnN0JGOXFLY2tTT0ZKYnVSYTNrdG8tcGtrVVFCOGV3LWpSR2dDZkFkMEpWM0hJekJoS3NuVEJ1QUx3ZllsMmFndkpEZV85Um0yakJCd1NFTDlpZzFPVzFRZXZSd0x5d29iQkZ5akxJb0pxeDlaVDZmWjRnYzlfRlVYTkpWdXlkVXRtMUpNYWtaZkszZWRNU1J6STFLM1NwMUtwZUp5WHdVWmc?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0JIek9HNmxZSnBPLXg3TlU3UnRLdDd4YkIwNEljY082N01nZW1fMy1RaGRma3hfQ2YzamFDb2QwclVaU2E3VXBPSWVOaHk5WnRqdFpFcFBqUkdDd0F4UjlMczdDY3B4TnRCZHh3NzkwUWlSdkg1aURwWXFzM1d6T1BGczZSal9LSEpGZjBTVV9LeHRvWGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWjI4X050Tjh3ZFdUZUxoSXVWMlNTUTlITVI5enZKRmYtNlNFV3VyQ0pGMjM0WVRZdmNmdjFFQk0zRGNVWk9rdGE5cUcxbVlaUHlfSUZYZjd0Vk5McF9ibTNmNkdCQ2p2T1lsYnNtanZ5a3pWMU52REhURDNmamViRXdvT0c2RmRuVmFmamgzQ3gwU2xfLVk5VEVmTG1ta09IOXZ2LVBKQkZ5bGFac3RUTkl3Wnl1ejFHdm56cXlFeDhsYXJSODlIZDBlRQ?oc=5",
+    "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUFd2c040SmMwUUVBaTRZM3N4d0FkbDFtYzFQVkJWbVM1RnNTUDVKelBmLXRIcXBQSlNFc09qS3RRVkZNWWlTMl9SRllHZTY3S3hYdU80NmpfTmFqblJISmFrUTJDcUJTZXJ0dUZwem92R1FDVlRSRk5NU3RLQ25ycnNzQmtVbF93aXpqMnN4dzBsX2Q0cnlYM1FlWjhKZ25KR09TODdCbGV3d0Q4dm1OdDQ5VVUtalN5TEtQSTUwUXRIbTZfOFJfQWJB?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSG14azVOSXJFWXBGemVCbVJNQlAzZ2djTjFxdUMteUI1OE9VYWxxLWFMd3JJRnpHZmwxblphSG1pM2tEUThqb2NWbGdTY0w2aVdEaG5Qb2UzdF9qRDFpSGhYZVhFZ09EdGtTb2tHT2ZoRGdkUUxQVm54N2NmbE9sel8yWE04XzFOMlZqOTZPcThOODhxNFYwVEp0ckFnTi0zOExhUDVzcW9zcm9EWVg2LVBiZ2QxdThGdmgyVENkWTF2UQ?oc=5",
+    "https://www.xataka.com/magnet/hay-nombre-que-alemania-no-ha-querido-pronunciar-81-anos-que-unos-padres-han-llamado-asi-a-su-hija-han-resucitado-a-hitler",
+    "https://www.xataka.com/robotica-e-ia/hace-ano-instale-openclaw-he-matado-agentes-que-tamagotchis-sigo-convencido-que-cambio-ia",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYTVhWmhTMHdiX2RQcVUyWHlsODJSN1J6dXByeVlPVm54V3o2U3kyTWdTS1dNRm5QWVRKZDc1aFVpcFZrLTJOVm15c0djSlNNRXRFWkVlQ2hGWHpzZFU4RlIyRUI1V25oX2NTVi0ycnF4c1hhb21waDh2VmdUU3ZFcFBtVmQzdHNFNFdiNml2czNrTzJ2QlUwNVh1Mjc?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV0syMjBkaGlGZTYzUi1GemFONlZnVURkX291T3NRdXRWejVJVWx3OG15R2t1cUtyeGdHTExZLVYzQ19jcTViUTZtaUJCdkZhVjJYekRkaHM4Wk93Y2pWMzQ5VmFFNkMxUHVTU1ZjeVdxOUFxVW55OEIxQkxYR2w5MEU2UVU3TTg3NEEwc19BcHNOU0d2d2NhMERuQmRjRzU3QXdwSm92bEFoUEVJZnFrWVcteFZmZndnQTFvSnpEN3ZMcm5QclZqTVdIRC1KNjljTVE?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zeUhsWXhqbTVDdTFGZjIwWG5ORVVNa3AySlRUdzk0VnJIamJiT0ZYUXFXNFp4dkpseS0wd0Q2am9IYkVkQ25OZUtZSU1CTGFkVjA3Y1RsSmtHVmV0Z0pETEUza2pOS3VuSlo3VENKZkM?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTTZQYmR2eU1HNDB2UXZDZC1xNk9qSmNPa1F5N3pCV1hUU2FheXFUcDh4MnpNdUpBZjF6VG5wZGtkZWhUZ1VQbWZLM21lQVExek5HUXJTZmtWNFNsUDZ6Z2tISk9tVGNuZEMxcmk1NGJPY19BNWVMMXZfZXpMbk9KdmxPNUk2QmZDSDJXak1VM0JtNlRlVHhsYmk3RjVYVmpKVDdHSndXQTZtdzhBQlNhZlFHZTJTcndiWTlZZ056cGFvUG5BVGQwZjI5emlJUzJCejFB?oc=5",
+    "https://www.xataka.com/investigacion/anthropic-openai-plantean-nuevas-vias-para-resolver-problema-matematico-que-pondria-jaque-seguridad-informatica-p-np",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGFXaDVydkJlVWxsblZJR3NxOElQQU5yY2gxa2dlUFJuUmotUG84ZWRrU01FQUhHaXNpWVVvdktzeXh1VV9nTVo5WjJQYVgyaFo4bXZwRWkxZFIybEp0UFNrUnFvbDIwbzNJT1FKUXA2ek91MTVheTVMeDFvNUl1MGl0QjNMNUVpalV4MHE1NWFGWXU1YUU1Q0NHQWs0eXYyczdyekIyVVo0cC13WGNDZWpIU25hVC1WSHdSR3RuRkhtS0xoZVBzMnVmbVM5OWh3cFE4?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kYXVCZ2lZUnlJS19tZWFfbVA1dld4czZMVVl2Xy0xVUlKaW1uQkNIWUt3ejJtMFVGV1puM3FHM2R4dmhfVFl4UFR4VXdZTjFjMHdlZG41SVZDZm9DZ3hQZ1lLOUhxWktEci1GaU5zMXNaT0VRTGFJX01pWXo?oc=5",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUm1Pb1BxWUd1dHFpMFBzWVR1SThrdjQxLXJaczhkRDNSY2hlRUtHWWkwR0lreUlNaTg1eF91MjlwSll1eWM3ZXZPUmluZFJFZ3lkWHc0UHlJT3g0NzZtVlJHbE5JSGtfbktTYXZFUFd0emFBMVdIMjk4OFdmQWdnWDBlajU2NXhQaDhtM3pELUg1eGxIYWxSUEV3NWp3QklMS0k4cEhiaWctR0xzVDRMUzFGTTZ5WTd4RFlXeXlFMlNqbWZsWF9lS3dYenRaRFJrc2J2aUxUdUNBX2RjTVpIMTFEQmtab1k?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdGtMMTM4bDg3T2dUeGprQ2plUzdtd0x4Xy1zWXRTWlowVVJpd0Z5VFphZTJ0VExwam9RdnFNeXJRY2xWTy1kcGxVR2dnaG9TNG5LdjRLb09RazFyRTRnWS1WbldiOTI2V0dvNTFTeTJjc0RqdVJfY1ZheFNCRkctaVNSZE1fWTJSWmtIUjJ5WHhOWTJzaW1Ga0x1eC1OSFE?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFNYN21fTE9wTk80YmxDNU96RlIzdnluRmtKMklDMVAxX1dEa1hGQzBNd1g2QUpBVUdLYVFLeVltUHR2b0MzSzJNMS1LX1VCU29NWm10TWQ0cTVncXdPbU5HLTZrVk9fODh0WDZkanl0UllHRW4zaFhsYU13bGl6WklFYTRjSEVTVjJsVnItTHZQWU5ST3AxVjItR3pTZG8tUW5WTjJLOEMtRXVkZDRRRWFDT0F6X0k?oc=5",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRlBuOW95OUZ6aFhVWHUxR0NjcVlyS0wxYU5TelRPSXAtS3J4Y1A1aEN4M1BWZFJtRGNNVzNVZ0NTUldGTE1TbXVsWjB4ZVF3blNFMlphNUVXdmZoTFlCX2p1ZGRhUXJFdTl3RU1vaTFlX2dMMjBTQVNjMFhGcFF0aENKQmgxaFNWVWQyU0dPcDVmdmFpdXRRZ2FfeUJfRjlZWjVaUmw1U1FYZ0o2c0UtUE01ZlJKOXgwU2NQX3JTTnVEQjVEeXVoY3llTDFhSXB5N09NVVJ1eGN1bUwxWnY4QnJGa3VBMWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVVg1T1pHMVE4WmlaaHR3M0tUd0dxbUpvOXlIZDdZVkpubkVVSGhxX2JRcVJuVmRzd0YwVGZuSFYxZTRJQ0hlcEV4MEJWdW9tTDhySzAzYXBnRmwyMjQ2VDJya3VPWHAwakJmbEFxZ0N4QWN1c3hyZ3U4TUdiQ1hDQlN3TE5yX3BfZlV1NFY0WEhCMGYtMGR3bTVlSENzRVhMZ2l0NDhrNDlDWG93VW1WVG5QNGs2b2hx?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaWk0VWFfRnFpYlY3Z0FYRXpEaWI1b1BaMmdSU2tqZG1mYVFBaWE4S0ktR2drWml3ME91RC1YRUt5S09kWFZJRVVrem9Ybk9paWszblE3RnNEbVpraDlHTkcwNmVNLWtNVUNaS3FVV0RSTUhNZkFGcEVVUWhKdF9Mc3RoMnUxVmJROVNKMlRlMDY3SVNT?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV3Qxb0R3X0EydVhiOG9yX1ZCczV1eVBZaGdvYVlFWGdTNjBNS3dEYjI1dzZOS2lMQW1tTEZDc1h5cFNtWTFHcUFnSWxzcFJIcDNvLVdNOEZzQnRhNnNlYi1xMFJFUUI5Z3Z0b2xVTHB2NXBlV2RoUGpIVDJQbzZtNQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTWtxZENhT2MxRUFnNFV5OUwzRHY0Zi1vdWtTcUFuMDhLMHg2dlFybm9sMFFnZ3hUS2szdlJEUDRLQzBuQmgzb1BBaE1mcU1sLTczQ1BjSmJTeVBONE8ycHUyb1FocVdqQVMzeU5ZSEhBZGQyOHpvbnZ4Y0dnZHI3bUhzM2dBdUhEWFhWY1c5S19ENkNmOHBhbGxPd2MyampkZzJXRmhPZjRtTzA4emlienBQT0I?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY3loSHV1bHNfajUwODFVX0RpNnNfQi1BTXRhRlBqM1V5Q2I4NzZFNTAxSnpFLUdzelJwWkR2VVhvSENfSGM3NkFMLWQ1YngyMGdZTDVJejVDV1RYMmRCV0JTNGYtbldOQUFxVjhGSUdER0E2c2NyRW1iYlhOeTFGMDRvUEVPRlc1bmZDTG9WNzVSclowZ1E0WGdhTm9TdXBHZkNOdnhyeW5pQm5kQUFnRHFoVERTMnM?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPem5ubHpwVHJVVkx2MzJkMXpfR2VLbnQ2dFl5blBseDh5ekVrcjNwZmxsNzZDaE9MdngwUXgwRkZUajM0OUdQN2R2YXJNOWJwR0FTNkJrMWV5V1FBaDRfRW1CdDc2Q3ZiR1VlSU1LaERUS3Rta0lPejdHc0lsd29PMTEwN1MtNUFBZm9lQXNqWWJibU1maE5JbHJvQnFzQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR1VnZDc3SG93b1BpY2lwSDRxeGM2WkRmVXFtU25wRU9pLVk2Y1lGeVlfLXd3bHU0aU5VRVRZWmM4QkJKQ0FBcXNCMGJrZDdhSlpyTVVlZUo2cHBDVVNiZTRBdDhnempfc0VFMTZDclhuOTdSV3BQV2o1U2Y0VGpfZjdhcExJQ0FfSmcyNDQ1bHFaVjY0YVJ1bklVODZNREJlbmhtWWg5M2JFdV82SHFLZjd5ZHMtYTBKMmtfQU14MHp5dG0xcFZ4aFpIU3RiUjg?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxONC1SMnl3d0s4QTNhMHlLWTdic0RZUXpXcGZfeDNBMFR4clZZU3Q1Nko3d3hCb2lLdmJycXAwYzlIb2VMcUkzRkoyQWdoVHRYR1ZXZWJieFVVcHRKdWVPOTFnWFpuMlgxc25TMUF6ck1JaWFzREM2YVBTRXBqVHNqZEU5WjJsSjBoLVdRLUNtTG1yYWc5YTA4emJFWmo1RDlEdGE0?oc=5",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMmpFZUNudkVlYUlreHZmQ2gzVnNMZXFIWlRyY3gtUmRma2MxN0RWZW5VOE1nUTNmYzNEbThON0QtTE10WHFERVJaS3ZOVUhzX2lTSGVlY3BadF9oQkVDbVFqZzM4OXkxSklGdWtGZktrbV8wcElfY3N0SkY0RU5Sbm1sYVdkSktIY1otajM3NnpaU21tOEctWGo1SGVQY2IzdC1CZGFQSHdZQjliYzA2QU5oNzdjZzY4Zjg0Z3piU3BCanBaNWlsb3laU3JoNmZDcVktX21fOEhSSVZnWkZn?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qeFZ5Z2g0dHlNNVJ4THhNOXo1SzhSZGhRdmMzejNVdERLSDhCZUZIczBtNXl3R05VWGN2ZktqNUhEQWJybXY0MXJwcGZkUnotQndGM3VwcUJxUVJlaDlIcGZyd1FIeFRFTFZCZWlWckJ5SHc?oc=5",
+    "https://www.xataka.com/investigacion/llevamos-decadas-tratando-unir-relatividad-fisica-cuantica-investigador-openai-dice-que-ha-conseguido-parcialmente",
+    "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOdzN5VHhjNWMtcFNrNVMySGUxMkl5SGdJZ3BUWlNXUUVPSWZwZHF1V2VVWnFSTEpmOWR1eW4xdWpwNThHSFZIRnF2eUp4dURtMFlwZUhJNmpQZmc2Y1RQZmQtdGFMczkwMTBWRWJNMnVkMkExMjRZSFFqZlhKNHVnMlN2T3U3aUF5aFh0c0dWUDRMOUVScWI3MjhXaTFveDcwUE02YV9aS0IwTDZ2cFlQZEJrS0VQVlRhRkVKOEQ2Ni16U3ZtSjhkVWRYNUpUSUxyTnY2aEo4ZUQyTzVwdU42S2hReldqbGVrd3hjVlU5NDdNY2t5TWUyS1hCVWtDMUhDbDRZZUJfbUs4TVF2bC1DaU1DdGZrNnpka3Y4U3M2RVVUSW9yWkVsbVNPMDVRUVB6UjdYZ3BEZ2PSAcYCQVVfeXFMTm9FdnVSTk40S0JXUHA2bTZHYlRxTW5RRzQwZTl1UFM4YlRxeFB4TWJyVHJ2dC12bTlHZ0xWbmxteXNIQlZKMTlmd1VvaDZYOU9JNmJQWXFXNjJSb3hDQnp4TjFlajktNlQwWk5JaVNIbE44bmNGYnpURDRTSHpVTFZ4MDdITlFRZ0ZSVUp6VEIwb0J1OW1MY0h4UElNSkFIbHlzcU0yQVg5MUgtRExaTkMyT2FhTUZDdFozeDdpUDA4NVZWakRBUjlSMVBsN0hlYm90ZWo2MmR1bDlCalNjT28wWmQ4c09Za29aRTdtckJOdDZ1Uk1haHluVzRpcjRtWF9fSG1Fb0tmc2tFaUVDQm1XM0xEY1hlQzlzdWxER3Nzb1hwREpLa05UYkgzMlVSZFZvc0JPMFd0M3d6M0pxNW0wSnZla0E?oc=5",
+    "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMXFxLWtaQS1kdlluVmVoUS1RazkyX3pENkpaeS1wWHBYeGJZQlRFZFFkc014OGlKbW1FRjZkakpZVGY0VU1UdEpZcUhkcFc5VzlnZkMtYTZfdHFKWlluZkNRZDJjNExQYVcwUjNlUGZEaFhQZElISzhDRzlkZWhYZWdWMGJmZzRYNmVMdlk2R1pWQk93STQ4aWFIZloxQzdWU0J5SmRkQzVlUXMtZlJFSndmMzgydl81Y1JVbVlWZVU4X1ZOMmJrR1JXYUk0N2F0X1HSAdcBQVVfeXFMTThjSVVDQ3d1ZTdNTFdEQnZCdU9DZzBsT1N2aVlvYXotaWdWQjNxQnkyUjROdXFVS1JHbUF4UUpKcTB1WDc4SW9pZWlqZHRKZlIxOE81RTlIdThOY2dCNldNR0ZoVkVJbDNJUXJLQkNqaFo5VU1OR2cxLXJmYTI5Ukt0TkxZM19hblN4UUIwaVBHazM4NFZOc0RlTGNOUld0dHRBcE1maXFxeUlPWFpSOUFvTUluaktYcXF6TWNQbGZFMFQxTTh2VmNOajJEdWJhcVBkVUFRanc?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CSWhiWG9pY1czSWRXa0VTMG9vcFlNWnFEdlRGMVFqMXpMeHllN0FaNnpOTk9LdnVsQmRiczlXWmRJWWhzRUoyYzdXQWZ5enRrUW1DMHlpb2QxTjNOejNBZTZDRDJCR2VhTWQ5WWMzMA?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jM3ZJRGtQTkNMaGZIUXpZemRDWDFxNzRMZWw5Uy1wYUt0eDBTRmpqa2ZYb0hkajlyMUhiZERLa0VyOHJUVnBQM0dwSk5yMlZIUVJQZmRUZ1dNLUZiRGhEZGxob3c0cGJS?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdGl2eFBQcUJaQ1F6Q0RpSDJfU2VmMDA2X3BYTzRKV2l3VHh3RnI2SFhvTkdjZk1iWkZfeU9nVGN5SXpWY3VvV2tnMEs0VjJLbGJhRFQyWXN1MXltd1d3YURYYzZlaWp1amItblRZc0tlN2NOY0E4N3UxUFZfR05xb1NCUkFhWTBlaUd4OGc3aDJYdGhCUjhFT3BFeWpSQ2FNS2RTTA?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXM2MkVHdTdMOE5BSjFQR0t3WWlpRmRSaEJUdE1kQXQ4RDRocUo0aG9tMi1CUzJTMEM4MGlReFZXVW9UX3hsWkZGX182dWpBSVdvakNnNkpEYXdVZkIxVnJObXJ5R2xZbGhOQUNRTjdpZHpVbG05TDVZYlUyN0M0TWNuNkpDVF9HbkRMSmM4Q1Q5TXM?oc=5",
+    "https://twitter.com/ElliotC1/status/2125689373337489419",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3pmMDBYUmZQYmR2ODR0ZEo5UXVQNXFmTFN1NFljVXhSdjdDQkhFTldfYk9zWXpDa2tnZ2FGNWRxVVF6S2ZzLTExOHFZYXRBRzFRdmlHeWw4NnNSZnFtZHh2MnpYQWVfeVIxWUN1MWhrTXU2MktENnRCZWN6TWdXRmJ2UU45NUFRd3R2a2RmX3lpdUJlVTV5S0tIREExc0I4eG9IbktXd2VnRFI1X29xeXhUVkhXdlllcWFQbXZGNXFGRUh3cnkwRjZTcw?oc=5",
+    "https://news.google.com/rss/articles/CBMilwJBVV95cUxPblVkQ2M5NVFGTlhOck92MzdKNnJfWlNtTEtxbzB6M0lXMlFQbmZjMkxqRGlaRGdwdHJ4UGJmRzdYWkFvdXJEMHA1eGJpV1pqdUYxTjB1VjM4VlBxTWVSYzhSc2hGSUprdUVPeWR1cW1kWmtNcGlwaWV2TmpWekRybVgyMVItcTd4TG9BaEZOSEJ5QXpDckk0bjc1N2dsWXFxTDRBdkYxWXkyVXlURjJ3bThhbElDY0NNVGNMWElockNLSl9GX1pOQ0hEM0xSMDRUSWVESjU1ckVPMFI4dS0tMGpTZnpWN0RObGdRUWR4dm15QkVma055eU5od1o3aUpDS012WV9CbnFvUDFZcVFtd0tEVThPeHc?oc=5"
+  ],
+  "fallos": {
+    "Microsoft IA": 1,
+    "VentureBeat IA": 1
+  },
+  "fallos_avisados": [],
+  "iniciado": true,
+  "titulos": [
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "amd",
+        "benchmark",
+        "cpp",
+        "dashboard",
+        "introducing",
+        "llama",
+        "radeon",
+        "ryzen"
+      ],
+      "n": "introducing the llama cpp benchmark dashboard for amd ryzen and radeon",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "ant",
+        "anthropics",
+        "chamath",
+        "has",
+        "mostly",
+        "near",
+        "nothing",
+        "palihapitiya",
+        "says",
+        "stock",
+        "term",
+        "valuation"
+      ],
+      "n": "chamath palihapitiya says anthropics valuation in near term has mostly nothing to do with ant stock as",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "complains",
+        "financial",
+        "meta",
+        "muse",
+        "refused",
+        "share",
+        "testing",
+        "watchdog"
+      ],
+      "n": "meta refused to share muse for testing uk financial watchdog complains",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "breakthrough",
+        "employee",
+        "encryption",
+        "former",
+        "hints",
+        "labs",
+        "openai",
+        "rsa",
+        "vulnerability"
+      ],
+      "n": "former openai employee hints at ai labs breakthrough in rsa encryption vulnerability",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "about",
+        "after",
+        "anthropic",
+        "breaking",
+        "buy",
+        "debuts",
+        "heres",
+        "history",
+        "ipo",
+        "record",
+        "says",
+        "should",
+        "stock",
+        "you"
+      ],
+      "n": "should you buy anthropic stock after its ipo heres what history says about record breaking debuts",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "bound",
+        "designs",
+        "gpt",
+        "lab",
+        "openai",
+        "protein",
+        "rate",
+        "says",
+        "targets",
+        "tests",
+        "their"
+      ],
+      "n": "openai says gpt 6 2 protein designs bound their targets in lab tests at a 10 9 rate",
+      "p": [
+        "gpt6"
+      ]
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "apoyo",
+        "artificial",
+        "diagnostico",
+        "estudiante",
+        "fracturas",
+        "herramienta",
+        "inteligencia",
+        "loyola",
+        "master",
+        "pediatricas",
+        "presenta",
+        "universidad"
+      ],
+      "n": "un estudiante del master en inteligencia artificial de la universidad loyola presenta una herramienta de apoyo al diagnostico de fracturas pediatricas",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "artificial",
+        "clariah",
+        "eus",
+        "gipuzkoa",
+        "inteligencia",
+        "investigacion"
+      ],
+      "n": "clariah eus inteligencia artificial para investigacion en gipuzkoa",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "california",
+        "copyright",
+        "dojs",
+        "faces",
+        "lawmakers",
+        "lawsuit",
+        "openai",
+        "question",
+        "support"
+      ],
+      "n": "openai faces california lawsuit as us lawmakers question dojs copyright support",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "ahora",
+        "alemanes",
+        "alemania",
+        "berlin",
+        "dilema",
+        "han",
+        "hija",
+        "hitler",
+        "llamado",
+        "llamar",
+        "padres",
+        "queria",
+        "tiene",
+        "unos"
+      ],
+      "n": "unos padres alemanes han llamado a su hija como hitler queria llamar a berlin ahora alemania tiene un dilema",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "agentes",
+        "ano",
+        "cambio",
+        "convencido",
+        "hace",
+        "instale",
+        "matado",
+        "openclaw",
+        "sigo",
+        "tamagotchis"
+      ],
+      "n": "hace un ano instale openclaw y he matado mas agentes que tamagotchis sigo convencido de que cambio la ia",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "anthropics",
+        "creates",
+        "instant",
+        "ipo",
+        "lending",
+        "market",
+        "securities"
+      ],
+      "n": "anthropics ipo creates an instant securities lending market",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "50m",
+        "announces",
+        "gain",
+        "gemini",
+        "notes",
+        "offering",
+        "premium",
+        "shares",
+        "wednesday",
+        "yield"
+      ],
+      "n": "gemini announces 50m premium yield notes offering shares gain 7 wednesday",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "anthropic",
+        "china",
+        "competition",
+        "ipo",
+        "raises",
+        "stakes"
+      ],
+      "n": "anthropic ipo raises stakes for china us ai competition",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "after",
+        "anthropic",
+        "bubble",
+        "burst",
+        "collapse",
+        "could",
+        "ipo",
+        "rivians",
+        "similar",
+        "stocks",
+        "trigger"
+      ],
+      "n": "the ev bubble burst after rivians ipo could anthropic trigger a similar collapse in ai stocks",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "encontrado",
+        "grandes",
+        "matematicos",
+        "milenio",
+        "nuevas",
+        "pistas",
+        "problemas",
+        "uno"
+      ],
+      "n": "la ia ha encontrado nuevas pistas para uno de los grandes problemas matematicos del milenio p np",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "afrontan",
+        "artificial",
+        "asesores",
+        "efpa",
+        "geopolitica",
+        "identifica",
+        "inteligencia",
+        "regulacion",
+        "retos",
+        "tres"
+      ],
+      "n": "efpa identifica los tres retos que afrontan los asesores regulacion geopolitica e inteligencia artificial",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "cisco",
+        "cyber",
+        "defense",
+        "driven",
+        "launch",
+        "openai",
+        "shirudo"
+      ],
+      "n": "cisco openai launch shirudo for ai driven cyber defense",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "artificial",
+        "debate",
+        "decidir",
+        "divide",
+        "empezara",
+        "humanos",
+        "inteligencia",
+        "silicon",
+        "valley"
+      ],
+      "n": "y si la inteligencia artificial empezara a decidir por los humanos el debate que divide a silicon valley",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "500",
+        "anthropic",
+        "here",
+        "investors",
+        "joining",
+        "know",
+        "need"
+      ],
+      "n": "is anthropic joining the s p 500 here s what investors need to know",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "anthropic",
+        "buy",
+        "dumping",
+        "into",
+        "investors",
+        "lower",
+        "send",
+        "shares",
+        "stocks",
+        "tech"
+      ],
+      "n": "investors dumping ai stocks to buy into anthropic send tech shares lower",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "artificial",
+        "colectivas",
+        "dios",
+        "dos",
+        "facultad",
+        "inteligencia",
+        "misterio",
+        "obras",
+        "pontificia",
+        "presenta",
+        "retos",
+        "salamanca",
+        "sobre",
+        "teologia",
+        "universidad"
+      ],
+      "n": "la facultad de teologia presenta dos obras colectivas sobre el misterio de dios y los retos de la inteligencia artificial universidad pontificia de salamanca",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "artificial",
+        "asistente",
+        "cambra",
+        "comercio",
+        "impulsar",
+        "inteligencia",
+        "laia",
+        "lanza",
+        "proximidad"
+      ],
+      "n": "la cambra lanza laia c un asistente de inteligencia artificial para impulsar el comercio de proximidad",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "anthropic",
+        "below",
+        "ipo",
+        "prices",
+        "slink",
+        "spacex",
+        "their"
+      ],
+      "n": "anthropic and spacex slink below their ipo prices",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "clock",
+        "countdown",
+        "ipo",
+        "openais",
+        "ticking"
+      ],
+      "n": "openais ipo countdown clock is ticking",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "brutal",
+        "former",
+        "fund",
+        "loss",
+        "openai",
+        "researcher",
+        "suffers"
+      ],
+      "n": "former openai researcher s ai fund suffers brutal loss",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "2027",
+        "artificial",
+        "inteligencia",
+        "premios",
+        "prohiben",
+        "xerais"
+      ],
+      "n": "premios xerais 2027 prohiben la inteligencia artificial",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "anthropic",
+        "billion",
+        "lease",
+        "ready",
+        "signed",
+        "terawulf",
+        "wulf"
+      ],
+      "n": "anthropic signed a 19 billion lease is terawulf wulf ready",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "advises",
+        "chance",
+        "clifford",
+        "g42",
+        "inception42",
+        "openai",
+        "partnership",
+        "strategic"
+      ],
+      "n": "clifford chance advises g42 and inception42 on strategic partnership with openai",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "autorizacion",
+        "hardware",
+        "lanzar",
+        "millon",
+        "obtiene",
+        "satelites",
+        "spacex"
+      ],
+      "n": "spacex obtiene autorizacion para lanzar un millon de satelites con hardware de ia",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "000",
+        "anthropic",
+        "could",
+        "down",
+        "history",
+        "investment",
+        "ipo",
+        "much",
+        "says",
+        "since",
+        "worth",
+        "year"
+      ],
+      "n": "anthropic is down 7 since its ipo history says a 5 000 investment could be worth this much in a year",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "anthropic",
+        "below",
+        "growth",
+        "ipo",
+        "price",
+        "slips",
+        "stock",
+        "surface",
+        "worries"
+      ],
+      "n": "anthropic stock slips below its ipo price as growth worries surface",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "conseguido",
+        "cuantica",
+        "decadas",
+        "dice",
+        "fisica",
+        "investigador",
+        "llevamos",
+        "openai",
+        "relatividad",
+        "tratando",
+        "unir"
+      ],
+      "n": "llevamos decadas tratando de unir la relatividad y la fisica cuantica un investigador de openai dice que lo ha conseguido",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "artificial",
+        "basada",
+        "camara",
+        "comercio",
+        "compra",
+        "conversacional",
+        "experiencia",
+        "herramienta",
+        "inteligencia",
+        "lanza",
+        "mejorar",
+        "potenciar",
+        "proximidad"
+      ],
+      "n": "la camara lanza una herramienta basada en inteligencia artificial conversacional para potenciar el comercio de proximidad y mejorar la experiencia de compra",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "anthropic",
+        "auto",
+        "efficiency",
+        "grand",
+        "ipos",
+        "isnt",
+        "proves",
+        "theft",
+        "virtue"
+      ],
+      "n": "as anthropic ipos grand theft auto vi proves why efficiency isnt a virtue",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "artificial",
+        "conceder",
+        "derecho",
+        "exploran",
+        "futuro",
+        "inteligencia",
+        "investigadores",
+        "posibilidad",
+        "sistemas",
+        "urnas",
+        "voto"
+      ],
+      "n": "ia en las urnas investigadores exploran la posibilidad de conceder derecho al voto a sistemas de inteligencia artificial en el futuro",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "anthropic",
+        "auto",
+        "entertainment",
+        "grand",
+        "ipo",
+        "launch",
+        "marks",
+        "prices",
+        "record",
+        "smashes",
+        "theft"
+      ],
+      "n": "anthropic prices record ipo as grand theft auto vi smashes entertainment launch marks",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "access",
+        "carbon",
+        "evidence",
+        "gemini",
+        "glm",
+        "price"
+      ],
+      "n": "glm 5 4 vs gemini 4 carbon access price evidence",
+      "p": [
+        "gemini4",
+        "glm5"
+      ]
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "antitrust",
+        "cpi",
+        "cravath",
+        "defense",
+        "lead",
+        "musk",
+        "names",
+        "openai",
+        "partner",
+        "trial"
+      ],
+      "n": "cpi openai names cravath partner to lead defense in musk antitrust trial",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "96b",
+        "anthropic",
+        "founders",
+        "ipo",
+        "shares",
+        "sold",
+        "worth"
+      ],
+      "n": "anthropic founders sold 1 96b worth of shares in ipo",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "3rd",
+        "anthropic",
+        "currently",
+        "day",
+        "doing",
+        "guy",
+        "his",
+        "hunger",
+        "one",
+        "strike"
+      ],
+      "n": "one guy is doing an hunger strike at anthropic currently in his 3rd day",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "artificial",
+        "autobuses",
+        "brics",
+        "ciudades",
+        "electricos",
+        "inteligencia",
+        "moscu",
+        "presentaron"
+      ],
+      "n": "brics inteligencia artificial y autobuses electricos para ciudades se presentaron en moscu",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:35:31.300617+00:00",
+      "k": [
+        "agresiones",
+        "andalucia",
+        "area",
+        "artificial",
+        "brilla",
+        "cientificos",
+        "inteligencia",
+        "linares",
+        "prevencion",
+        "proyectos",
+        "sanidad"
+      ],
+      "n": "de la inteligencia artificial a la prevencion de agresiones los 31 proyectos cientificos con los que la sanidad del area de linares brilla en andalucia",
+      "p": []
+    }
+  ],
+  "ultima_pasada": "2026-11-26T17:35:31.300617+00:00"
+}
