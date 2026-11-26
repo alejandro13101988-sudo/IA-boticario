@@ -2,7 +2,8 @@
 Alertas de noticias de Inteligencia Artificial.
 
 Vigila blogs oficiales, medios y Google Noticias (lista en fuentes_ia.txt) y
-avisa por Telegram en cuanto sale una noticia nueva sobre IA.
+manda por Telegram un RESUMEN con las noticias nuevas sobre IA, agrupadas por
+categoría. Está pensado para ejecutarse 4 veces al día (una pasada cada ~6 h).
 
 Va a SU PROPIA conversación de Telegram, separada del bot de videojuegos:
 solo usa las variables IA_*, nunca TELEGRAM_CHAT_ID.
@@ -36,12 +37,14 @@ import requests
 # CONFIGURACIÓN
 # --------------------------------------------------------------------------
 
-VENTANA_HORAS = 3                 # solo se avisa de noticias publicadas hace menos de esto
-MAX_ALERTAS_POR_EJECUCION = 10    # tope por ejecución (cada 5 min) para no saturar Telegram
+VENTANA_HORAS = 7                 # ventana de la PRIMERA pasada (después se cuenta desde la última pasada)
+MAX_VENTANA_HORAS = 30            # tope si el bot estuvo parado mucho tiempo
+MAX_NOTICIAS_POR_PASADA = 40      # tope de noticias en cada resumen (las más importantes primero)
+MAX_CARACTERES_MENSAJE = 3800     # Telegram admite 4096; el resumen se parte en varios mensajes si hace falta
 UMBRAL_TITULO_PARECIDO = 0.75     # mismo titular en dos medios -> se avisa una vez
 UMBRAL_PALABRAS_COMUNES = 0.60    # idem, comparando palabras clave
 HORAS_MEMORIA_TITULOS = 48
-FALLOS_PARA_AVISAR = 6            # ejecuciones seguidas fallando (~30 min) antes de avisar
+FALLOS_PARA_AVISAR = 2            # pasadas seguidas fallando antes de avisar de una fuente
 RESUMEN_MAX = 220
 HILOS = 8
 TIMEOUT_RED = 20
@@ -110,7 +113,7 @@ MODOS = {"oficial", "todo", "filtrar", "relevante"}
 
 
 def estado_vacio():
-    return {"iniciado": False, "alertados": [], "titulos": [], "fallos": {}, "fallos_avisados": []}
+    return {"iniciado": False, "ultima_pasada": None, "alertados": [], "titulos": [], "fallos": {}, "fallos_avisados": []}
 
 
 def cargar_estado():
@@ -396,6 +399,66 @@ def texto_alerta(n):
 
 
 # --------------------------------------------------------------------------
+# RESUMEN
+# --------------------------------------------------------------------------
+
+ORDEN_ETIQUETAS = [c[0] for c in CLASES] + [ETIQUETA_DEFECTO]
+
+
+def prioridad(n):
+    """Menor = más importante: blogs oficiales, luego lanzamiento > negocio > regulación > investigación."""
+    etiqueta = clasificar(n["titulo"], n["resumen"])
+    return (n["modo"] != "oficial", ORDEN_ETIQUETAS.index(etiqueta), -n["publicado"].timestamp())
+
+
+def hora_local(ahora):
+    try:
+        from zoneinfo import ZoneInfo
+        return ahora.astimezone(ZoneInfo("Europe/Madrid")).strftime("%d/%m %H:%M")
+    except Exception:
+        return ahora.strftime("%d/%m %H:%M UTC")
+
+
+def linea_noticia(n):
+    oficial = "🏛️ " if n["modo"] == "oficial" else ""
+    titulo = html.escape(recortar(n["titulo"], 160))
+    return (
+        f'• {oficial}<a href="{html.escape(n["url"], quote=True)}">{titulo}</a>'
+        f' <i>· {html.escape(n["fuente"])}</i>'
+    )
+
+
+def mensajes_resumen(noticias, extra, ahora):
+    """Devuelve el resumen como lista de mensajes (cada uno cabe en Telegram)."""
+    cabecera = f"🗞️ <b>Resumen de IA · {hora_local(ahora)}</b> — {len(noticias)} noticias"
+    if extra:
+        cabecera += f" (+{extra} menos relevantes sin mostrar)"
+    por_etiqueta = {}
+    for n in noticias:
+        por_etiqueta.setdefault(clasificar(n["titulo"], n["resumen"]), []).append(n)
+
+    mensajes = []
+    actual = cabecera
+    for etiqueta in ORDEN_ETIQUETAS:
+        grupo = por_etiqueta.get(etiqueta)
+        if not grupo:
+            continue
+        titulo_seccion = f"<b>{etiqueta}</b>"
+        bloque = titulo_seccion
+        for n in grupo:
+            linea = linea_noticia(n)
+            if len(actual) + len(bloque) + len(linea) + 4 > MAX_CARACTERES_MENSAJE:
+                mensajes.append(actual + ("\n\n" + bloque if bloque != titulo_seccion else ""))
+                actual = ""
+                bloque = titulo_seccion
+            bloque += "\n" + linea
+        actual = (actual + "\n\n" if actual else "") + bloque
+    if actual:
+        mensajes.append(actual)
+    return mensajes
+
+
+# --------------------------------------------------------------------------
 # MAIN
 # --------------------------------------------------------------------------
 
@@ -413,7 +476,16 @@ def main():
     cambios = False
     fuentes = leer_fuentes()
     ahora = datetime.now(timezone.utc)
-    limite = ahora - timedelta(hours=VENTANA_HORAS)
+    # Ventana: desde 30 min antes de la última pasada (así no se escapa nada si las
+    # pasadas no están igual de espaciadas). Lo ya avisado no se repite.
+    if estado.get("ultima_pasada"):
+        limite = max(
+            datetime.fromisoformat(estado["ultima_pasada"]) - timedelta(minutes=30),
+            ahora - timedelta(hours=MAX_VENTANA_HORAS),
+        )
+    else:
+        limite = ahora - timedelta(hours=VENTANA_HORAS)
+    pasada_ok = True
 
     # 1) bajar feeds en paralelo
     with ThreadPoolExecutor(max_workers=HILOS) as pool:
@@ -442,7 +514,7 @@ def main():
     if fallan and estado["iniciado"]:
         lista = "\n".join(f"• {html.escape(f)}" for f in fallan)
         msg = (
-            "⚠️ <b>Alertas de IA</b>: estas fuentes llevan un rato sin responder "
+            "⚠️ <b>Alertas de IA</b>: estas fuentes han fallado en las últimas pasadas "
             "(revisa la URL en fuentes_ia.txt):\n" + lista
         )
         if args.dry_run:
@@ -495,7 +567,7 @@ def main():
                 estado["titulos"].append(t)
         msg = (
             "✅ <b>Bot de noticias de IA activo.</b>\n"
-            f"Vigilo {len(fuentes)} fuentes y te avisaré de lo nuevo cada pocos minutos."
+            f"Vigilo {len(fuentes)} fuentes y te mandaré un resumen de lo nuevo 4 veces al día."
         )
         if args.dry_run:
             print(msg)
@@ -503,34 +575,45 @@ def main():
             return
         if enviar_texto(msg, preview=False):
             estado["iniciado"] = True
+            estado["ultima_pasada"] = ahora.isoformat()
             guardar_estado(estado)
         print(f"Primera ejecución: {len(aceptados)} noticias marcadas como vistas.")
         return
 
-    # 5) enviar
+    # 5) enviar el resumen (un solo mensaje, o varios si es muy largo)
     enviados = 0
-    for n in aceptados:
-        if enviados >= MAX_ALERTAS_POR_EJECUCION:
-            print("Tope por ejecución alcanzado; el resto irá en la siguiente.")
-            break
-        print(f"Avisando: {n['fuente']}: {n['titulo']}")
-        if args.dry_run:
-            print(texto_alerta(n), "\n")
-            ok = True
-        else:
-            ok = enviar_texto(texto_alerta(n))
-            time.sleep(1.2)
+    if aceptados:
+        aceptados.sort(key=prioridad)
+        mostrar = aceptados[:MAX_NOTICIAS_POR_PASADA]
+        extra = len(aceptados) - len(mostrar)
+        mensajes = mensajes_resumen(mostrar, extra, ahora)
+        ok = True
+        for m in mensajes:
+            print(m, "\n")
+            if not args.dry_run:
+                if not enviar_texto(m, preview=False):
+                    ok = False
+                    break
+                time.sleep(1.2)
         if ok:
-            estado["alertados"].append(n["id"])
-            estado["titulos"].append(registro_titulo(normalizar(n["titulo"]), ahora))
-            enviados += 1
+            # se marcan todas (también las que no cupieron) para no arrastrarlas a la siguiente pasada
+            for n in aceptados:
+                estado["alertados"].append(n["id"])
+                estado["titulos"].append(registro_titulo(normalizar(n["titulo"]), ahora))
+            enviados = len(mostrar)
             cambios = True
         else:
-            print("  [aviso] fallo al enviar; se reintentará en la próxima ejecución")
+            pasada_ok = False
+            print("  [aviso] fallo al enviar el resumen; se reintentará en la próxima pasada")
+    else:
+        print("Sin noticias nuevas en esta pasada.")
 
+    if pasada_ok:
+        estado["ultima_pasada"] = ahora.isoformat()
+        cambios = True
     if cambios and not args.dry_run:
         guardar_estado(estado)
-    print(f"Listo. Alertas enviadas: {enviados}")
+    print(f"Listo. Noticias enviadas en el resumen: {enviados}")
 
 
 if __name__ == "__main__":
