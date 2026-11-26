@@ -1,0 +1,43 @@
+# ---------------------------------------------------------------
+# FUENTES DEL BOT DE NOTICIAS DE IA
+#
+# Una línea por fuente:   Nombre | URL del feed RSS | modo
+#
+# Modos:
+#   oficial    -> blog oficial de un laboratorio: se avisa de TODO lo que publique (🏛️)
+#   todo       -> medio o feed 100% de IA: se avisa de todo lo que publique
+#   filtrar    -> medio general: solo si el título/resumen habla de IA (por defecto)
+#   relevante  -> como filtrar, pero además debe ser lanzamiento, dinero,
+#                 regulación o investigación (para fuentes muy ruidosas)
+#
+# Todo lo que va detrás de # es un comentario. Para quitar una fuente,
+# borra la línea o ponle # delante.
+# Si un feed falla durante ~30 minutos seguidos, el bot te avisa UNA vez.
+# ---------------------------------------------------------------
+
+# --- Laboratorios y empresas (blogs oficiales) ---
+OpenAI | https://openai.com/news/rss.xml | oficial
+Google DeepMind | https://deepmind.google/blog/rss.xml | oficial
+Google IA | https://blog.google/technology/ai/rss/ | oficial
+Hugging Face | https://huggingface.co/blog/feed.xml | oficial
+Microsoft IA | https://blogs.microsoft.com/ai/feed/ | oficial
+NVIDIA | https://blogs.nvidia.com/feed/ | filtrar
+
+# --- Medios especializados en IA (en inglés) ---
+TechCrunch IA | https://techcrunch.com/category/artificial-intelligence/feed/ | todo
+The Verge IA | https://www.theverge.com/rss/ai-artificial-intelligence/index.xml | todo
+VentureBeat IA | https://venturebeat.com/category/ai/feed/ | todo
+MIT Technology Review IA | https://www.technologyreview.com/topic/artificial-intelligence/feed | todo
+Ars Technica IA | https://arstechnica.com/ai/feed/ | todo
+Wired IA | https://www.wired.com/feed/tag/ai/latest/rss | todo
+
+# --- Medios en español (generales: se filtra por IA) ---
+Xataka | https://feeds.weblogssl.com/xataka2 | filtrar
+Genbeta | https://feeds.weblogssl.com/genbeta | filtrar
+
+# --- Comunidad ---
+Hacker News | https://hnrss.org/frontpage | filtrar
+
+# --- Google Noticias (rastrea Anthropic, Meta, Mistral, xAI, DeepSeek... que no tienen RSS) ---
+Google Noticias · Laboratorios | https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+Gemini+OR+%22Meta+AI%22+OR+Mistral+OR+xAI+OR+DeepSeek+OR+Qwen+when:1d&hl=en-US&gl=US&ceid=US:en | relevante
+Google Noticias · Español | https://news.google.com/rss/search?q=%22inteligencia+artificial%22+when:1d&hl=es&gl=ES&ceid=ES:es | relevante
