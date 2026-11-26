@@ -51,13 +51,18 @@
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXM2MkVHdTdMOE5BSjFQR0t3WWlpRmRSaEJUdE1kQXQ4RDRocUo0aG9tMi1CUzJTMEM4MGlReFZXVW9UX3hsWkZGX182dWpBSVdvakNnNkpEYXdVZkIxVnJObXJ5R2xZbGhOQUNRTjdpZHpVbG05TDVZYlUyN0M0TWNuNkpDVF9HbkRMSmM4Q1Q5TXM?oc=5",
     "https://twitter.com/ElliotC1/status/2125689373337489419",
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3pmMDBYUmZQYmR2ODR0ZEo5UXVQNXFmTFN1NFljVXhSdjdDQkhFTldfYk9zWXpDa2tnZ2FGNWRxVVF6S2ZzLTExOHFZYXRBRzFRdmlHeWw4NnNSZnFtZHh2MnpYQWVfeVIxWUN1MWhrTXU2MktENnRCZWN6TWdXRmJ2UU45NUFRd3R2a2RmX3lpdUJlVTV5S0tIREExc0I4eG9IbktXd2VnRFI1X29xeXhUVkhXdlllcWFQbXZGNXFGRUh3cnkwRjZTcw?oc=5",
-    "https://news.google.com/rss/articles/CBMilwJBVV95cUxPblVkQ2M5NVFGTlhOck92MzdKNnJfWlNtTEtxbzB6M0lXMlFQbmZjMkxqRGlaRGdwdHJ4UGJmRzdYWkFvdXJEMHA1eGJpV1pqdUYxTjB1VjM4VlBxTWVSYzhSc2hGSUprdUVPeWR1cW1kWmtNcGlwaWV2TmpWekRybVgyMVItcTd4TG9BaEZOSEJ5QXpDckk0bjc1N2dsWXFxTDRBdkYxWXkyVXlURjJ3bThhbElDY0NNVGNMWElockNLSl9GX1pOQ0hEM0xSMDRUSWVESjU1ckVPMFI4dS0tMGpTZnpWN0RObGdRUWR4dm15QkVma055eU5od1o3aUpDS012WV9CbnFvUDFZcVFtd0tEVThPeHc?oc=5"
+    "https://news.google.com/rss/articles/CBMilwJBVV95cUxPblVkQ2M5NVFGTlhOck92MzdKNnJfWlNtTEtxbzB6M0lXMlFQbmZjMkxqRGlaRGdwdHJ4UGJmRzdYWkFvdXJEMHA1eGJpV1pqdUYxTjB1VjM4VlBxTWVSYzhSc2hGSUprdUVPeWR1cW1kWmtNcGlwaWV2TmpWekRybVgyMVItcTd4TG9BaEZOSEJ5QXpDckk0bjc1N2dsWXFxTDRBdkYxWXkyVXlURjJ3bThhbElDY0NNVGNMWElockNLSl9GX1pOQ0hEM0xSMDRUSWVESjU1ckVPMFI4dS0tMGpTZnpWN0RObGdRUWR4dm15QkVma055eU5od1o3aUpDS012WV9CbnFvUDFZcVFtd0tEVThPeHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMzlEOUUxZTNLbDAtNFpRQjVqdFowb1JfdDBKZVlvaWMwQ2ZKODRIMEU0U0pPcndjaHRjdDBnM0RSZmhBak5Pbm5rLVRBbEc1RFNGSzFYN0JwcTY5R1BlNE92OVdiQzkyNFUwRTVfY0w5dmZVcDEzN3FzazZ5R1lKTXQwT2g5RXl5M2xBaXQyV3dPbUwxQk9yWFpid1dOTEJtVDQ2Z01CMUt5Zw?oc=5",
+    "https://www.xataka.com/espacio/spacex-tiene-luz-verde-para-desplegar-millon-satelites-centros-datos-no-ia-energia"
   ],
   "fallos": {
-    "Microsoft IA": 1,
-    "VentureBeat IA": 1
+    "Microsoft IA": 2,
+    "VentureBeat IA": 2
   },
-  "fallos_avisados": [],
+  "fallos_avisados": [
+    "Microsoft IA",
+    "VentureBeat IA"
+  ],
   "iniciado": true,
   "titulos": [
     {
@@ -762,7 +767,24 @@
       ],
       "n": "de la inteligencia artificial a la prevencion de agresiones los 31 proyectos cientificos con los que la sanidad del area de linares brilla en andalucia",
       "p": []
+    },
+    {
+      "fecha": "2026-11-26T17:48:56.441173+00:00",
+      "k": [
+        "centros",
+        "datos",
+        "desplegar",
+        "energia",
+        "luz",
+        "millon",
+        "satelites",
+        "spacex",
+        "tiene",
+        "verde"
+      ],
+      "n": "spacex tiene luz verde para desplegar un millon de satelites con centros de datos no es por la ia es por la energia",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-11-26T17:35:31.300617+00:00"
+  "ultima_pasada": "2026-11-26T17:48:56.441173+00:00"
 }
