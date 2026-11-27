@@ -121,10 +121,31 @@
     "https://www.xataka.com/cine-y-tv/primera-pelicula-hecha-ia-no-participara-oscar-hollywood-se-cierra-al-cine-participacion-humana",
     "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
     "https://www.xataka.com/seleccion/no-tiene-pantalla-entrenador-ia-45-dias-bateria-descuento-asi-pulsera-espanola-duckdik-sense",
-    "https://www.xataka.com/robotica-e-ia/elon-musk-acaba-empezar-a-construir-edificio-grande-planeta-9-millones-metros-cuadrados-para-fabricar-algo-que-bolsillo"
+    "https://www.xataka.com/robotica-e-ia/elon-musk-acaba-empezar-a-construir-edificio-grande-planeta-9-millones-metros-cuadrados-para-fabricar-algo-que-bolsillo",
+    "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ09qMDg0QnQ3ejJ3Vm1ZOUZ6aDdLWFNvMm1MdVZQTFZMZ0ZWT3pDWTl2RzlEWjJGc0hGMWZsdHhBZVdaS0xWQjUzazZELVg3OUdCUzlnZHI2S2ZCYm9idC03dmpwZDN3Q3hnLW9kZVdQWmZrMmljdEFrYTVWdm5oTlJn?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMjNzal9RMjVmcjNsZV9US214MmdJNExvdnlsSW9sQmhOTFU5LU9HWEdqdGxBeWI1M2RjNElfQ055TTZHVkt3QktkcE9jNlJ0ak9pR2VLNGRNNnVUdVpJWTNlcElPNFE2R2JERmpQWjJtU1VkaWpiY1lVSy15dUdpQnM0bVFoMkVZdGNCRUdpS3E0ODVGSlE?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDFoV190NWFXWXJmX3R4cjlDdjlqZ05wM3l5ckNnekZfUXFnV2dVNEt5OERfeG5TejdhUXNNbVBsdDNnZXYxMDVDUVFSelE3OXJTUGFOXy1OX05Mc3ZvaDUzdVFwUF90Qm1zdUNzR0pGWjczUGI5ZG8tR1EwcmQ4c1lESEx4UFlnZjZFSjIzVG4?oc=5",
+    "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTF9LWVRNUFVpOXZSZC1mQ1pWLXZTaUwzZnVSQzc4SUxWZUpFcDhydkdsRVJnV19zSUNuVEVHNkh6ZWdUZVo4eFkwSTVKZmVsYmR3WnExc1Frbjl4OURmd0dWM0ZmelJpdnU2YlRjY0V6OHdTeUFCdmtWaGluWm1hTlpmcVRnWGMwd1dkcmo2VFp0cGhiSHB1UUZFbUpqM0p6QnJBZm1qMkdrOGJfVjNNZ3VoTkJidjdBY0NCWktGTnJrMlRfa0VUWmE4SldkV2tyU3hwaEdTdjR0aUt2b0diU3RNSzh2cUxVcTBPVDltNXpLUms3alJjTFlDTEp0QktiNnFB?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1qWVBiT2Q2UTUtajFMNmVKTTVUWEZXVk15S2dYWExsaW13dDZZTTdSbEpZMnp1Z0Y5S1lhZVNnekJhZW1pWWdVUFRqUVpZTHRDTnNtbXBjbGJSWmtKN0tsT09WaVRvd1ZzSG5yQjlGb21Zdw?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSGVqenZQM2JzRHFPVmVDWElvMUlUTXdHVFVlT2VOYWc3ZU5KM0czVlBfUGhNNWU0ekFjYU13YWdRS243RE10VEVHYW9DRzdmUmF4MndvQ2dnUmVxY1ZJZER0WnpZay12cUJqTE0tRUlGSlluYkgwem1wTG51d1FrdHF5SWtqa2F3MkNOaFN1Z0RrejFJOXdSLTFGZnJWTDk0emw4dlN0bVlRalJ0elIxdzAxUm9Idw?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUHF4bVZRdnZNQ2dtdkpxam1QUTFuRHM3SWh0a0JrU1RRUnpnbG4wSmVaR0YwQWxISHdDQmloNHJOTVRlVk53c0phZ042WnVRTXdyOFJFR1lObUVRaDEyanpZVXYtLW05WUF4UldldjZsLVdEWVVMYVpiNXFESkxWWE5VSTFUd2htcUxsaHN4Y1Vfb1N2?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZUZ3RGRZb3hVNmswTFNpVmpjTS0wOFBuNngwYmt2ZGN6X1dNYzlKd0R3cEVKQW9VM3YwUjdwUGRwSlJVVWpJTXctaXhBeXpuaU8xMHhJWjJBVlhGTkFhbWd4dGhRd3RJcTBLS2JaWHkyajdNcG9VSnJGVjI4TDhIcDM4RUQ4X1U1R2w4Q2RPWTJqMDUzNTBkOTZoR3EwRVdOVWp4UnJEVy1qMzVDSzVLaDBadVZIWDVhTS1PS0pRWDFLcE5KTjRWMnF3?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWltOVNZcVpNRmpsam1SaGZ6empfTlU3TUxsS0VhSFVRZG5aUWZMb1p6aGJXVnpsVlNBTVNFd0I4SVRwVDF5cEp3cDktek5JTzRDZmsweXlGUDN6VGRqdzVUYXBVUGF0Vjg3QXV4ZzYtUWpaZlkwQVRyUmZBV0dIb3JMd25HcXFqWG5LV0tWU2pqaUtPWmVkMnZ3Smo?oc=5",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYkpEeFIxeTNkMFdGVDFQaEg3NWFmN3FBWVpSS0F1dzdwbFUzNnNMWHBNUnJld2NScENBbnJDSTFaRU5lcnVRRW9KNEpnMm5jdVJaQnZobGs3amhmTV81VkxERFRSRmVXeDNfbDN3bk5kME5rZjExWG8ydGZXY0RDUVFQODlIN2c4dkhVZ2RWU1NwaDQwX3J3Q3c1cDY1VThDX1paX2dCZk4zSUlyWURxODBWVTR4aTcwcnlqZ2szM0VwQnVaWUZfblMtUkoxQ011NjdPUmEyaTU1RG1ZbUhnX2hTOVB6bnZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOU1PZnppeks4Y0R5b09GQm1ob2tIWEZZU3dKTUd1SDNNd3REU2t3Uy1MenBsMmd5RU5hZzVINVBfdTdPWVN3SGJqT1NMRHZjcS1TUWtNc0RaaWozVkZUNnpCX3pGRlgxN3JXSzNsOHh3TnFYMlRGMXo3VU9hV19XM1M4X3U2bjBBQmVQYTQwamJpUXU0cDQ0ZWlWaklLV0M0ZHZpMGtOTFlGM0Iya3ZOcGVNdWdrVmRIemZpai1RdEJMU25lTkQtZXBn?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUJINUQxbGJMMFpRbjJDTUVPVUtMSEFiODljdmJNbWwzUUg3cDZxbWpTTnBWVmMxSERmdTJnakpNTDdmQXhvdTFqdTRoa3A1S05EOW5xdWhkM2p3UkI3SEZkcmd5VFBhcXczTEFDbDRNQ1lrS3lSc21lTHdRSGlSVm9kUDlFa1lMRjlsdFFrSUdubEF2Ny1ObkdzWVhndTRJUmppM19DZHBHTGVvMnM5RWREY3BGZw?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGdEQ1NSd0Z2OUJrOWNpWHNWT1Vad3gzUGViT1lvQW1SanVmWHA0ZzhVYzRnNFJLOHpWSlE1blZHS3BRaUN5bVRXdW5GajF0eXY3ay10bzkwUktZY3FhSXQ0NUxHOHd1cTZ3MjVTOVFFaHBwMUpTN1dtb2NMS29laThLMVBzNzE0YXNKWGtaNGljcV9Pa1RUcGFDelVpZHVMWXFpSzlLbGxzZTJq?oc=5",
+    "https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem",
+    "https://www.xataka.com/opinion/no-pais-para-centros-datos",
+    "https://www.xataka.com/empresas-y-economia/taiwan-sufre-mayor-fuga-capital-extranjero-su-historia-ia-gran-sospechosa",
+    "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+    "https://www.xataka.com/robotica-e-ia/gptzero-pangram-se-pelean-ser-mejor-detector-textos-hechos-ia-he-probado-basta-cambiar-unas-frases-para-enganarlos"
   ],
   "fallos": {
-    "Microsoft IA": 5
+    "Google Noticias · Español": 1,
+    "Microsoft IA": 6,
+    "VentureBeat IA": 1
   },
   "fallos_avisados": [
     "Microsoft IA"
@@ -1858,7 +1879,254 @@
       ],
       "n": "elon musk acaba de empezar a construir el edificio mas grande del planeta 9 millones de metros cuadrados para fabricar algo que cabe en un bolsillo",
       "p": []
+    },
+    {
+      "fecha": "2026-11-27T17:01:07.909593+00:00",
+      "k": [
+        "anthropics",
+        "debut",
+        "frank",
+        "huangs",
+        "jensen",
+        "national",
+        "now",
+        "prove",
+        "return",
+        "security",
+        "shaky",
+        "talk",
+        "trade"
+      ],
+      "n": "frank talk jensen huangs return and anthropics shaky debut prove ai is now a national security trade",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T17:01:07.909593+00:00",
+      "k": [
+        "anthropic",
+        "debuts",
+        "issuers",
+        "nasdaq",
+        "stock",
+        "tokenize"
+      ],
+      "n": "anthropic debuts on nasdaq as 11 issuers tokenize its stock",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T17:01:07.909593+00:00",
+      "k": [
+        "after",
+        "anthropic",
+        "first",
+        "ipo",
+        "jump",
+        "record",
+        "shares",
+        "since",
+        "volatile",
+        "week"
+      ],
+      "n": "anthropic shares jump after volatile first week since record ipo",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T17:01:07.909593+00:00",
+      "k": [
+        "ant",
+        "anthropic",
+        "extend",
+        "gains",
+        "ipo",
+        "nasdaq",
+        "post",
+        "recovering",
+        "shares",
+        "slump"
+      ],
+      "n": "anthropic shares extend gains recovering from post ipo slump ant nasdaq",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T17:01:07.909593+00:00",
+      "k": [
+        "anthropic",
+        "billion",
+        "gift",
+        "hit",
+        "ipo",
+        "jitters",
+        "just",
+        "post",
+        "ratewhy",
+        "run",
+        "streets",
+        "wall"
+      ],
+      "n": "anthropic just hit an 81 billion run ratewhy wall streets post ipo jitters are a gift",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T17:01:07.909593+00:00",
+      "k": [
+        "anthropic",
+        "better",
+        "buy",
+        "giant",
+        "ipo",
+        "spacex",
+        "which"
+      ],
+      "n": "anthropic vs spacex which is the better giant ipo buy",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T17:01:07.909593+00:00",
+      "k": [
+        "above",
+        "advances",
+        "anthropic",
+        "back",
+        "buying",
+        "cathie",
+        "climbs",
+        "gains",
+        "ipo",
+        "keeps",
+        "nebius",
+        "price",
+        "rises",
+        "spacex",
+        "wood"
+      ],
+      "n": "anthropic gains 4 climbs back above 83 ipo price as cathie wood keeps buying spacex rises 3 nebius advances 2",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T17:01:07.909593+00:00",
+      "k": [
+        "anthropic",
+        "ashton",
+        "bet",
+        "billion",
+        "early",
+        "his",
+        "investment",
+        "kutcher",
+        "made",
+        "now",
+        "worth"
+      ],
+      "n": "ashton kutcher made an early bet on anthropic his investment is now worth 7 billion",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T17:01:07.909593+00:00",
+      "k": [
+        "anthropic",
+        "gains",
+        "ipo",
+        "premarket",
+        "price",
+        "reclaiming",
+        "stock"
+      ],
+      "n": "anthropic stock gains premarket reclaiming ipo price",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T17:01:07.909593+00:00",
+      "k": [
+        "alibaba",
+        "chiefs",
+        "denies",
+        "departure",
+        "lawsuit",
+        "over",
+        "plans",
+        "post",
+        "qwen",
+        "rumor",
+        "training"
+      ],
+      "n": "alibaba denies qwen post training chiefs departure plans lawsuit over rumor",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T17:01:07.909593+00:00",
+      "k": [
+        "gravity",
+        "physicist",
+        "problem",
+        "quantum",
+        "stanford",
+        "tackle",
+        "uses"
+      ],
+      "n": "stanford physicist uses ai to tackle quantum gravity problem",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T17:01:07.909593+00:00",
+      "k": [
+        "centros",
+        "datos",
+        "pais"
+      ],
+      "n": "no es pais para centros de datos",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T17:01:07.909593+00:00",
+      "k": [
+        "capital",
+        "extranjero",
+        "fuga",
+        "gran",
+        "historia",
+        "mayor",
+        "sospechosa",
+        "sufre",
+        "taiwan"
+      ],
+      "n": "taiwan sufre la mayor fuga de capital extranjero de su historia y la ia es la gran sospechosa",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T17:01:07.909593+00:00",
+      "k": [
+        "androids",
+        "bit",
+        "coding",
+        "diy",
+        "fun",
+        "vibe",
+        "widgets"
+      ],
+      "n": "androids diy widgets are a bit of vibe coding fun",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T17:01:07.909593+00:00",
+      "k": [
+        "basta",
+        "cambiar",
+        "detector",
+        "enganarlos",
+        "frases",
+        "gptzero",
+        "hechos",
+        "mejor",
+        "pangram",
+        "pelean",
+        "probado",
+        "ser",
+        "textos",
+        "unas"
+      ],
+      "n": "gptzero y pangram se pelean por ser el mejor detector de textos hechos con ia los he probado y basta cambiar unas frases para enganarlos",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-11-27T12:01:08.983904+00:00"
+  "ultima_pasada": "2026-11-27T17:01:07.909593+00:00"
 }
