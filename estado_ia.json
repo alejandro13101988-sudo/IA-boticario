@@ -69,10 +69,34 @@
     "https://topcitedscientists.com/figures/ai-at-four-us-companies",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMTgzMkp4NUtlcUFQYmlwRXlQWmZYYzZEdnM2WjVzbVdaRXdsbDdETTdfaHE2ejlMdkQ0eDdLMmxCeURTVHFVdU8yMEFaUm9NNnRBa1N6UHdlQ1JGTU9nanllUS01NWdzTEg5S1FIM2VKbUtIVDhhenNTTXRGOTZ4NFlLdzNlTzRaZTBVVEhCZC1PREFZemdPTVowZVBLUnhfdHZjZHBDZmpHUlhNZmFDay1VVm13QS1DVW1PRHFtNnpPODNoRTlpN3RMZVA?oc=5",
     "https://www.xataka.com/seguridad/tenemos-que-prepararnos-para-proximos-meses-presidente-microsoft-alerta-riesgo-caidas-ligado-a-ia",
-    "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia"
+    "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb09uM053RlUycW10aHhQZkZybE00MGdxemwwendwX003ekp6YmJOcTZnUHVTWEF3SUxaU2ZnRVdYbm5PYzZLby1QMzZxTmR3SEg1djFzVFYyX3RfbjJYMmxmM25aR1dXTldvNjd1X3dNMk4yWmtKelRvSXdUOEVUY2xtWXVZeWlUdGhLdE12OHNVTzJQMVJaTDA1MnRUbU4zOGg4N1ZydEg?oc=5",
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYWZlVk5TUmdOTmdxNUFqN1d0UW1MamRwbmJuTlRWVEdTc2wyUGpvZzdFdUhGSVF2MW1JS1lBZ0VacU4teXVJc1IwS3NkTGd1S3d6MzgyTEhuSUlOWTBGb3Q4X1R6LUdYbVB5dS0tM2txMFdvellIUnJjYUtFSk5VWjZ2XzByX1ZYNHZlWU93Y0g0dmhkNXFBVjVWWDlSSWg2TzNzMmwtanJrbTQtZG9nUHhPd195b0xmWmFJdEY5TEVtY0QyUWZ6VTVkTDF5SmNRbGJGX1lOUTVEcnBXbXBhYWFocGxFbWxVZ2ZaNHRB?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOFdVM3hWeWxMX1JJQ3lQSGUyUDZ1eS1XcmNyTW1xdndsTURvdHJDdi1kYVVLSExKSmpPQ09wSTJHOEJRZkJCRUFwS0V1bVJQUERlZk1Oc05aWmRDSVFwSjlsd2s1ZUVWbGRMS1hSQnlKM2RfNFgwQzdJRGRtTENCMlpvMGkzaHdaYUNaN1lITko?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUdJQnh3YWdwSlhUalhNT3RVdVJmamprVFRUdFVKQXFxSEpjU0JVNEYtSDFNQXREcUVsRE4xUWVOQ2h1RFhXaWVOdlU0amtCa1k0MkVmZXdmajlpdFBjWElKZjRqLVlucF94NWVHV0NkSmRrWFYtcjlLVFFNZHpQc3lGWUdydUVXT0JBWl9MRFNGR0Fnd2h0d2hiSWwyUkRRbEVLVWd4VHFDMFk?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbWhia1h2RHBkRGR3WXdXZWhkV3luZFdnTy1fb3VvWkdCSVJLUmJOTzVJR0dJbHZ2dHQtcmNSQks5Y2h5cXIzZXYzTHp5M3RoWnB6MEVfa1MtS2hKWXBmRFppQVF0Q3JxbWdJcDBzMGRSSHlleGZZQ2lqeVd1OVJMcE9QUnQxeFRKVTdXTnBIejE1LVg2NGdIYmRubVJaWXRxenBHWkJCZjZkelg1eGhVTDhR?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzek92NzAzcGI2MFVSRHVBZEM0UHhJZGUxVnFtWHAzVVpaY0JSbDk1QTg0UGZxLTFXVktJY0QtdGM0VFNFM1FvcGdpdzR2MzYwSTY0RkFVMUtJUm9iVWZFQUI3dk03dExSM185ag?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2RFTnV4S3FLVFVGdVQ4NHgzRmNDOVIxaXE5WjZXM0pWWU4xMDRHU014VUhaR1U0Z2dDMTAzbU5Gc2xpSDZNNTUzSDdNelBOcHN1dkg2Rl9RUUI2SFQ3U2M3YUpTQVp5SVU4eXpENTVxQlRnMG80a000d0tkY0Z4M2NyOHJyNGJWV3Y3V0pTWnRlVlZlbzlqam02eVZmbl9rUGtzRmpWejJwOHRsVjl0Z2tqdzc4TEFNRmfSAb8BQVVfeXFMTlltaVpkdm5IOWtRcjVXLW82YnVLRFpwc0JQNmdRUzBiRnVEZWlaalVjUmtMVFV6aFhuZndnUFNaam5mc2kybjNfZjlVY1ZsbmtkU2NTSVlyZ2EtSEszajVjVXBHdXlMWWJUbXJhc1hmOUY3VVpWRklvNEZ0aXN2SGRFVzl4X1lIZ0FwYnlGeUg3bFIwYWlSTmVOV3pSMWx2ck9hZUlxWW5xVXdtVjJJeTk2cG52VTlyVlJnbmNSVjA?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWXFnZ2FtamVWWXdjLTFxZHdJZWpqeXVoMnhSaTFqTHVHcmZLUy1LUC1CdUxMZG1pbldxajU1Y21hNEJhWmFvcUFtWDFHNWZZZWszRDYyeGpabXAwMnpvaldfOVJ5ZEpSU3hkSkEzc3NrUlNfclREZnl6eVZvTzNyR283UlhRQ3c?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSGEwUTFGcmpud1JJUzUyeDFwR2VmcTdkTWMzdFB4T3FkTUpHcVpvQ19ZcEFOM3FqaTJwdDM2NHlIZmIyakR6Wk9WLVdFMG5JUktIYk1jMVNrMXNKNkh0QWd3b1U5R0VWaUU4bkdOem16SlF5d1hoVnJsTU1Ed2Jwc2xpMTV4ZTd2UTFLbnI5WWpDcWEyb2ZIa1B4U0RKTHFSeXo2M1BLVVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc2dkX2xHMGxqZDZjb0hyMmN3SW9fWm1HWFRXTkhtQndHWS0yeWk2TzQzREJQWHNrX0JoWXpSand6RW93czkza1ZzMHJ3TWdnSW85MXkyeFNVSzhEa3NCdWZfbVV0TWZCUkFLU2pBdGEtdHlWSkQzWTFJcGxQYnRLX09HZDR2RE9LZlBIQjd3Z1FzT3lWTThGdWZoQVJVd1I5NUF3QnRoYkpjekZiTWc5SjY0SQ?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OOHZ1LUZoaXBwUG9adVRhU0tXR2o2X3ZEODFxNVdRY1hXMDZiVW1TZ0JPV0pNeUlIMFltMmZKTDFxY2JZNG1LMi1Calc3aV96alVnQTh3TExHV3o3cDg5eUlWMEZnS2RWbDktdTBIMTJTX0dQblE?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aMnBmak51V3ZLcU92ZGFDZEZKcGxyWjQ0VHJ0N2U1UlY1RFlLSUpfTXZpZllwNm41eXpEM3ZBdlpPZkExaFZHQUctcTc3T25qX0hfdlZETEdHZGM4VzNJMDZ6ci1wYjAwWG5rbFZXUi0tYlM0dWc?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GQ2wzd0oyeklHS3VTa2dLLURCODZBN3JqeHBHWHR3MXNGRjUzSkRzT0JOUVJQeWxEbjZnMHV2cmxpajRZQlY4QUthc09iVUtESTdlUnZLUXhqdEpadXdtdk5IUnBlRjBWUEl0OXMtcFFERHBUT2c?oc=5",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeVVqd0NKbTNEaTRUWmRoRGdTZEVMWnZ1MG5aQW1vZE5FV1VBNUYydzRkX0VNbXNzcVVlV2ZUV3JLMGhYTEFFQjlFU0hfSFEyWnlqNzlVVmYwbU1WQXR5RFVaWVlZV2lFeDQ3WjdvOWxFMVZOTFBjYnYzRVJSTG9MbWFwTjVFY0JjOVIwVHg2eGkzZ1lUQ1VqbUswdW9EcTlFLXF1R25YNV9PeTItUWt3ZnRWb1FyaTEtZHVzWHBUenB2VGVFX1Z1bEZ0X1F1NEp6ZnI1V2lGazlTNTIt0gHiAUFVX3lxTFBnOFh1a2ZyWm0wTGk0M3F5bnZ1aDhaWk1OUlVOOUhwQ213Si1PVko0RWFIaTZ2UTI3TmNmZURZdHlQU1RvcldGOXJNamtFa0J6Mk10VXQ1M1F5SEZpV19lSlNrYjd1TC1SQ2VYaENlSEdXS0k2azNRSlFlanRHc1pQcHJJRjhVUHRQTnNmWW9FYWJoeWtEcEJ1el9aQUNRTTItcW03U1d0SEwzbmIyQ2NBSHFqbExJS0luaGx2cms5cWNKOGZsV0lVZmpQNU0xY2VJclpqLWxta0NJbU1CZ2tXUGc?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYzk2LXZfV0RFVGE3SmpBQWVNaEZTTFp5NVkzVEd2NFdrOGVPbVpOejJqbG5MNk9URG1kSGdBNTMzOWhMeEs4cERBMUxWSTBOaTNJcXluUGtNSUJBRjNoRHhwUHBZN2dXSi12YWNPbDlpMzhLVDFHZ0ozWTUyVHR0bDFhVWt1bzZ0a1hISjB3Ym5BSTJBZUNDcWRkeGNQcU00LVYxbzN4YURlUUtncG5mYmxiZno4Q0F5V09CME1PRW9MaUxGS1dlbm5NQ0RTUnFyTXFKX0o1VXQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRk8xbUpzWkpwTHRqLV9EcEN3cUl3T0RVQVpYWXBxRDhjdFpMVjd3cnBEMXQ3ZmNtRmtnUkZCSXhjSXFPdzR1MGp2SElZdUdEOEFkWTlIQXptWHJJYmxwaC1BWS1hcFREeFp4NnVHbE9BQXY2ZzNjbU5Ea0VfVW9LWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQXR2ZW9VYzlmdjZkS0E5ZFViV194S2JlSFRuY0pEaTg4Wm4ya0t5WjJOd1Q5RzVvY3hYWm5ySFE3YkZqY0dXelBGbjZsN3dwUFJjZklhWVV5anNicU9Wa0pxY0poSWEtejhBRkoxSkREM1RheGx3UkFfdEtscjI1UWlweV9TTTRQal9IcUFHMERYS0xEUjIyV21vVWlUNDNZWTJGbTZXZml3U19nY25WR2ZoOGJHNnU1TWpDaUdHUzRtWXZ2TGsxZFpZMmE4X0VjSEQwTEhLek9TMm5DcC1JdTBuZzY2ZXlva2hwdFVGbWXSAf4BQVVfeXFMTWk5OFFnUk1lQWFwRWFRSjdNcGw4S0IyUGtyZUVpclRic25vXzJJNWtOZ1NKMU9VVnZLQ1hMN2toX2laeUtuVmNDbUNSUVQtbTFWNmI5Z2RkU0ZNendKWmlLVnNyWjRDamNqbHkwQ2szbUlWeHJhcXlROWctbXFZQkw4b0xidDVXajdqQW5aaVN6aTZJc0VQUmtzYjZuY0V4QTlFbmREQVdqQ2lpSmh0SVRJTGFmVU1GVnlqcVdLeWpISmhjSGxCZkdBM3lnd3ZkREhMQmRHeldhQ0R6bEtiajBjc1FxWm55cHlnRTlwVXNjTU5xeEEydGQ2WUpOdGc?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakRON240eHBoQ2hUUjc3S1M2V2tZZmJDeEFlYjVQcWFaQVIyWktSM090UTRLY1pMMGNseEVwVF9pUldCSTVWaWFLUm9BOGROM1YycGpldG91SGNYVElOa1ctd3NuX0JEbGM4aUJCY3huREdrNFBXM0liQ1RIVmFyQzZoaGV6OW1TZXNsbkRLQkp1d01lZmMwUlQ3VXZmZHcwMTFjRWtEbw?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wWHRaNGxvR0VqazBjZHVqd1VmS3FvNXJjUjJqcUlibTJ3Vm9iaTcxM3hIbl9DNXV1WjFrUVpaYnFOejVBMlBvOEYwelZicENyd3FIZnB1NktsODRFdFc3Z2FaVm9DNHZkc2hSNWpuWlUxcWZfbE5Xdk5fTjVZdw?oc=5",
+    "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light",
+    "https://construct22.com/",
+    "https://www.xataka.com/espacio/carrera-inteligencia-artificial-no-se-libra-solo-tierra-china-acaba-dar-otro-paso-espacio",
+    "https://herecomesthemoon.net/2026/11/whats-claudes-fursona",
+    "https://janlukas.blog/posts/ai-self-hosting"
   ],
   "fallos": {
-    "Microsoft IA": 3
+    "Microsoft IA": 4
   },
   "fallos_avisados": [
     "Microsoft IA"
@@ -1030,7 +1054,355 @@
       ],
       "n": "nvidia hits pause on chip shipments to southeast asia",
       "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "2027",
+        "artificial",
+        "camara",
+        "com",
+        "fecha",
+        "fisicos",
+        "galaxy",
+        "inteligencia",
+        "lanzamiento",
+        "nation",
+        "principios",
+        "root",
+        "s27",
+        "sabe",
+        "samsung",
+        "sensores",
+        "sobre",
+        "sustituira",
+        "ultra"
+      ],
+      "n": "la inteligencia artificial sustituira a los sensores fisicos lo que se sabe sobre la nueva camara y la fecha de lanzamiento del samsung galaxy s27 ultra a principios de 2027 root nation com",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "accused",
+        "bond",
+        "bugging",
+        "engineer",
+        "million",
+        "openai",
+        "released",
+        "saudi"
+      ],
+      "n": "saudi engineer accused of bugging openai to be released on 1 million bond",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "accesibilidad",
+        "hackathon",
+        "lanza",
+        "malaga",
+        "mediante",
+        "mejorar",
+        "segittur",
+        "turistica"
+      ],
+      "n": "segittur lanza un hackathon para mejorar la accesibilidad turistica en malaga mediante ia",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "behind",
+        "gemini",
+        "model",
+        "neon",
+        "paid",
+        "tasks"
+      ],
+      "n": "gemini 4 neon the model behind paid tasks in gemini",
+      "p": [
+        "gemini4"
+      ]
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "advertencia",
+        "lanza",
+        "mientras",
+        "nvidia",
+        "putin",
+        "rescata",
+        "sobre",
+        "trump"
+      ],
+      "n": "putin lanza una advertencia sobre la ia mientras trump rescata a nvidia",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "funding",
+        "openai",
+        "oracle",
+        "says",
+        "statement"
+      ],
+      "n": "oracle openai funding what its new statement says",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "artificial",
+        "asos",
+        "compra",
+        "cuando",
+        "inteligencia",
+        "quien",
+        "zalando"
+      ],
+      "n": "de asos a zalando quien compra cuando compra la inteligencia artificial",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "about",
+        "anthropic",
+        "first",
+        "investing",
+        "make",
+        "move",
+        "portfolio",
+        "thinking"
+      ],
+      "n": "thinking about investing in anthropic make this 1 portfolio move first",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "279",
+        "470",
+        "alone",
+        "anthropic",
+        "billion",
+        "donations",
+        "employees",
+        "hold",
+        "pledged",
+        "stock",
+        "total"
+      ],
+      "n": "anthropic employees hold 470 billion in stock pledged donations alone total 279 billion",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "after",
+        "anthropic",
+        "billion",
+        "breaks",
+        "couldn",
+        "days",
+        "four",
+        "hold",
+        "ipo",
+        "issue",
+        "listing",
+        "price",
+        "record",
+        "stock"
+      ],
+      "n": "anthropic breaks issue price four days after listing why the record 81 3 billion ipo couldn t hold up the stock",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "being",
+        "california",
+        "nuisance",
+        "openai",
+        "public",
+        "sues"
+      ],
+      "n": "california sues openai for being a public nuisance",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "artificial",
+        "ayudar",
+        "clases",
+        "grabar",
+        "inteligencia",
+        "ley",
+        "permite",
+        "profesorado",
+        "puede"
+      ],
+      "n": "grabar las clases lo que permite la ley y como puede ayudar la inteligencia artificial al profesorado",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "artificial",
+        "contenidos",
+        "inteligencia",
+        "lleva",
+        "nacion",
+        "plataformas",
+        "tribunales",
+        "uso"
+      ],
+      "n": "la nacion lleva a los tribunales el uso de sus contenidos por las plataformas de inteligencia artificial",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "agent",
+        "anthropic",
+        "research",
+        "reveals",
+        "risks",
+        "sandbox",
+        "security"
+      ],
+      "n": "anthropic research reveals ai agent sandbox security risks",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "anthropic",
+        "become",
+        "foresees",
+        "future",
+        "humans",
+        "lin",
+        "paid",
+        "permanently",
+        "researcher",
+        "tao",
+        "unemployable",
+        "will",
+        "without",
+        "work"
+      ],
+      "n": "will humans become permanently unemployable anthropic researcher tao lin foresees a future without paid work",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "assisted",
+        "drops",
+        "has",
+        "odds",
+        "physicist",
+        "scientists",
+        "stanford",
+        "theory"
+      ],
+      "n": "a stanford physicist drops an ai assisted theory that has scientists at odds",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "after",
+        "anthropic",
+        "cyberattack",
+        "finds",
+        "hold",
+        "knowledge",
+        "models",
+        "still",
+        "study",
+        "unlearning"
+      ],
+      "n": "anthropic study finds ai models still hold cyberattack knowledge after unlearning",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "breed",
+        "chip",
+        "light",
+        "models",
+        "runs",
+        "using",
+        "waves"
+      ],
+      "n": "a new breed of chip runs ai models using waves of light",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "back",
+        "behind",
+        "chat",
+        "group",
+        "talks",
+        "where",
+        "your"
+      ],
+      "n": "the group chat where your ai talks behind your back",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "acaba",
+        "artificial",
+        "carrera",
+        "china",
+        "dar",
+        "desde",
+        "espacio",
+        "inteligencia",
+        "libra",
+        "otro",
+        "paso",
+        "solo",
+        "tierra"
+      ],
+      "n": "la carrera por la inteligencia artificial ya no se libra solo en la tierra china acaba de dar otro paso desde el espacio",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "claude",
+        "fursona",
+        "other",
+        "questions"
+      ],
+      "n": "what s claude s fursona and other questions",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T07:01:04.738238+00:00",
+      "k": [
+        "again",
+        "fun",
+        "hosting",
+        "made",
+        "self"
+      ],
+      "n": "ai made self hosting fun again",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-11-26T22:01:03.898568+00:00"
+  "ultima_pasada": "2026-11-27T07:01:04.738238+00:00"
 }
