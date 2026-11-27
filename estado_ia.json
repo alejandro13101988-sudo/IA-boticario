@@ -140,15 +140,21 @@
     "https://www.xataka.com/opinion/no-pais-para-centros-datos",
     "https://www.xataka.com/empresas-y-economia/taiwan-sufre-mayor-fuga-capital-extranjero-su-historia-ia-gran-sospechosa",
     "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-    "https://www.xataka.com/robotica-e-ia/gptzero-pangram-se-pelean-ser-mejor-detector-textos-hechos-ia-he-probado-basta-cambiar-unas-frases-para-enganarlos"
+    "https://www.xataka.com/robotica-e-ia/gptzero-pangram-se-pelean-ser-mejor-detector-textos-hechos-ia-he-probado-basta-cambiar-unas-frases-para-enganarlos",
+    "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTzljR0lpUmFJRENZWEoyTDdUSFZpQ0tfWmltV25tRGNCa19RekZmWmdHc1F4NnY1SjVCakNvZUpDUWxyNDFYaU8zSy13YUdscDFjR1ZuaHEwSzNwaG9hQzZoenBVUXFVNlE0cWVmX0xHalYwaFdSeENuM3F5ZHZuNHBRbURvVjFYRnc1ejE5dERxU2dDUEx3cG8yeDR0UkVqZ281alpLTG5rUGhoVkxCNVh6eTJudWF6MENPd3V4clhGVWh1YlE?oc=5",
+    "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
+    "https://twitter.com/michael_nielsen/status/2126359767362748777",
+    "https://www.xataka.com/robotica-e-ia/eeuu-se-va-a-poner-dura-para-evitar-que-gpu-nvidia-lleguen-a-china-esta-vez-parece-que-van-serio"
   ],
   "fallos": {
-    "Google Noticias · Español": 1,
-    "Microsoft IA": 6,
-    "VentureBeat IA": 1
+    "Google Noticias · Español": 2,
+    "Google Noticias · Laboratorios": 1,
+    "Microsoft IA": 7
   },
   "fallos_avisados": [
-    "Microsoft IA"
+    "Microsoft IA",
+    "Google Noticias · Español"
   ],
   "iniciado": true,
   "titulos": [
@@ -2126,7 +2132,89 @@
       ],
       "n": "gptzero y pangram se pelean por ser el mejor detector de textos hechos con ia los he probado y basta cambiar unas frases para enganarlos",
       "p": []
+    },
+    {
+      "fecha": "2026-11-27T22:01:14.017588+00:00",
+      "k": [
+        "child",
+        "generating",
+        "grok",
+        "images",
+        "porn",
+        "revenge",
+        "sex",
+        "spacex",
+        "states",
+        "stop",
+        "sue"
+      ],
+      "n": "states sue spacex to stop grok from generating child sex images revenge porn",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T22:01:14.017588+00:00",
+      "k": [
+        "centuries",
+        "collapsing",
+        "days",
+        "into",
+        "math",
+        "research",
+        "science",
+        "singularity",
+        "upon"
+      ],
+      "n": "ai is collapsing centuries of math and science research into days is the singularity upon us",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T22:01:14.017588+00:00",
+      "k": [
+        "asymptotic",
+        "euclidean",
+        "geometry",
+        "pdf",
+        "spectrum",
+        "tensors"
+      ],
+      "n": "euclidean geometry in the asymptotic spectrum of tensors pdf",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T22:01:14.017588+00:00",
+      "k": [
+        "book",
+        "down",
+        "his",
+        "michael",
+        "nets",
+        "neural",
+        "nielsen",
+        "took"
+      ],
+      "n": "michael nielsen took down his book on neural nets",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-27T22:01:14.017588+00:00",
+      "k": [
+        "china",
+        "dura",
+        "eeuu",
+        "esta",
+        "evitar",
+        "gpu",
+        "lleguen",
+        "nvidia",
+        "parece",
+        "poner",
+        "serio",
+        "van",
+        "vez"
+      ],
+      "n": "eeuu se va a poner dura para evitar que las gpu de nvidia lleguen a china y esta vez parece que van en serio",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-11-27T17:01:07.909593+00:00"
+  "ultima_pasada": "2026-11-27T22:01:14.017588+00:00"
 }
