@@ -216,10 +216,35 @@
     "https://github.com/RiccardoSottini/AffrescoUI",
     "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
     "https://scriptor-pro.github.io/luciole-mono",
-    "https://malspark.com/blog/malicious-gguf-models-hugging-face"
+    "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHBlOGpyYUN1ejAtMDFJRHA3UUpoRE9HRDFCc0JXclRWTEdfbFpmUXgwZENjU1FWZWNqZVVBbm43aVJVR05fTWxQQWNpblg3UGFJR1RCZ29KaEJXd3hsSXBRcnQzZjdDNnN0Njk1ZFV4cXNpa245bVBZYjFTLVFlUFNJYUphdzJleFA5SFh3bVYwdTg1X0ZuV3RlVlJ6RW9jZ1dR0gGoAUFVX3lxTFBjcV95NVI5WGc0eXFocHIyNlN4ZkF0Mm93WjdUV3hkR3dLRl9LNnRVZGVfQ0loQjJhNkswQjhTSmZKa2pIY2x1NGQ0SHdvTDNDOHQyOHI2MzExNWFVSlJZOXQzX3VZU0JZeGF4cWVKSE1jT1VLYVBKb1FDc3lUWU9wVEhrRUZnNXVXT3lkLWt4Q2FGRmdybWF1cmFxRllQUzFLZGdPcmpYbA?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aUU9fVjh4Z2Q4dEZkaXdqQW9McmZGeldtTmhqWUZ6cHFFMjJja01PSWdsYUVuYmZmR293V0JjYm1FYjQtNGFyN2FRajU3eE1scW1vOW1Gd0RuVldqMFJaSkpWZWpNNUFRZ0VmY2tQdw?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdEl4ekVCbS1CeURFSXhFTEl4N2MwelVLVTNNNklNRnAtSXNicmI0NU96UzJic0s4ZWZHQ2pnd3duLV9kOHl5eUkwUmo2aXI0MVBNcy05VVV6NmFSWW1DZm9DN0dpMnFRVVNIcG8zWWJGaEdaVnlVYTktSENvY1QybjVfSWxDRjl0ZHJfYXNaaUxVa2xwTFlPZUpGUVRBa2c?oc=5",
+    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYktvdzRFRGZiM2xBOEVqMHVrV1pBSGQyZkZwNnd4NE13WHBkek8zRFJIWnlZVkN2TENsNFFrVFQyMi0wNGhaRnB0LTJjUzdLc1c5NnlQMzBiRDFkdEktZFRGTXVOOVJ4RUNDQmhZVlVIeExfTlJZd19zcVJzcDUySnI5NkR4aWlwelJCMFUwRGlZclJteUZLaGZuOHhPazI1U1NiSEFJUkxlekxNOWVaaWxEWmlhbzZPc3dfZktjRmN4eFR3RHNVaFBGaFFCT3pncXpiUHZOT1lpb2xmOFMxVURXRGkxbC1NUmI1bnY2cWNrMnFfQWdFS2ln?oc=5",
+    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdnpGYkhJSlgyZHVhY3h5ZjFUNHA2bGoyU0hiai1VUWF1aHYwbHdiS0trOTFqUEZTdWowRjJPbkctUDFmMGg4V2xPZkRCSTlOaWlndXU2SV96R1NmLW12NGtrTlQ4b1ZnRjFEcHhDUHRYdHZTWEc4SkdYWWFxNzRsTXgzTnZSZzVjYURpRHk2Zm5HZmRvU0pUbjkyRXRqZExNMXlFSmZTYWdaN3JPYmE3TjNpS3U1LWNNQzJJTzlkeXFsamRVR2hmSGkxRzFKSWxGMVBTX0ZRQ1BIakk0aHN1b2Q3VU84aEtvM21GZllMRkJDZjBld2pzRA?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWWp6SnNKSHJoVjZ5ZDdVWWFZcFBEMVpCRmRDLWVxbzUwelhmYl9fMTc4cWNTaUNveG4tRkJLSEdybEdPRV9WaXhWQW5ESXlfXy1laUtVLVFad195S2ZCcEtYMXdEVXpRMTU5aC1nSWZrd3FJNElqbDdHNC1LT0lBd0hTeEhSLWV5al8wZl8yS05XTExKWjJlNi0za1ptZmxLakVxMjVwcERIWFBFLXZmMXdBeUxScDlnZ2c?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ2FtM3hGaWVRdEpZd0N6ZVFzb0NoVTJQbS1aYkVOWERxaGRGZ3ExX21idzNOVV9hT3ZsdHBLQnJHbm1EelhYai1sTS1iZTA4WV8xT21IdHE0NEJuQ0NtVjNjdXRQcEhydV84N2lpM2o4OUpITXpsb1pOaUVrR0J6WQ?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Xa1djQThQanFGdjZOcDZmbW9YTzRsNjlQRU5hMjlBWUJwWWxqTURNWm91bXlUcWhoMHV6STZhWUhaOERGN2tWLWE0dV8zc05TcGhXcHFiZnZrODNUQ0ZrMjFUZ0YySzVwT0tjMHpUbw?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeUQ4X1FVc053S2RtYzA4aGZzNGpfM1RIM01WckJvOHpPdjRYNE5aUnNOd0ZYZE0yYWJEcmdyRE5SMmFSX3pabkg4a04zNV9BeEM4X19fa2VsTWQ4ZVRYWjZpbnFTd1VKSnZHSmVBZ1VDV3k3bG1LbV8wdU1jZFkwVEdrY21Wc1hOX3h3RlViLTAyaGprTmFtaDdLMklJSzI0WkZwRmJLcjZ1d2s4cWdseDZaWnBhd29UNnFzQ2FTR1NvWmprRXdQQVJfZGd6WnRqa0ZV0gHYAUFVX3lxTFBpamNTLWlEakJvQWJ1Yk1Ra1M0aXpSTEUyLS1FWnJkWENNdlRRTlUwdU1MTzlLR01RYjM4VXNJWUVQSWlqZWJBZWVHTHFaSHpLLVpOLXN4eEdpQVd4NGFXTEdqRHF5aThQVlA0UG91UUhMSVE1bnZnX21ITDZhaVNURlJ3dTdtMmxITUNUbkFwNFpHQktlaFBXdTN0NU45d0xEVndCNFUwQlRzQlh3NTVrOGsxVVVtc1oyaEVRQXZjbnVXNjBJSzRVazlYTDZfZ0dmVUxDQVZ6MQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFNtOE9MSFBwT1ZsNGtSYjNoRDNLUHl5VGNkcjJ3WTFjRUhaYkg4bjZCOTAwRzlfTk4ydXlpWE1XZlEyLV9zVjhHcldKSE5zQ3piNkN1Ymg3RG1yZTdyMDViQVRBZmhPN2czSkxWVXl6RVFobV9kdXY0Rlg3cHpJRnJwcDJVdnNrS1VjNGJxRC1sUGlXVHpCczlXd0FzNWFWUzJPa2Y1bkM?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN3c4SmFkQ1k4clRWVVpDSjd5M25qdncxVnhlb2xldUxBN2pRLU50TERKTkIyVEo3ck9nZnowOXdvaFZKS0laY1pRd0N3emRuSHg3UVF5T3dMTVZvX0ZIOWtfa2ZSMVRaZWJBb3prR05oTE5ONHRoeDMtUUNVeTlkNlVnNzFYWnMwUTRMTUR3RTFLUjg0eHdpRmVBZ1B5R3FtZmVTRldKc2JZcmJXMjN5Zkw0R2VyYVZXa1ZTS21mQWpjQlJTNnN0dXV2MA?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmFYbmRYX2g3blV1OVFTMWxzaHd0UTU5NDdYSXVZMTE0dng2OUZjYm5YRFZJdFF4T0t1WGcwdFlWTFRwejZ6Rk9Ga19RSWNHS0xoTFVVdDMwR1lvR2g4V3NHc1hHaDFZamM3dzhSWXNBR2NwaUt0czVVVmtsMmFZTmc1aGI1b2lYWlVvUElLTGZteWlfNnFrUXVEY1E1WkhJeG1GeWZrWkFoaWplV3N1Tk82Tms?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWEzMFVUbVU5WUl3dWNRanZOZDIxNkRaSUxjSmJHV29wS0d0SS1ZR0tNWVRFM2xiUnBnN1otVkNyNGUyY3J6THNCYnl5bWttdUttTUJySnZ5VUtUNnFCOUR3ekJ2X3NsLWRUcURkcWs4OEozei1LOHVHbk0tQTBhTGhRMk9aVXd6b0JmUHppOEQtTzNjc19XR0o1X3dkRU82SUxqOGdfc2EwbWlPY2VnUA?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSEhhZHowWXpRZUlScUpRb19QQTU0bU5pYVd2RC04VENRdlZqeVc1Mm5hQ2VWWEhtdDc3cVBEdm45Mm1HRlR1T192UHRjbDZfUjlNUFhxR3N5YWRoclRKcjhXNW1ZanVGanZFdlh5dzB5SzZrdWpPbDJUbzhhcWNhMDEtVVhxVVRQODRDdC1uZmhncDQ0RzFELWRTQkNHNHhGZWRmUllaWEt2TG1pdmJDQXp3aXNjU3hkbTR3d19jOA?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWZBVm4tdlNsaGpwQTBoc3owdS1xSHlvajlTNkJwaGl2YlEtaWI2S2xSeXZQR2ZJYVNYQk1SZlF6QXJBaG1SbWxwYl9HNkJtcEFnVVZmRGIxRHJ0MGUzWUlrNFNBMGpWM2w1eE9wNWdyYk9GV3hmSzFGMFlWT1d4STd4Q1hCY3h2T2FOblhQQk9NdllWcVFOeEtaOXh2QXdaTnRZdTl3WVVoNXh4S0E?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS2F4M29XNF9iTFctUHIyUzdfb2tkdDhqU21hdjdYUlhhbF9hMlluY0YzdkJzQVJVYlM3ZVFKZ3JiSDlodDZSeXVYMTdNd1BfV2xKVmNGYTFRTjRTVWdtYXFWVXN4UVlKaXpaeFhiMk9xb3djVERUWnlUS3lNU0dtbzZBT2FkZ0xrcUkzZmJyY3dtWUtra3c?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWWVqQlR5RGJwaFZSVWJXcGNsSTBHT244dHVMVElmbzJQWHNaTTNRRndkQVRueDVSZENRaExRQUw5ZzdaLWp2UFh5QkhfRmMzWTdCSFl0UVU3SlE3ZGQxem9SbUhyaFlucXQ3czVJdkt4NWM3RWt6T0FVSDhZUVJIQ0o2aVBVX0FzRGRNamdqWUpGdmNUMXZvVVp4Y1MxMFln?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFNYbVlmZ1RHRnVIY0VPRmtBY2F5dkxlS3d4cnlicVRMeVRhbEhyTVZ0MzY1NnJFeUhNRnFPYTR6WGhQcWJpWDJwZlY1QXZ2QnpBeUlvU3dONE9nSzRiTFNPVEMwa0RlVUk2M3FZTENqWmRFOF9VSXdiRXVoTjZtNVUtbzl6ZDNLMGotNV9UZ0gtd20tbDc5Q0EtODN1amdqYVgyd3pyVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiREFVX3lxTE1DVXlhTGFSam1BWGJ3eG1HUkhJU3NaNDV1c1JzdHJIVE1wLXFlMVJwM2hodWJOOUU0a0VpXzZYcmphS2Y0?oc=5",
+    "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnpIeHhOSklKSWdIeXdDYXVERl93NW5RMnpEYzlnb2JRWjJKdkNkTndNcDVXeDR0VVU4T0t6SVlQUlZUdGRXaDI5dnlnQ3FuOFNPd3lQSkszaHk4SFdieVJsY2xhZzdTWUpMOWJOMU9XVjJId2hYZnhEbzB2WEJFRUczRFYyenVKRGx0a2FtaF9kVTdVcjdpbDRqWG1uc2lK?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUVN4bUFSV3I5NkdGaFpJTzBIRTdPZ0gwV1RYNTBncnRra19STUdZZE43NWpqaUVJUWRDSU9iNklhQ3diZGZOd0cwLTBzR3VtZ1htaHQxdEVjUVUyRDRQQS1pR1llUC0wVkRTbGtJam1HNmtGdUd5OFl4T3lSYS1nUDdCS3h6dy1EbGowNWFuTk5tLWZWNkdjMHRaVTRYQV9mbnlQTHFwdlM1cThlSUV5RURlZERTVjdPODBUdVJqQmtxYVlo?oc=5",
+    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+    "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"
   ],
   "fallos": {
-    "Microsoft IA": 10
+    "Microsoft IA": 11
   },
   "fallos_avisados": [
     "Microsoft IA"
@@ -3046,7 +3071,258 @@
       ],
       "n": "gguf llm models with hidden malware on hugging face reached 2400 victims",
       "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "artificial",
+        "campeona",
+        "debuta",
+        "hielo",
+        "inteligencia",
+        "llega",
+        "olimpica",
+        "pareja",
+        "robot"
+      ],
+      "n": "la inteligencia artificial llega al hielo robot debuta como pareja de una campeona olimpica",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "aplicada",
+        "desafia",
+        "madrid",
+        "ocho",
+        "pilotos",
+        "presenta"
+      ],
+      "n": "desafia madrid presenta ocho pilotos de ia aplicada",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "aschenbrenners",
+        "investor",
+        "leaked",
+        "leopold",
+        "letter",
+        "predictions",
+        "wildest"
+      ],
+      "n": "the 5 wildest ai predictions from leopold aschenbrenners leaked investor letter",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "analysis",
+        "billion",
+        "chip",
+        "forbes",
+        "metas",
+        "puts",
+        "server",
+        "spending"
+      ],
+      "n": "forbes analysis puts metas ai chip and server spending at 54 billion 81 billion",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "audit",
+        "can",
+        "chips",
+        "fleet",
+        "investors",
+        "metas",
+        "need",
+        "table"
+      ],
+      "n": "metas ai chips need a fleet table investors can audit",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "100",
+        "anthropic",
+        "headed",
+        "here",
+        "investors",
+        "means",
+        "nasdaq",
+        "qqq"
+      ],
+      "n": "anthropic is headed for the nasdaq 100 here s what that means for qqq investors",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "anthropic",
+        "away",
+        "billionaires",
+        "give",
+        "like",
+        "money",
+        "persuaded"
+      ],
+      "n": "i persuaded anthropic billionaires to give away money like me",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "anthropic",
+        "don",
+        "meta",
+        "over",
+        "owner",
+        "small",
+        "stuff",
+        "sues",
+        "sweat",
+        "training"
+      ],
+      "n": "don t sweat the small stuff owner sues anthropic and meta over ai training",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "apple",
+        "battle",
+        "countersues",
+        "distribution",
+        "intensifies",
+        "openai"
+      ],
+      "n": "openai countersues apple as the battle for ai distribution intensifies",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "alleging",
+        "apple",
+        "competition",
+        "counter",
+        "intellectual",
+        "openai",
+        "property",
+        "sues",
+        "theft",
+        "unfair"
+      ],
+      "n": "openai counter sues apple alleging unfair competition and theft of intellectual property",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "claims",
+        "claude",
+        "research",
+        "skirano",
+        "tasks",
+        "undermines"
+      ],
+      "n": "skirano claims claude undermines research tasks",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "compression",
+        "language",
+        "modeling",
+        "pdf"
+      ],
+      "n": "language modeling is compression pdf",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "flashcards",
+        "gemini",
+        "google",
+        "learning",
+        "notebook",
+        "reminders",
+        "study",
+        "upgrades",
+        "visual"
+      ],
+      "n": "google gemini notebook upgrades flashcards with visual learning and study reminders",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "agents",
+        "casts",
+        "check",
+        "companies",
+        "doubt",
+        "keep",
+        "meant",
+        "safety",
+        "study",
+        "systems",
+        "test",
+        "their"
+      ],
+      "n": "new study casts doubt on how ai companies test the safety systems meant to keep their agents in check",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "anthropic",
+        "claude",
+        "denies",
+        "sabotage",
+        "trained",
+        "work"
+      ],
+      "n": "anthropic denies that claude is trained to sabotage work",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "already",
+        "angle",
+        "changes",
+        "feature",
+        "photos",
+        "samsung",
+        "taken",
+        "testing",
+        "youve"
+      ],
+      "n": "samsung is testing a feature that changes the angle of photos youve already taken",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-28T22:01:05.045387+00:00",
+      "k": [
+        "accuses",
+        "apple",
+        "countersuit",
+        "openais",
+        "pressuring",
+        "unlawfully",
+        "vendors"
+      ],
+      "n": "openais new countersuit accuses apple of unlawfully pressuring vendors",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-11-28T17:01:10.882133+00:00"
+  "ultima_pasada": "2026-11-28T22:01:05.045387+00:00"
 }
