@@ -241,10 +241,14 @@
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUVN4bUFSV3I5NkdGaFpJTzBIRTdPZ0gwV1RYNTBncnRra19STUdZZE43NWpqaUVJUWRDSU9iNklhQ3diZGZOd0cwLTBzR3VtZ1htaHQxdEVjUVUyRDRQQS1pR1llUC0wVkRTbGtJam1HNmtGdUd5OFl4T3lSYS1nUDdCS3h6dy1EbGowNWFuTk5tLWZWNkdjMHRaVTRYQV9mbnlQTHFwdlM1cThlSUV5RURlZERTVjdPODBUdVJqQmtxYVlo?oc=5",
     "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
     "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"
+    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY2I4ZlJQd2UzTFJ4RzZyc1VBZ2pJbDRidjkxaVRuZDZ3WjhBQlFTLXZ2N25tRHVmS3Ewc3d6bnBFTGh3dW50UTJ2VFdVOFROWjQ3a0ozcFVqTjZ2a1hFTmFfcy1GUjRWeFA3WFV3VzZ2Uk5XSUt1dTRQdkpneVZoVXF4c1lnaWVrSEpGLXc0LWwyTUllWUJxMEI3OG96YWtOX25MeGlielV4eWo3RWEtUWk1RnBIeUlsd3U5ZHl2X2taN2140gHEAUFVX3lxTE5jYjhmUlB3ZTNMUnhHNnJzVUFnaklsNGJ2OTFpVG5kNndaOEFCUVMtdnY3bm1EdWZLcTBzd3pucEVMaHd1bnRRMnZUV1U4VE5aNDdrSjNwVWpONnZrWEVOYV9zLUZSNFZ4UDdYVXdXNnZSTldJS3V1NFB2Smd5VmhVcXhzWWdpZWtISkYtdzQtbDJNSWVZQnEwQjc4b3pha05fbkx4aWJ6VXh5ajdFYS1RaTVGcEh5SWx3dTlkeXZfa1o3bXg?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWXJ6c3pLZkhNVFVsVTNvX0xQdHI3R1NqRnJzUEVYSkxhS1FPWlBUM2tXalRKY1BHeWY5eUIwN0VXVjVNdVhDMEdNVmE2NHJpelFKajJxdXpsaC1laFRWVWpNTWxPZjlSWTdqekR2MElsdVJ5Tm9TOWhVRTFWM2ZUclpaWFA5Y2JFcEw5UUp4RkVkUVhzTkVtVzBQdnNocGVpRFlHOS1QRTdxQ25WZGNfR0FmRU83eFlfVEVsZlVCZkxUbThNcUxMNNIBzgFBVV95cUxPci10SGluWnU3c0gzNFdtZFROMzZwdG54dEtSemJ4UFFuZjYxMnlINV9keTFBam4tcldRRnFvOU5LT2taR2NheElfeDQtV0FIUkNnS1NaWjJ4N0ZxaWRTSkdXeHRPM2Qwc0EwQThJa0dHMlI1bUVib0hVTkpGSmxEX0xaTTlyR3ZDNlRRdlREZjVLbmxaQ1ZYcHgzdkE4OHlxUVhxMWVpNVhyRmJwbzFMTDNxWnc5bzRCS1RSXzNhMFIyUFRJZ0UyMGVwN0pSdw?oc=5",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNWg0TU1oZU5GY0NLNWp6cGplbnJLaVNJVHdndkxpSXRldEJvSWhiWjhwY09JSHk3WDB6ZklWd0liOVNMM1Qya3p4aGZXekJhWE1tT0lRSE1uVERzRlVFaXpINmpsN29jeUFxdGs0V2UtUXBPX3hRX0Y4WHpjaWFQT1FVdmlaclUzR1dNYUpMYmt0amVFdE56cGlkQ1YwMlVsZnBsVG5yeTl0QWhwdC1tVzhOZHVyTXdnRllhUEtLQ3B3Y3BsZXF5Yk1CZjFsWHJk?oc=5"
   ],
   "fallos": {
-    "Microsoft IA": 11
+    "Google Noticias · Laboratorios": 1,
+    "Microsoft IA": 12
   },
   "fallos_avisados": [
     "Microsoft IA"
@@ -3322,7 +3326,59 @@
       ],
       "n": "openais new countersuit accuses apple of unlawfully pressuring vendors",
       "p": []
+    },
+    {
+      "fecha": "2026-11-29T07:01:03.519070+00:00",
+      "k": [
+        "artificial",
+        "cerca",
+        "clientes",
+        "comercio",
+        "dejar",
+        "estar",
+        "hacer",
+        "inteligencia",
+        "introducir",
+        "nos",
+        "pequeno",
+        "permite",
+        "pesa"
+      ],
+      "n": "como introducir la inteligencia artificial en el pequeno comercio nos permite dejar de hacer lo que mas nos pesa para estar cerca de los clientes",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-29T07:01:03.519070+00:00",
+      "k": [
+        "artificial",
+        "comprar",
+        "empieza",
+        "fin",
+        "inteligencia",
+        "nosotros",
+        "pagar",
+        "principio",
+        "tarjetas"
+      ],
+      "n": "la inteligencia artificial empieza a comprar y pagar por nosotros el principio del fin de las tarjetas",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-29T07:01:03.519070+00:00",
+      "k": [
+        "arruinar",
+        "chatgpt",
+        "demanda",
+        "despido",
+        "errores",
+        "litiga",
+        "pero",
+        "pueden",
+        "redacta"
+      ],
+      "n": "chatgpt redacta pero no litiga los errores que pueden arruinar una demanda por despido",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-11-28T22:01:05.045387+00:00"
+  "ultima_pasada": "2026-11-29T07:01:03.519070+00:00"
 }
