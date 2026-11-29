@@ -244,14 +244,16 @@
     "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY2I4ZlJQd2UzTFJ4RzZyc1VBZ2pJbDRidjkxaVRuZDZ3WjhBQlFTLXZ2N25tRHVmS3Ewc3d6bnBFTGh3dW50UTJ2VFdVOFROWjQ3a0ozcFVqTjZ2a1hFTmFfcy1GUjRWeFA3WFV3VzZ2Uk5XSUt1dTRQdkpneVZoVXF4c1lnaWVrSEpGLXc0LWwyTUllWUJxMEI3OG96YWtOX25MeGlielV4eWo3RWEtUWk1RnBIeUlsd3U5ZHl2X2taN2140gHEAUFVX3lxTE5jYjhmUlB3ZTNMUnhHNnJzVUFnaklsNGJ2OTFpVG5kNndaOEFCUVMtdnY3bm1EdWZLcTBzd3pucEVMaHd1bnRRMnZUV1U4VE5aNDdrSjNwVWpONnZrWEVOYV9zLUZSNFZ4UDdYVXdXNnZSTldJS3V1NFB2Smd5VmhVcXhzWWdpZWtISkYtdzQtbDJNSWVZQnEwQjc4b3pha05fbkx4aWJ6VXh5ajdFYS1RaTVGcEh5SWx3dTlkeXZfa1o3bXg?oc=5",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWXJ6c3pLZkhNVFVsVTNvX0xQdHI3R1NqRnJzUEVYSkxhS1FPWlBUM2tXalRKY1BHeWY5eUIwN0VXVjVNdVhDMEdNVmE2NHJpelFKajJxdXpsaC1laFRWVWpNTWxPZjlSWTdqekR2MElsdVJ5Tm9TOWhVRTFWM2ZUclpaWFA5Y2JFcEw5UUp4RkVkUVhzTkVtVzBQdnNocGVpRFlHOS1QRTdxQ25WZGNfR0FmRU83eFlfVEVsZlVCZkxUbThNcUxMNNIBzgFBVV95cUxPci10SGluWnU3c0gzNFdtZFROMzZwdG54dEtSemJ4UFFuZjYxMnlINV9keTFBam4tcldRRnFvOU5LT2taR2NheElfeDQtV0FIUkNnS1NaWjJ4N0ZxaWRTSkdXeHRPM2Qwc0EwQThJa0dHMlI1bUVib0hVTkpGSmxEX0xaTTlyR3ZDNlRRdlREZjVLbmxaQ1ZYcHgzdkE4OHlxUVhxMWVpNVhyRmJwbzFMTDNxWnc5bzRCS1RSXzNhMFIyUFRJZ0UyMGVwN0pSdw?oc=5",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNWg0TU1oZU5GY0NLNWp6cGplbnJLaVNJVHdndkxpSXRldEJvSWhiWjhwY09JSHk3WDB6ZklWd0liOVNMM1Qya3p4aGZXekJhWE1tT0lRSE1uVERzRlVFaXpINmpsN29jeUFxdGs0V2UtUXBPX3hRX0Y4WHpjaWFQT1FVdmlaclUzR1dNYUpMYmt0amVFdE56cGlkQ1YwMlVsZnBsVG5yeTl0QWhwdC1tVzhOZHVyTXdnRllhUEtLQ3B3Y3BsZXF5Yk1CZjFsWHJk?oc=5"
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNWg0TU1oZU5GY0NLNWp6cGplbnJLaVNJVHdndkxpSXRldEJvSWhiWjhwY09JSHk3WDB6ZklWd0liOVNMM1Qya3p4aGZXekJhWE1tT0lRSE1uVERzRlVFaXpINmpsN29jeUFxdGs0V2UtUXBPX3hRX0Y4WHpjaWFQT1FVdmlaclUzR1dNYUpMYmt0amVFdE56cGlkQ1YwMlVsZnBsVG5yeTl0QWhwdC1tVzhOZHVyTXdnRllhUEtLQ3B3Y3BsZXF5Yk1CZjFsWHJk?oc=5",
+    "https://www.xataka.com/energia/he-viajado-a-toulouse-para-conocer-avion-que-quiere-volar-gota-combustible-funciona-hidrogeno"
   ],
   "fallos": {
-    "Google Noticias · Laboratorios": 1,
-    "Microsoft IA": 12
+    "Google Noticias · Laboratorios": 2,
+    "Microsoft IA": 13
   },
   "fallos_avisados": [
-    "Microsoft IA"
+    "Microsoft IA",
+    "Google Noticias · Laboratorios"
   ],
   "iniciado": true,
   "titulos": [
@@ -3378,7 +3380,25 @@
       ],
       "n": "chatgpt redacta pero no litiga los errores que pueden arruinar una demanda por despido",
       "p": []
+    },
+    {
+      "fecha": "2026-11-29T12:01:04.304848+00:00",
+      "k": [
+        "avion",
+        "combustible",
+        "conocer",
+        "funciona",
+        "gota",
+        "hidrogeno",
+        "quiere",
+        "sin",
+        "toulouse",
+        "viajado",
+        "volar"
+      ],
+      "n": "he viajado a toulouse para conocer un avion que quiere volar sin una gota de combustible funciona con hidrogeno",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-11-29T07:01:03.519070+00:00"
+  "ultima_pasada": "2026-11-29T12:01:04.304848+00:00"
 }
