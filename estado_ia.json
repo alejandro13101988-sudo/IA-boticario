@@ -263,10 +263,19 @@
     "https://www.genbeta.com/truco/pablo-rodenas-abogado-heredero-se-pone-plan-diva-decide-no-firmar-herencia-hay-truquito-legal-para-desbloquear-situacion",
     "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
     "https://pequalnp.com/pnp",
-    "https://www.xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos"
+    "https://www.xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos",
+    "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOFh3M3o3VkRCTU1CMDQzYVl2NGcxcmpaU19ZQ3NmbFpZOFRvdmxRTjVFNG1DaHdtTXhPdjJwOTZLckYtZ1ZhdC1IMFM5WGxvTUllcVFxR0hPVVNqNDl5WVJzTDFNOTNONjZUM01nYW5KMWVtaklmb3BXYWVOODhPTEROdFk?oc=5",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVUZ3bzN2QndqQjJhWVFzVFlFemVBM3U1S01mMVRZeEZNbFFIblhSTlFFb2JSaDRtYWc0SDdJUWhZT0ctWXdMWER0Si1sc2w4SWZsRzBTbVFtYlpvZ2lwc0ZNdkpMcGtlTzFCZnZSSjJsb3ZralQtVTNHME1LR1ZzXzhoSi05WnhLV2VIcnRRMU05Mk9jTllJUlFXNWxDcy03WWVzQzVBaERPODNiUnEtc0F0VDVZRkxOUlJnanpMVldaSWw3NXJxWW9EbkRZVkhJUHBsMEY0cklFejRyNmc1eWlXaE5DUUpm0gHuAUFVX3lxTE0zazhkYUI2R3N5cHBnTlVrWF9xZHZuYVVaTEpxbnctUlBUVnlkTE5RS0J2SlJHTWpUbGgwWnlmUWZhR0VBMHpQSERMcnU1RHVkcVNtUUgtU0FrWjBMSFlnd3NocUZlODhwUVBUNGowenlEMWkyVU4tV2ZLeWJIamtDclVxbWtDQndnempzSWJBMGtaXzJ6SnkxVE4tSWxOQkJsamhpeDBzWHpfVjMxUDNnelJQOGd6aUl1TkN1S0UzQklEd1Ixd0tUOWtqNWJoRmJXTnlXZGR2UnhoVXRpdXFFNVFocjF3MzlXYkoxb0E?oc=5",
+    "https://www.xataka.com/robotica-e-ia/china-convierte-ia-material-escolar-reparte-tokens-gratis-universidad",
+    "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+    "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+    "https://www.xataka.com/energia/ia-necesita-tanta-electricidad-que-noruega-ha-decidido-ponerle-freno-siquiera-tener-energia-barata-garantiza-poder-construir-centros-datos"
   ],
   "fallos": {
-    "Microsoft IA": 14
+    "Google Noticias · Laboratorios": 1,
+    "Microsoft IA": 15,
+    "VentureBeat IA": 1
   },
   "fallos_avisados": [
     "Microsoft IA"
@@ -3662,7 +3671,117 @@
       ],
       "n": "el ine ya permite conectar agentes de ia con su mcp oficial acabo de probarlo y me ha creado una grafica del paro en minutos",
       "p": []
+    },
+    {
+      "fecha": "2026-11-29T22:01:08.289611+00:00",
+      "k": [
+        "before",
+        "congress",
+        "huang",
+        "jensen",
+        "scheduled",
+        "testify",
+        "week"
+      ],
+      "n": "jensen huang scheduled to testify before congress this week",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-29T22:01:08.289611+00:00",
+      "k": [
+        "demanda",
+        "farmacias",
+        "hefame",
+        "predecir"
+      ],
+      "n": "hefame ia para predecir la demanda en farmacias",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-29T22:01:08.289611+00:00",
+      "k": [
+        "anthropic",
+        "aumentan",
+        "demanda",
+        "francisco",
+        "lujo",
+        "millonarios",
+        "nuevos",
+        "san",
+        "viviendas"
+      ],
+      "n": "los nuevos millonarios de anthropic aumentan la demanda por viviendas de lujo en san francisco",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-29T22:01:08.289611+00:00",
+      "k": [
+        "china",
+        "convierte",
+        "escolar",
+        "gratis",
+        "material",
+        "reparte",
+        "tokens",
+        "universidad"
+      ],
+      "n": "china convierte la ia en material escolar ya reparte tokens gratis en la universidad",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-29T22:01:08.289611+00:00",
+      "k": [
+        "bandages",
+        "body",
+        "closer",
+        "contact",
+        "getting",
+        "human",
+        "lenses",
+        "smart",
+        "tech"
+      ],
+      "n": "from smart contact lenses to smart bandages tech is getting closer to the human body",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-29T22:01:08.289611+00:00",
+      "k": [
+        "dates",
+        "dont",
+        "record",
+        "secretly",
+        "use",
+        "whatever",
+        "you",
+        "your"
+      ],
+      "n": "whatever you do with ai dont use it to secretly record your dates",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-29T22:01:08.289611+00:00",
+      "k": [
+        "barata",
+        "centros",
+        "construir",
+        "datos",
+        "decidido",
+        "electricidad",
+        "energia",
+        "freno",
+        "garantiza",
+        "necesita",
+        "noruega",
+        "poder",
+        "ponerle",
+        "siquiera",
+        "tanta",
+        "tener"
+      ],
+      "n": "la ia necesita tanta electricidad que noruega ha decidido ponerle freno ni siquiera tener energia barata garantiza poder construir mas centros de datos",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-11-29T17:01:09.706763+00:00"
+  "ultima_pasada": "2026-11-29T22:01:08.289611+00:00"
 }
