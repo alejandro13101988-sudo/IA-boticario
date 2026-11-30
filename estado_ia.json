@@ -307,10 +307,49 @@
     "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
     "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios",
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTm1RVmF4dkFMUUNyOTZZdVkxTGwwanFWaUR4Qm5WVEFBT1lPamR5d0ZZWnBoYWlHT2tsOEJLY3VkWndvLVpPVUdXVHlmT2pNeFVaZ1ZyR04zQ0VINGxCbEpNVHd6Z2R4eFcwcWw1TE5jalJSZ3F0NFZmRG95NTgzMmZZSGJUUWlWbE5ZdTRsa09NQ0NMc2lhdGpHdlkycFZHMTNGbFlGSjFrTTUtZVo1b2lDdlAyWndSNVhxSVZmMG1qejVIQkNkb0owcmtkLWdsVHZVbDRn?oc=5",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JREhBSHpwZDJYOWdKUFNJcm1CYUxqcnpncmZJX1pjd19ELThDcEFYdmdSTF9DSkRBckR4STg4cUpLSmktSW1hMnExTElMUHBCdUJMeQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JREhBSHpwZDJYOWdKUFNJcm1CYUxqcnpncmZJX1pjd19ELThDcEFYdmdSTF9DSkRBckR4STg4cUpLSmktSW1hMnExTElMUHBCdUJMeQ?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QVXQtM2sxMHd0N0RwSHlodVFSVDNuR2xLN3hmTWo1RUJ6SWg2SVk3Q2RfVjZYT0sxUmJ0UVp2ZUwzRzlFTDlsREg5aER0V2RxZlRwSDdlMjY2ZjN6Qm5BLTg1eEJxT1VhS0Z1Q2JJa0xHV0RVLS1z?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSjdpdVVuLWpNQ2hDRUlaS294N1NTX1dxd1JPa096Wkpqb2NoeWlzLThrUGloSGV5TUtBUWloLU1IR3FfYThLazJuYmljbmFLdEVNRzBrZXM4el9vVzRuMlhSdHliMEx3VVJUSlBwZDh4VFZZUkpqTFhGMzFEZVl1NWw3OEFBdw?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ1FkNGZoNHZNX1NoSVVUaGVYb0pYOHFQRGMtWmZSOVloZlJMTnNKRGRlZ3E1RGp0RzVLeGpLTTF2dml0RG5CcmRFMEFTeExKZUZ4R0VFc0VIQWRnOEZzOTdFV3dsZWNPak8xcm9ENnNYM2l4OFhuTDY1WkJaeXBEZWFmSUFSVGU5eERSQThIZkhzdGdUTE1UUndNYWNsQ1VMWnRweXZ3Yk1VMXllUUJ5ZG1VODF4RzRxTjJvajM3bW00WE9ZNjR1NWNhS3FFZU1QSVE0?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ1REQWZKUU9kTm1YZnB3aWFLS3RjbTd6cG5NNHQyM1cxOWNrdXZkVGwzWVVfQjNqSDl6aTJHUEhyUWlobGZfOFBFbTBMblFqSS1rekYwdG1GVVJJVUFGTV9OSHhwak1RLXNVRWVENG02UmYwNXBhUXdXREl3VWlXRXU5UVpaZXhtZ1JNUzVXTHVnamdlMTFmNlpOVXpQS2JqbWI3OFZyUTJFb1BnazkwUnBWajFJVmg1cE0wODlObFFmOEViaTNlZG5pVkl4SVB4MmZNRUFNNFU?oc=5",
+    "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQVlhX3lWOWdYQmJHWF85SWVXa2h3QndSeExnWlE1cGZyZ19iNnIxSk1ENGc2Z0xrNHhrdWxyczBUb011N0JrYWlMZG9rNjhoSWVEa19hdE92VFIwLVVJUi1YaHdzLWdZQ1J5LUZhVVlpQ3ZiTGZFOTUzeDctVWxaUzRPMUZUSlI0YUZFcVU4cEZEMExfOTZIaFFNUEI4N29mbG1xNG5adE1scjZTUEtEaVBNWXVZZVJMRl93cWkwWkwwektSdnUzaU5OYjRMM3IxazRlemR2U2dJcnJlZURxSkliVzhjU01wclNzeE1mMENOTGxqQjVvV09YSjhVb3p3UWZHQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMzZMTTlHX0FzWW80eFBvWVlYOVRWTXBqYVA1dkpBNnRhQ0VfMDB0c2FSTldsaWxfMm1ndkdrZW1YVEgtenlkUkZLVGp2aXgycncwRmlkcU1Tbzd6NlpZQ3A3cEkwQ1d3REdFQ1Q4RUlfUXk3U3phLWpWcnlYcFVnTnotWWR0ZlNqV3ZSb1YtbnJybVNJd0dpMjF3?oc=5",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYjF2bjZQMW11bnY5eW1JSTMzSGR4WUpiMWl6dnhUb3d0cTBzSlpLbWpHc1QzQmg1Z0d4dGNtY2pqRTJrc01manJQRjNHVGFYQmpTU0puZ09qcGRoSWZPbl92QWswRnREU0hCRTMybU5taFFvNTQ5UkpZMlVUU1NuMTY5RmdvLXVqcG04SWJIb1hTdVlzZzhXZTFmX0UybG9yUC1JcmJTWGRHdDFBQUNLOUxOVTVHYVAtTVp5UU9kanFOMUQ1U0E2UHFyMGdGcTIyQTl1RWVhVnlOX09acko4U3ltYVJya0hVdmc?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQkN6dE1samdyWW9uRk5INWxodXYxTk1KRXdrbmV1UWJkTkxwQjFDenh0TGE1amJNbzRDVFVRLUpyRl9VMnJPelliY25iSENiazN1ZjltSFA4WldqNU1pYWZkSkFoNXFzcGJibHh3bnM1ekNtX1N3NnRtbU5JMTlBTC03QjJPWTJkaGU5bXhMUUV2di01YUhaeHpWNXdicXpHWGJRaQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHdIMnEtdnRFVlU0RGxGX3BrRHF5LXRBVXIzR0NmMEgzOC1pNkxsZVZiZHRBeGRyVi0zMi11MU95VnJkamhpdEZTbXl3R3hzME42V3JYQm8xc3h2STJuNEdnRGJWckoxNHJ5V3dsTF9UN01tR29jWVlDSzI4cXRweXJCSUdTTDl0LTJaZHBISU5yTXg2UlRqUVFYeWV6YmhHbnp3TDIzbzRNWUhqUVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZTNYMkc5X3Y1TGJTbW1yT0ZMYWJvN1lTemxocmZLT1k0VHhJcnE2c29VaEVnUm9LUk5lb2ZPSG1EeEpSMjVwbWNwR3VobmY2X25feHRiQkc2WDJKdFhzRWhNTC1ybllmV0RLMHlRLUgtX0dEX0xOel9xTnZva0xvLVM2Y2dLa2dB?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNk1mc2RhNnlVMnB3MXVRcFg0SWY2ZW5qeWRDRTRUNVRGVkN6NHFSYnhBMUhFbEItekd4TWIwdDZsV3RmNUJMTEp1VXotNDJMLXRpM3NRMFBCclRvUjJlclpYVkVsTUpWeWtpVExUTTVmZlpScVZXSmxwZ0thOTEtRldqMzM3TDFTVUNHa2lUTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOEdlQXl5OEdCQjdGN1c5bV83RDBUbFFYdmJjYm5xY0U4LW5wQVFBVlBRTWJWSmZrcThuRlpHcklWT2hTUEJ6Rjk2bGFnLTJmMDhWVVlxU0o4LS16ZF9DNUFDUEJKekRmVGJYR0FNX0t2X1Q4bXlERHZrbTJHRmdBQTlueXRTRlcwaktJUmJuUUFKdWN3OW42UlUyY1RGNU45?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3Y3YWRnVHZjbW0xY1NnMWdpcy1XYmZaRjBpREJQc0dwRXV1RlRRWE1ocElZMGRGS0lHaWcyWVN4ME1Da0JVLTI1VnFKaThfWjQ3bW5sY1M5U2t6d1RnZm1HamZVUl9WemRvZ0RudDFlbWs2MFR0dEJXcW9vU0JUWHo4b2F1aWVvQVRLVHBn?oc=5",
+    "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd3NHNUFMNS1TZDgwSnZqbE9pTkZBQ24ydjQ2UEVJTW5QSkRUYk42Qldwb3NWQ1hhR2pWclpFdV9qWi1kOUhHbDVERjcyenlIN3JnNmt1RHI1S2Z6cHI2UVN6MEgyV1ZuWkNlY2FqZlhJYzVVSFhHY1ZOMGlGUDdIYkpXUUotVG51Y3FhUGhKc0h3VUUwamxIM3FR?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xcmN4eU1lck5mbXpBOHBxOVJwS21lQ2RScXIxcW42WWk2X1ZBOWFQUVplZ0NHZU42NXdpUDBPRUhTRUQ4MURRRXhzdEtpenRVT3V1S3NTOERkQWhSeTVkcDlobWNvVzF2WjJFLVd5NTN0XzY1ZUE?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNzNOeVlyOTJQOXVyTnBGM0x4RnhTc2JIVVRpLWNaTDdxZWstZ3JpSnF5UDNXX3BrZkFaMDVyOTBMb1Jyb0ZiVDNIS2hFYXQ0SWNrNFNIODVUd0tGNXZJQ2pKVTJTbHhjTGR4QlczaXhVNVUtajdTYnlLWEx6SWxrYkdvREZ3SVZtblE?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZW1YZkRscUxqS2I2N3BBS3hHVkdheTZDVkhOUGJoZmFOTjdDRFlBY3FucnFyMlE5YTJxWXJSd29KNFZ3U1ozdTNrMDYyWUpveER2U3VQQW15SlJaZUE5Y0EtcEoxVW1zaTFyQTAtVVZtWDkxR09Wa1VuQ0tEazAyUENFMExwSFdWVUxoVU5uZWhDMFdUNnE1UGlvT09JUlBQMTl5cEpKdkNUdW4zRUVv?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeHlvV2t4ak81MzhVa29xMWhSOUt3X0h0MXdQM3U4WjdDSGFBMTgya05VZEFlMjJfcFdhRmYtUm0wRkdXX2Y4UExWdEJ4dVNhWnh3WXVXeFlQeGF1eFRsUUd1aGE4MVgxUlVIM2lQWGk5WS1KTEdMZzJEQzJoNll6UWdRcFRCMTNqWnlVZ25yWmNUVE9sWXRReUNIM1luSkhxUzhXTGxUZG10NVpHYVYxZjQxUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZTkxcmZrN2lNclRZaWRmVUlEcThhWUxaaWFiSUxndEdITDdoc0ZEVnFCX1ktbUJfVmFQQUZzUlZ2RVFkUWptb21VdDhsMU1heXNaNi1IYlY0VmVnQURpZWNiN0hxNDdIcUd2ZXc2ZmlDT3JyWDZUQ1pjZXFXYnN5YlFqd1VGU0xoQ2hmU0pLRVd5UmlITXNJaE91cVIwVEZaRjZVTG1B?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwWVZnb0Eta1ZFQVZqNjFzczRkTzk1Um1FRndhVjVLVHBxV3J0bXMzTHNIVVFUcXJzdVUxZDFGdjFMaTYxV0pCYTVaTDdMS1d5WmI4SVl5QVNPdWJxSDFzSkRLMTIxa1FFdkIxRjIwYllscGEwNXc?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxONGk1aXFXbmh2cDF1RWRMVzZGTXZfMWhXV0cwVFQwNmluTHM5WkRpSnJRdUZrQV90Q0R4V1V6Y0VPME5aUEdXbXBvVTVZSGItSVZVZFAxeVJoaVdrZy1qRFgwVmhfbnZCZXVHSkNJTlVveUxHZ2tENWpmTkpZaS14VmtQY3dQdzFHQUFSdmVVM1dmM3RL?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYkRaLTlEaG9hN1FJeWVNaXlJZW4zZVh4WVVCREk4LUVzbUxQZTNDTGlWQU90VVNDalAtSkNRbXpHX05NckplZTRtaEd6OEpiZkljbnI2bldjZFNhR0FfdjN2cTVjdTdNLTJrTVAwUTlTQm1iaTRkQXhMVXc3ZGVpdUdCWFJ3QjlnOUhqaWFPeUdRVHJyN0llOEthTk4tYnhmYU5hVHAwOHMyWmVFSDVfMw?oc=5",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQR3AyUVB5aXhCTS1pNEJTR2pIeXZrdE10ek1GLVFYYnRZbXJtR2M2Zm0yLUdwWl9ad1BGT3k2clRNSlN1UTZqbmhLbFptNGhJLWRKWENNUFZQbTYwdnVWajJlT3cyaE9rNkFaMXIwNjlGTUJZci11OUJaLW1aSG5iY1NNUG0zUGIyVlY0dlRzMEY1OWZZSGZpc090bW1ENUVPa0JUVm1abmFBeHNWVTJJcWpPdHZjVjV0R0lDZzhNaDl5aFBGRnFfanVTODkzNmM5cVlKRnFja21ha1hzQU9ObllEc05IUEF0?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBeFI0Z2I1WDhCX1d3MjE1TmxXMTNQcDNJQWRvVVJqY0FHYWVrcmNDd050ZV9JZjIzNUhhNFNZN2FhNXp6ZDdfR2NoRzhtVW9Ucl9kc2JOdTk4enJMblNQSHIwM0VUdG9mb0p6TUtCZGZPb3h3SWc?oc=5",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWGoteXBFMFJxMGFpRzNhUU1lUjRoTmZpS0wtdkpuOU5EWEFubjQzRUVLbjBnMDBzZktTMUdZV1doV0c1U1VLRWQ4bjZxcVFwWEI1SUN6MWliWDNRbUlpaFc2Z3dKU2xTQUhlTjN1RndsSUVqeXE2YzAwTGwzUGJ0S2RERWg0SVdERzI1MjJEejJxanZ5TWNrQkxYbTNFdmhkX0s2Y19DVjlscDhFdlpzT3FMMWxtVkZrZTNvRkNpRkhhdzczQXRpQXJzajdSVnBfMlg2TGJEVmlPTGs?oc=5",
+    "https://news.google.com/rss/articles/CBMivgJBVV95cUxQQVNEZzN1Vnl1bHFibkMyRTRKZ0M4bzFOa0JVZzVQelcxV2x1NlFORkJ1U0pza2tHSWpWeFVPNU1UMklDdHV4M2lfMnNtdmRxSEtGXzNBX1FzTHlwX2ZFLUVQUVVaOGQtTnNLVmxPLVFWR1FBcGZCNzFRbnFnOHkxNTVTOHd5LVRJbWdoUXhWTmhUMVdOX21JQ3pTVlExT0hXbzNUSXQ4Vmk5VWdmR2pOMFdpeTExU3paTG5QeXJha0UyQVZ1UzFzQUhxVVAyODJPSmk2MDFjelVwc3phZFhrOUtncXNNdm9GblMzU3VHNzNfTnNlUnJqRDFWU3RHR3hHZ2otbUVfeE1xZFJBRVJINlRHSXZjS0tNQ1ZHYVVRRjBIUE1vdm9COGNMeTQ5ZXpBeFp5NG4wRTFycHZtWnfSAcMCQVVfeXFMT2l0T2ZsMjZ5bFVkY3VFdFlwNjFIc3NWcU80TzU1bVpYd0dHVDhTQTU2VHgxb20tQXhJajlTNDIyTGFhajlvZUE5ZmNNZldraFIwUVc5WEFxcmxoYVhnbVZMdm93ZkRRNl9lczNoTkV5Zjl2TmpsOThGWUtEbjZ4YS1YNXBwVlhOVUx4Y0tfVWY1MERNRTJCT2VycTFjTklhWmxpdnFlTzYwdGg0MUJ4WjVRMHhxOFZOVmZQSWdFSzQtZm9pZjFfZmF0MUduZmsxVVhtU3M3NlRMR2ZQY0E5RUZFS0loaDVPRDhBRlFkdzl1bmxVY2RKNWJyOEJPMzVsUExVV0FZTlBWMk05MVp5a2ZJbjNuREtvdW13R2Y5djV1VlhwbVpCQzdIUDl3LXVNcHgyWFdEZ0ctQUtybFBkQ01hODA?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE4weUs5RmltdVl1MDNDU01mREFBSlhkemRHNTBHTXV5bmg4OW55bTZpM2w0ZlBUQnQ0N0lGejFvTnVSRVR4MFBMZFZkU2o5WXVXVmp5TW1nUmE5T01pZ3hvSDg1dXNQY3RHZ1NialB2UHczbzRSSExCWi05QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hTTJiSkRBdGk4Tm9kczh0S0RsTU9uS1dhSW1nTThvRXJ0d19jbm5VbDQ2blh5eG9pV2lWcEY0NUptbHRkdEJzS25FVG1wLTNvY0VESEVkX2xrbnNSd0QyeW94andiN1A5bS1ndW5NWmhjaldoRTctZnBOcw?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOGpqY2NQekRLbDE4QXBjT2I0U2s1N0hFdXlnZVZmeFI3LWRtblFVUnRvM01WUk9BbVRyTnBJRTdCWVptVXdvN1lXaXVtckdsZnBIZ2VlNzJfWm9ZRk5xTktVUFlXejd5MzNrRVBXMmdYeWRPdlJ0cGZSbTF6V0dFaXFPaDRjNVhGWks3cXEwNlg0X0twekpnQWpWWmFqVFdkQlJKbkxLVmtmaWpLUlFLQUxjN1NmUnJWNG5R?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdnI4NnJNY2lmUGRUMlRqVldldXdRdm1QdXNuaDloRmZUbGlVcUs2NkF6U1NMVEM3YzUtTDJmbWVDMU9HN1BGMVU0SWdtUjZTX1B3NmZoQ1ZwUi16VkxRLUwwTU9IbVREZm85c0p6VndSUm5pVGRfMEVseXZvdVRPdnRpRXV5YUYwSktjX2t3M0JBWFU?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ac2tERHd6VHlCM1drZ3lfUzM3TFhmcHc1SThfTWRtMW5VcjVOSW4yUmE0U2dwT0dUR0RKeXNPU0tZRUVzbkpjS1hKTUpfVnJXazVnSHVSdGN3eVJaWjdfcnNjMkFqckQ3U3d4ZjNEYVlPOUUzMEE?oc=5",
+    "https://news.google.com/rss/articles/CBMirAJBVV95cUxONVNSZlRiZkRrc0xydmY5Ykk0RTBXWmZHTDdNYmVLUG9xU0xyZnRVVUJCZWZWa1JZdjZIVllYWWRYOUg2RC1aZnBYU29uYmpSM0hodXZGaWtpUEFRNHZrMmFnNGR4SHhPR0JMX2tZVkx1ZWxDYlhmS1dGZnljZVRlSzh4WGM2dTI4TlNOY3lmOHBNMUNmeDFGYmZBNEtDeTgwQU5RYWZ2T3pPTk1JZ1FtZ3RWVXcwc0o2NHlMd2pvd21Ed3p1NWNOZU5tNUJBSTg4VVJOZUdLZ0J4Qmd2ZEtyUDd1THJuVEd0MmtMaUVSRkVkNkxtODhzU0xHSkJvWHJuMkNUZm1pZ21uY2VaZkJ3ZkxQbDhlM3dZUEtNT25rMlYwdHJNMnJieldwOW7SAawCQVVfeXFMTjVTUmZUYmZEa3NMcnZmOWJJNEUwV1pmR0w3TWJlS1BvcVNMcmZ0VVVCQmVmVmtSWXY2SFZZWFlkWDlINkQtWmZwWFNvbmJqUjNIaHV2RmlraVBBUTR2azJhZzRkeEh4T0dCTF9rWVZMdWVsQ2JYZktXRmZ5Y2VUZUs4eFhjNnUyOE5TTmN5ZjhwTTFDZngxRmJmQTRLQ3k4MEFOUWFmdk96T05NSWdRbWd0VlV3MHNKNjR5THdqb3dtRHd6dTVjTmVObTVCQUk4OFVSTmVHS2dCeEJndmRLclA3dUxyblRHdDJrTGlFUkZFZDZMbTg4c1NMR0pCb1hybjJDVGZtaWdtbmNlWmZCd2ZMUGw4ZTN3WVBLTU9uazJWMHRyTTJyYnpXcDlu?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTZEX2ZXNVlyYTVXcV84Qnk5b3RFZnYyWEsyYlRSRG9RSkNVVmpXdWloT244djNTTkxPTF8wX3JJRnRkWkZZS19nWFNYemdqRzVrU0RzRk9tX2oxSzctd3lsd09vVUJMT0hpaUJfVTlZRFB4V2ZIa3N2YUxvX0NROWVjdGhZT2xMM1ZTNm1sU2JfTXZpUWlKQWg4NnNiRHNsNXN2MkJrRVZWemE3?oc=5",
+    "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+    "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+    "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai"
   ],
   "fallos": {
-    "Microsoft IA": 16
+    "Google Noticias · Español": 1,
+    "Microsoft IA": 17,
+    "VentureBeat IA": 1
   },
   "fallos_avisados": [
     "Microsoft IA"
@@ -4366,7 +4405,415 @@
       ],
       "n": "nitish mane",
       "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "edge",
+        "wonderland"
+      ],
+      "n": "edge ai in wonderland",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "audio",
+        "duplex",
+        "full",
+        "launches",
+        "live",
+        "model",
+        "qianwen",
+        "qwen",
+        "voice"
+      ],
+      "n": "qianwen launches qwen audio 3 1 live full duplex voice model",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "advisor",
+        "anthropic",
+        "big",
+        "check",
+        "claude",
+        "cost",
+        "cutting",
+        "launches",
+        "models",
+        "per",
+        "small",
+        "task",
+        "tool",
+        "work"
+      ],
+      "n": "anthropic launches claude advisor tool small models do the work big models check it cutting cost per task by 11 9",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "announced",
+        "anthropic",
+        "break",
+        "daily",
+        "encryption",
+        "engineer",
+        "newsletter"
+      ],
+      "n": "daily ai newsletter anthropic engineer no encryption break announced",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "cisco",
+        "cybersecurity",
+        "initiative",
+        "launch",
+        "open",
+        "openai",
+        "source",
+        "strengthen"
+      ],
+      "n": "cisco openai launch open source initiative to strengthen cybersecurity",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "alexandr",
+        "became",
+        "billionaires",
+        "boss",
+        "made",
+        "metas",
+        "one",
+        "self",
+        "wang",
+        "worlds",
+        "youngest"
+      ],
+      "n": "how metas ai boss alexandr wang became one of the worlds youngest self made billionaires",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "anthropic",
+        "bitcoin",
+        "faces",
+        "hearings",
+        "ipo",
+        "losing",
+        "nvidia",
+        "rebound",
+        "record",
+        "streak",
+        "street",
+        "tests",
+        "wall",
+        "week"
+      ],
+      "n": "nvidia hearings anthropic ipo bitcoin s record losing streak wall street s rebound faces 3 tests this week",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "anthropic",
+        "billion",
+        "center",
+        "climb",
+        "data",
+        "market",
+        "pauses",
+        "pre",
+        "queensland",
+        "review",
+        "shares"
+      ],
+      "n": "anthropic shares climb 6 pre market as queensland pauses review of a 32 billion data center",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "alibaba",
+        "billion",
+        "downloads",
+        "llama",
+        "meta",
+        "overtaking",
+        "qwen",
+        "tops"
+      ],
+      "n": "alibaba s qwen tops 3 billion downloads overtaking meta s llama",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "anthropic",
+        "below",
+        "buy",
+        "heres",
+        "history",
+        "ipo",
+        "price",
+        "says",
+        "should",
+        "you"
+      ],
+      "n": "should you buy anthropic below its ipo price heres what history says",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "ant",
+        "anthropic",
+        "boost",
+        "did",
+        "doing",
+        "here",
+        "instead",
+        "ipo",
+        "nvidia",
+        "rebound",
+        "supposed",
+        "trade",
+        "was"
+      ],
+      "n": "anthropic s ipo was supposed to boost the ai trade nvidia s rebound did instead here s what i m doing with ant",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "279",
+        "after",
+        "anthropic",
+        "buying",
+        "drawing",
+        "individual",
+        "investors",
+        "korean",
+        "listing",
+        "million",
+        "net",
+        "ranks",
+        "right",
+        "south",
+        "stock"
+      ],
+      "n": "anthropic ranks no 1 in net individual stock buying by south korean investors right after listing drawing 279 65 million",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "above",
+        "after",
+        "ant",
+        "anthropic",
+        "extends",
+        "friday",
+        "gains",
+        "ipo",
+        "level",
+        "lifts",
+        "pop",
+        "price",
+        "stock"
+      ],
+      "n": "ant anthropic stock extends gains after 11 friday pop lifts price above ipo level",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "after",
+        "alleges",
+        "anthropic",
+        "demoted",
+        "employee",
+        "firm",
+        "heart",
+        "lea",
+        "medical",
+        "she",
+        "sues",
+        "transplant",
+        "underwent",
+        "was",
+        "who"
+      ],
+      "n": "anthropic employee who underwent heart transplant sues ai firm alleges she was demoted after medical lea",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "apple",
+        "counter",
+        "openai",
+        "over",
+        "row",
+        "secrets",
+        "sues",
+        "trade"
+      ],
+      "n": "openai counter sues apple over trade secrets row",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "abroad",
+        "challenges",
+        "copyright",
+        "done",
+        "indian",
+        "openai",
+        "over",
+        "ruling",
+        "training"
+      ],
+      "n": "openai challenges indian copyright ruling over ai training done abroad",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "alleging",
+        "apple",
+        "block",
+        "countersues",
+        "hardware",
+        "openai",
+        "pressured",
+        "push",
+        "vendors"
+      ],
+      "n": "openai countersues apple alleging it pressured vendors to block its hardware push",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "asks",
+        "cannot",
+        "copyright",
+        "court",
+        "cover",
+        "indian",
+        "law",
+        "openai",
+        "overseas",
+        "rule",
+        "training"
+      ],
+      "n": "openai asks indian court to rule copyright law cannot cover overseas ai training",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "doomsday",
+        "find",
+        "montana",
+        "openai",
+        "prepping",
+        "researcher",
+        "says",
+        "scoffs",
+        "superintelligence",
+        "would",
+        "you"
+      ],
+      "n": "ex openai researcher scoffs at doomsday prepping says superintelligence would find you in montana",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "anthropic",
+        "calls",
+        "crash",
+        "dating",
+        "each",
+        "even",
+        "half",
+        "montana",
+        "openai",
+        "other",
+        "prepping",
+        "reach",
+        "researcher",
+        "reveals",
+        "staff",
+        "stupid",
+        "superintelligence",
+        "warns",
+        "will"
+      ],
+      "n": "ex openai researcher calls prepping for an ai crash so stupid warns superintelligence will even reach montana and reveals half of openai and anthropic staff are dating each other",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "anthropic",
+        "bitcoin",
+        "breakthrough",
+        "codebreaking",
+        "lattices",
+        "major",
+        "rsa"
+      ],
+      "n": "anthropic major breakthrough in codebreaking rsa lattices bitcoin",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "can",
+        "learn",
+        "learns"
+      ],
+      "n": "ai learns from us how can we learn from ai",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "actual",
+        "arrivedsort",
+        "chatbot",
+        "encrypted",
+        "end",
+        "has"
+      ],
+      "n": "an actual end to end encrypted ai chatbot has arrivedsort of",
+      "p": []
+    },
+    {
+      "fecha": "2026-11-30T12:01:16.162511+00:00",
+      "k": [
+        "being",
+        "dealer",
+        "drug",
+        "friends",
+        "inside",
+        "like",
+        "your"
+      ],
+      "n": "like being friends with your drug dealer inside aa for ai",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-11-30T07:01:06.199808+00:00"
+  "ultima_pasada": "2026-11-30T12:01:16.162511+00:00"
 }
