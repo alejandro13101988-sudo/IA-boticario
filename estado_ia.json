@@ -702,271 +702,32 @@
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxORERDZHRUUU9zQmswcjhIYTdrSHlVUGpNbldKVUxFWm4tVXF5TElfaXhXR2ZnTThQRjlHRDNTRWhyek1VQjl5VGg0Njg4S2VVNFkwY1ZGRE1ZT0g4YUNCbnZmNExyTWJsYzNKbUt1RWN3YWtjdEQ3OC16VHkyVTdncUZKaC03WHc1NVZ0ag?oc=5",
     "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
     "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
-    "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch"
+    "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+    "https://www.xataka.com/opinion/anthropic-no-quiere-que-frenemos-ia-quiere-que-le-tengamos-miedo-a-suya",
+    "https://www.xataka.com/medicina-y-salud/durante-anos-ningun-modelo-ia-ha-sido-capaz-entender-que-apsa-dentro-celulas-cellgemma-google-esta-a-punto-hacerlo-eso-cambia-todo",
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQckxBWTZXRmpsdV9vaTVuWjFhNmY1cWdXY2xDSk9ySzZuQnBIQktLSUlrRmZQSU5QSEp4XzZhd2lZNjlkZ3JNeGR4RmxTeWN4WHE0eGxuN1JYb3N3TUtMb1BEdHNvSklnMGlZSXFEM05XcVcwMnNFZEFDaXRaZElpUlMxRGFSbTVUd0FQN3hVZjJxeFhILTF2LUtWLU81alFrWHFkc0l5Q2I5WDc1alZnd2RDRUZfbS1vVkd3R29HTFRRSFhTbGZnaFNzMUhlRFJhMHJqamdweU1MdS1vT1N4a3NCQTdCbDRTQmdlNQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimgJBVV95cUxNT3RQWGxRYmNYaG50d3RQZDlBaFVsTnJSbms3d2JNcW9LZkVpUl9naENxdnVXMkNJdjhicXlvLUd0MDdaVHZ5UDQwX2JxeU5xQ05OVVlvelZlNWhJcHhtc3RVNHdHdzJkc0otbWR1RDBYRDlQN3hhVmtoTFplNU9HQUszRXZ5SDg2NXBiQ2RKZk5PNzBNb2dvTmdBbTFtQWtwWGZsZlNUakhNdmJ6NHpoUEc2ZDk3SnZ4N3NGSEFyZ2JzS3o1c2ZOdWh2SFlaNEFmcXB2Vjh2N3R5dDE3SEd1YldLTkh5NjZLaUYyUEFCTnozSlYzRUk3TzJKTDJzOG03aFl5OWx1NjZiellSRzNNYzdVVVdQb1pCMUE?oc=5",
+    "https://www.xataka.com/seleccion/mediamarkt-puedes-comprar-perro-robot-ia-aguanta-8-kg-peso-rapido-no-nada-barato",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTXB1Z19qRUUxOE13MUNtVVFGSmlZYXRWTHZJYnZEV1NkOGxPRjF2YWlnWjVtWVQ1S0t6OWhhbnhWWGM0ZzhlSWZadElHQTYyZEVnS0FBdXZoOWI5SUxZMXZnS2pRblAxSVh0TzR3aHFRdlpfYVBaT0ctZUh4QWNCbjM4UHR3dkRoQ1NQSk9faw?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRWJuUUlXZEI2LTBhR3ltaElOenJ6dXFoM29JcnU2X2JwWUJYcV9XN2EzX3dEYzlsWDFocTE3N2NCQnVxUTlPaE9NUFhHZVI4dVlOa1FuNnBnZ1gxT0xUc1k0NmRxcWhVU2pDNWl1d1FWSktGYlJHOWFfZEpaY2RzX0htT0hEMmxKNTlldmk0bXNKeFdRVkdmUlNLZw?oc=5",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRlBZODh5OG1xRXo2ZmpqQnNhT3BIWXhyVUczLWFEXzZBMmlRZEhPa2VmeWhsSkVFMkxyWkhRbWkxakZIa0dfVy1TaEZ5dFQ4TjU4ZDNnbXFteHR3M1VrV2dXZWRlUmVIdEFXbkQ0cktlSjZwUndWQjFIbWo1OU1ETEVsRUk3ZGQ5QjZVSzZ6dkluUXA4YUxxY3VTdl9tSzA4SFhnMHFOUkpSMU9nd1lxb2tBZ2NQQWJHSUJwN0tKRFJCbDNPMUNYZGwtNmFLOWRRUW9Oc3JVTTNjWmhBaWc?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU3lUMzRRZ0IzVUFLZ0Jwclg1ZWExN3prVG9ZbHdvMU1LWkM0VXhaOS1RanhwWXZJdWphY2c4anlXaHZuaXlUbmxaa1lFa2gzb05DcmZoemhpYjJHZnJDeG0wRUV0bzFGUVE3Ui1pUUdYaHdlc2xpTUUwVzkzOHMtcDYtbTZ6dDJQd1AtUVRnT2xnUTA2ekVaOXdiNEJDakJZT0c5aTRIX1R0eFN4R3IzbTE5eXZ4M2ZsdjdydjItaU1vNWt0WFJLZXBhc0dVemc?oc=5",
+    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbTEwVUEtN0JKSGlxbUs4ZmdhSF9EUzFtTXUyTUJJYk8zZUtvTkFyZGRiT0NsZGlNMEdueEp0T2ZiUzBOTEV1VS1rTEdNdlVobXlxUXJzOXBkYURfUU15QTJ5UHAtcnF6cEFGdFJsMVBYRUVGcW5NNktZTnBRREVXMURoVXFMU0QtdXJXaEZhazlBcXNQQlRuamh2UnozS1ZGSXo3V0xKcC1fWi1sYXppX3ZXeE9oZWkzNUtKcUJyV2ltZEIwTnp6d2xSSnpTallBM1JJUnh0d19zWklkUUNYZ3lsd04tN1ZmX0hnd3dKWVdOSUQ2MURRYUpR?oc=5",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQlktN1lJV1VoRGxUNG10cnpXVG1wZlhySkZaMzNEdmZNSkdyVy1GdHg2TWJrU0UwZFBCSWY4eF9NekFRaEx3Q0d0eEJhTXlscTliX2RfQlhjRWZMUGpZOTRZUmFOQ0JoZFFxNURUd2oxM2t1NVM0dDRjbHlLTEkzOVcxdll2MHpkcGxnS2xEWlhBcUUtNnphRk1sdE5WY1BvczFfWHhHTVBQR2ppZ1pkNVRKdUsyRGMxYzBKTVJsd0NObW5mMFlVaTdlR3R5b19rem01cE9XYWtObzDSAeABQVVfeXFMUDBmYXktRURwNjIyMHoxMnVCYjM2ajIzMG81UjJJS3NlR3Jma196ZkRROXNiZ3k3SGRnRGIzYzhwblN2UlpmLWNCNVl2djFJTms2QkhYbEd2MmFDc0xSN1hXb0hhcE5LeEVvWGNwVThiMXFpeEs2QzgydDQ2d2xZY0l4Qnk5SjVaT1o2OE1QWlFNeEpadWphbnA1X2tqWEk4ZHc2RWVCQmdjWG95QUNjcmRrUUJDSnlsd1BhRWtJRG5oWmlCRmdRb0c2QjhsTXBqMXYtU0Y5QzFXSF82dmlvWno?oc=5",
+    "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all",
+    "https://www.genbeta.com/inteligencia-artificial/arturo-perez-reverte-escritor-ia-fui-educado-para-mundo-que-no-existe-veo-ahora-como-se-derrumba-curiosidad-cientifica",
+    "https://www.xataka.com/robotica-e-ia/amazon-no-ha-conseguido-mejor-modelo-ia-mundo-ergo-ha-hecho-otra-cosa-liberar-uno-muy-rapido-muy-barato",
+    "https://deepmind.google/models/gemma/cellgemma"
   ],
   "fallos": {
-    "VentureBeat IA": 1
+    "Google Noticias · Laboratorios": 1,
+    "VentureBeat IA": 2
   },
-  "fallos_avisados": [],
+  "fallos_avisados": [
+    "VentureBeat IA"
+  ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-11-28T12:01:11.426781+00:00",
-      "k": [
-        "cada",
-        "casi",
-        "china",
-        "dram",
-        "esta",
-        "fabrica",
-        "memorias",
-        "mundo",
-        "once",
-        "pagando"
-      ],
-      "n": "china ya fabrica casi una de cada once memorias dram del mundo y la ia le esta pagando la fabrica",
-      "p": []
-    },
-    {
-      "fecha": "2026-11-28T12:01:11.426781+00:00",
-      "k": [
-        "2001",
-        "2640",
-        "alemania",
-        "desde",
-        "donde",
-        "hasta",
-        "hay",
-        "iglesia",
-        "lleva",
-        "misma",
-        "pieza",
-        "sonando",
-        "terminara"
-      ],
-      "n": "hay una iglesia en alemania donde lleva sonando la misma pieza desde 2001 no terminara hasta 2640",
-      "p": []
-    },
-    {
-      "fecha": "2026-11-28T12:01:11.426781+00:00",
-      "k": [
-        "arrasar",
-        "camara",
-        "capadas",
-        "ciberseguridad",
-        "fotos",
-        "funciones",
-        "liberar",
-        "matematicas",
-        "objetivo",
-        "tiene",
-        "tras"
-      ],
-      "n": "tras arrasar en matematicas y ciberseguridad la ia tiene nuevo objetivo liberar las funciones capadas de tu camara de fotos",
-      "p": []
-    },
-    {
-      "fecha": "2026-11-28T12:01:11.426781+00:00",
-      "k": [
-        "agents",
-        "fleetlayer",
-        "framework",
-        "machines",
-        "many",
-        "multiple",
-        "running",
-        "show"
-      ],
-      "n": "show hn fleetlayer framework for running many ai agents on multiple machines",
-      "p": []
-    },
-    {
-      "fecha": "2026-11-28T17:01:10.882133+00:00",
-      "k": [
-        "cierta",
-        "fuera",
-        "gaptain",
-        "incorrecta",
-        "informacion",
-        "nos",
-        "perez",
-        "presenta",
-        "rosa"
-      ],
-      "n": "rosa perez gaptain la ia nos presenta informacion incorrecta como si fuera cierta",
-      "p": []
-    },
-    {
-      "fecha": "2026-11-28T17:01:10.882133+00:00",
-      "k": [
-        "agentic",
-        "cisco",
-        "launch",
-        "openai",
-        "project",
-        "safeguard"
-      ],
-      "n": "cisco openai launch project to safeguard agentic ai",
-      "p": []
-    },
-    {
-      "fecha": "2026-11-28T17:01:10.882133+00:00",
-      "k": [
-        "303",
-        "additional",
-        "anthropic",
-        "held",
-        "insiders",
-        "major",
-        "million",
-        "release",
-        "shareholders",
-        "shares"
-      ],
-      "n": "anthropic to release 303 million additional shares held by insiders and major shareholders",
-      "p": []
-    },
-    {
-      "fecha": "2026-11-28T17:01:10.882133+00:00",
-      "k": [
-        "context",
-        "delete",
-        "engineer",
-        "first",
-        "gemini",
-        "google",
-        "method",
-        "neon",
-        "old",
-        "publicly",
-        "rules",
-        "shares",
-        "talk",
-        "then",
-        "tools",
-        "tuning"
-      ],
-      "n": "google engineer publicly shares gemini 4 neon tuning method delete old rules first then talk tools and context",
-      "p": [
-        "gemini4"
-      ]
-    },
-    {
-      "fecha": "2026-11-28T17:01:10.882133+00:00",
-      "k": [
-        "altruists",
-        "anthropic",
-        "believers",
-        "clash",
-        "culture",
-        "effective",
-        "hopefuls",
-        "inside",
-        "ipo",
-        "true"
-      ],
-      "n": "inside anthropic s culture clash true believers effective altruists and ipo hopefuls",
-      "p": []
-    },
-    {
-      "fecha": "2026-11-28T17:01:10.882133+00:00",
-      "k": [
-        "apple",
-        "back",
-        "claims",
-        "hits",
-        "lawsuit",
-        "openai",
-        "secret",
-        "theft",
-        "trade"
-      ],
-      "n": "openai hits back at apple with trade secret theft claims in lawsuit",
-      "p": []
-    },
-    {
-      "fecha": "2026-11-28T17:01:10.882133+00:00",
-      "k": [
-        "against",
-        "apple",
-        "case",
-        "countersuit",
-        "court",
-        "federal",
-        "files",
-        "openai",
-        "secrets",
-        "trade"
-      ],
-      "n": "openai files countersuit at us federal court against apple in trade secrets case",
-      "p": []
-    },
-    {
-      "fecha": "2026-11-28T17:01:10.882133+00:00",
-      "k": [
-        "armas",
-        "artificial",
-        "fabricacion",
-        "hablan",
-        "infantiles",
-        "inteligencia",
-        "peluches",
-        "prohibe",
-        "sexo",
-        "violencia",
-        "york"
-      ],
-      "n": "nueva york prohibe la fabricacion de peluches infantiles con inteligencia artificial que hablan de sexo armas y violencia",
-      "p": []
-    },
-    {
-      "fecha": "2026-11-28T17:01:10.882133+00:00",
-      "k": [
-        "artificial",
-        "bases",
-        "concurso",
-        "foto",
-        "inteligencia",
-        "leon",
-        "mejor",
-        "papa",
-        "peru",
-        "prohiben",
-        "uso",
-        "visita",
-        "xiv"
-      ],
-      "n": "concurso de la mejor foto del papa leon xiv en su visita al peru bases prohiben el uso de inteligencia artificial",
-      "p": []
-    },
-    {
-      "fecha": "2026-11-28T17:01:10.882133+00:00",
-      "k": [
-        "abierto",
-        "archivo",
-        "arxiv",
-        "ciencia"
-      ],
-      "n": "archivo abierto en arxiv para ciencia e ia",
-      "p": []
-    },
-    {
-      "fecha": "2026-11-28T17:01:10.882133+00:00",
-      "k": [
-        "apps",
-        "clojure",
-        "emacs",
-        "native",
-        "reprogram",
-        "run",
-        "stop",
-        "they",
-        "while",
-        "you"
-      ],
-      "n": "why stop at emacs native apps you or an ai reprogram in clojure while they run",
-      "p": []
-    },
     {
       "fecha": "2026-11-28T17:01:10.882133+00:00",
       "k": [
@@ -7202,7 +6963,280 @@
       ],
       "n": "you can now use claude by talking to your apple watch",
       "p": []
+    },
+    {
+      "fecha": "2026-12-02T12:01:11.551023+00:00",
+      "k": [
+        "anthropic",
+        "frenemos",
+        "miedo",
+        "quiere",
+        "suya",
+        "tengamos"
+      ],
+      "n": "anthropic no quiere que frenemos la ia quiere que le tengamos miedo a la suya",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-02T12:01:11.551023+00:00",
+      "k": [
+        "anos",
+        "cambia",
+        "capaz",
+        "cellgemma",
+        "celulas",
+        "dentro",
+        "durante",
+        "entender",
+        "eso",
+        "esta",
+        "google",
+        "hacerlo",
+        "modelo",
+        "ningun",
+        "pasa",
+        "punto",
+        "sido",
+        "todo"
+      ],
+      "n": "durante anos ningun modelo de ia ha sido capaz de entender que pasa dentro de las celulas cellgemma de google esta a punto de hacerlo y eso cambia todo",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-02T12:01:11.551023+00:00",
+      "k": [
+        "100",
+        "amazon",
+        "artificial",
+        "basado",
+        "compromiso",
+        "hasta",
+        "inteligencia",
+        "investigacion",
+        "lanza",
+        "millones",
+        "programa",
+        "usd"
+      ],
+      "n": "amazon lanza un programa de investigacion basado en inteligencia artificial con un compromiso de hasta 100 millones usd",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-02T12:01:11.551023+00:00",
+      "k": [
+        "alianza",
+        "almacenamiento",
+        "amd",
+        "amplian",
+        "artificial",
+        "hpe",
+        "infraestructura",
+        "inteligencia",
+        "nuevos",
+        "redes",
+        "servidores",
+        "soluciones"
+      ],
+      "n": "hpe y amd amplian su alianza de infraestructura de inteligencia artificial con nuevos servidores y soluciones de almacenamiento y redes",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-02T12:01:11.551023+00:00",
+      "k": [
+        "aguanta",
+        "barato",
+        "comprar",
+        "hasta",
+        "mediamarkt",
+        "nada",
+        "perro",
+        "peso",
+        "puedes",
+        "rapido",
+        "robot"
+      ],
+      "n": "en mediamarkt puedes comprar un perro robot con ia aguanta hasta 8 kg de peso es rapido y no es nada barato",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-02T12:01:11.551023+00:00",
+      "k": [
+        "agentico",
+        "anged",
+        "asi",
+        "comercio",
+        "compra"
+      ],
+      "n": "comercio agentico asi compra la ia por ti anged",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-02T12:01:11.551023+00:00",
+      "k": [
+        "ante",
+        "artificial",
+        "buffett",
+        "dow",
+        "futuros",
+        "gasto",
+        "inteligencia",
+        "investigaciones",
+        "jones",
+        "muerte",
+        "nasdaq",
+        "noticia",
+        "nvidia",
+        "retroceden",
+        "sobre",
+        "street",
+        "wall"
+      ],
+      "n": "futuros de wall street retroceden ante la noticia de la muerte de buffett las investigaciones sobre nvidia y el gasto en inteligencia artificial dow jones s p nasdaq",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-02T12:01:11.551023+00:00",
+      "k": [
+        "apple",
+        "artificial",
+        "chats",
+        "compra",
+        "explora",
+        "hardware",
+        "inteligencia",
+        "permitir",
+        "traves"
+      ],
+      "n": "apple explora permitir la compra de hardware a traves de chats de inteligencia artificial",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-02T12:01:11.551023+00:00",
+      "k": [
+        "alla",
+        "angel",
+        "artificial",
+        "carlos",
+        "herrero",
+        "inteligencia",
+        "investigador",
+        "libro",
+        "lleva",
+        "paso",
+        "segundo",
+        "zamorano"
+      ],
+      "n": "el investigador zamorano angel carlos herrero lleva la inteligencia artificial un paso mas alla en su segundo libro",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-02T12:01:11.551023+00:00",
+      "k": [
+        "artificial",
+        "delegar",
+        "docente",
+        "guia",
+        "inteligencia",
+        "investigador",
+        "programar",
+        "publica",
+        "saber",
+        "sin",
+        "tareas",
+        "zamorano"
+      ],
+      "n": "un docente e investigador zamorano publica una guia para delegar tareas en la inteligencia artificial sin saber programar",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-02T12:01:11.551023+00:00",
+      "k": [
+        "casos",
+        "deepfakes",
+        "estos",
+        "europa",
+        "infantil",
+        "mallorca",
+        "pornografia",
+        "prohibe",
+        "sexuales",
+        "son"
+      ],
+      "n": "europa prohibe los deepfakes sexuales y la pornografia infantil con ia estos son los casos de mallorca",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-02T12:01:11.551023+00:00",
+      "k": [
+        "all",
+        "has",
+        "local",
+        "many",
+        "might",
+        "problems",
+        "solve",
+        "them"
+      ],
+      "n": "ai has so many problems local ai might solve them all",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-02T12:01:11.551023+00:00",
+      "k": [
+        "ahora",
+        "arturo",
+        "cientifica",
+        "curiosidad",
+        "derrumba",
+        "educado",
+        "escritor",
+        "existe",
+        "fui",
+        "mundo",
+        "perez",
+        "reverte",
+        "sobre",
+        "veo"
+      ],
+      "n": "arturo perez reverte escritor sobre la ia fui educado para un mundo que ya no existe y veo ahora como se derrumba con curiosidad cientifica",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-02T12:01:11.551023+00:00",
+      "k": [
+        "amazon",
+        "barato",
+        "conseguido",
+        "cosa",
+        "ergo",
+        "hecho",
+        "liberar",
+        "mejor",
+        "modelo",
+        "mundo",
+        "muy",
+        "otra",
+        "rapido",
+        "uno"
+      ],
+      "n": "amazon no ha conseguido el mejor modelo de ia del mundo con ergo ha hecho otra cosa liberar uno muy rapido y muy barato",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-02T12:01:11.551023+00:00",
+      "k": [
+        "accelerate",
+        "built",
+        "cancer",
+        "cellgemma",
+        "discovery",
+        "help",
+        "model",
+        "therapies"
+      ],
+      "n": "cellgemma model built to help accelerate discovery of new cancer therapies",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-02T07:01:07.241844+00:00"
+  "ultima_pasada": "2026-12-02T12:01:11.551023+00:00"
 }
