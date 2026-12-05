@@ -1111,228 +1111,32 @@
     "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
     "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
     "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
-    "https://echo.ls/dots-cwc"
+    "https://echo.ls/dots-cwc",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWQtekQySFkxRFMzMUN0ZjU3MFMyZEFKUlhtWlAyUUtYX25zOXVxc3pFTm42WXFqanNPeWxqZ2hDVWwxbFI4TG1rR1JDTnVhTWZzUGd1by15YUs0Y0xMRllHeC1MY0VvTHZMcFBKeGFsUDhPNlg3aWhPVU1rMzhPSzRiU1hXU2UxN0VIckttSHplbHFKVTNHZkJ6NG4?oc=5",
+    "https://news.google.com/rss/articles/CBMiREFVX3lxTE00ejQtaVRwcGdYdWdFaU0yRXFMSkNiQ1UxcFJULVFVbDlwUFNlTWxhbjAyOVNNa2FjbC1XVFN1V2JjaGlM?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVM1Ti1rU1gzTFlUclBpYXNDWFEyaVVRVmpfeGtKT3hhbi04a2l6VHYyaTBvOVBsMk44emFfamI0YUhLdkpXRFJTa3pXVjNoelVpc01neFAtZC15aDhHWlhPUENDWHlBbmpXT3lOaDlybW0ybjdfUjNfRURkMHBMRTdhUHBwdHdrNjBtMUxrdGNGVml6QTRVYXRsazFyR1N2dVJKWlVR?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUGJ3aVo4M2dTX2dENktSRVZvMUJuME1SMHZjWlQ1Q2dSdGNyUTBaU1ZQV1dqSE02QWZCbmdrbnFmTkFMa3BpQ1NyQzRWZ2ozdVdzMVIxNWd6eDJlYVdiVGpOTE43OWdRa2psUldFZ0hmVUxqR1E?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QMHJFNVNoN1Uxd1dDTGItZURodlJ1bE1SUHB4Z2NfUnpiZWhWcFk1a0NCbUI0cFRRRE45dHFBVTY2ZmZtb3YweVJjOGNKZ0Y5LXIwOXhrcGRKMzVFUWFrVkRScUhlU3A2ZDROQ1l3T0lpTm5Ga05LeXlPaw?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PZGJBLXJTMXhRWHhYTHpqNnNfS0pVN0tSb1huc3dySHF4SjF6ZDZQb2RpVTJmTXlqMXNTdHh6VnRlX0NhekoxZFZBUnBmYmthaUF3?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcm9ZNnBGU1RMRFpBZ1RscGJiOVRDOEdLS0RsRzROTDJTX2ZtQmc5VkZJYzQxekdqMnA5UWlZbGdJS2p5c0RtRU5iZVRvZUhGVEM2UW9zNGRibUFTU1dZZWI4TC1BeUU4eFhNcF9GOWtLblBHUFBBOEkwMGJTaVVqMW9XcVlmbjF5VWJKdVl6aDVhSzhaRTJEcmk4UHVmTER4RUtERWZUNGdNQm5raVhSYWtYeFNjREdEdkVfQVJDcDNGaVZveGdUMUx6bzdvSkVuT0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0piTVg5UFJCeWt2cGFOazFBM2hnX2RqS1NVb2paSFI2RnpETGkzbkw4MmUwQngydUFaVFVsUWZvY2huZXg0ZVlvNDNYWWxpSlFPbGZoMkpUN2ozcE1UNDFRbTZxcDFXRUQ4V1BpYkJfYnhPZXJBdWhFczkwSTBrZndDQkdLVUZMeEhGU0w0UjBXV1lQVi1nQy1lbjVDc1RLQ1A2QktJQkNlTC0zX3FFY3d5WGs0YXJDcDNaSUZJSW0wYUJHVlZzcGQwMA?oc=5",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQ0RIb19YakhvVUJfa1NmemhhQ2JIbjBNZXZoTWZOYU1GTEs3SWRsNjdUWjRtTmtPTmdCdS1VZmthWk96MThfaGVmaW5XTmZFQ2RYbjR0RmI5TWtaNGZUUTB5eG14RXlzaUN6NkxPLXR2UmdfdTB0RDFZLUZ1SmFhRElRY0IyZ1NhRDBhQmxkakw1TXJfTHNaUWVnR00wckVQN1ZzYXoyV1llbEluX0ZCc2hzWVh6Yjd1R0xpRFZSQ1pHSnZFMzROWmdfT253VkFBQmhYY0lrUnNrYjhJcndKRU9FVk5YZkVUVElLMG1McGZzQdIB9wFBVV95cUxNekpxZGQxcjl3M25uVlNUSHZ3dk5nWnFRc0pEaDhJb2JZYlRPUnhZUHNESWdobl9Qb09yYmZ2X0FCSko3eTcyclg4Z05FRHp3OFBJN09uYmJTQkJGM0Y2SUJlMWZTRWNrQWF2dldCeHZib0NaTC1teU1wc0dfZ2s2SW9ESjdHVDZvaVNZalR4OWVVcjNaSDFISzNMbFVzM2dvR29TTGNVZ0dGZWlUcXRCRDlSemtOWTBVaG50VS1kU19uLUo5QjJMOFhYY3dCVW9HN0kxSE9ad1hPemZGazcxOGkyZldOdWtnek1SS2xpQldqRGJkWDlN?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnFDeXdUaGRRY3FzRWFMbVpRbFBrVXVhOHNDWDRMaFQ1T1kzclBENEtWa3R5UDBDQktzb3Z3N0FYUjJsejBwZUY5eURuejdvaFg4eXJrSndRLWdvTGtDcVdwOFdXeHZlVWo4eXJDc3ZGWlg0aTZwak1ySWwtS3hkSzNmdVR3MEhGXzdGRDRjV3dpMzVTOFhDX0o1Z3FBSDBqamfSAacBQVVfeXFMTzVVZEpXZk9NbHhzV241am1weGozclJlMUV6WFd1VFFQSnhoLXhibFlnVnNQaGRsUm5QNjFtT2F4ZXdQUk9BN0VCbHgweEUySVhkMjRHZDROSmRoem1FUGwzTXVVd2wxZWkycDdWZld1RW5JaFJJd0tQMkx2VlkwNG9wS3Z6blByVkFpLV9lbEhjMjNSTDdoQzROTDhPbnlGbTdlRHJIUE0?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVzJhTEdMQ0FYRzFXMEo2aUxWbmVVdHgtR0g3R2FKZWI5VUUtd0RvampuaTEyZE5zZ3BVdnJWcE1OVG9wZzdqXzVBMVZLX3lMekx2YjJGMHdBenFDSkEta0pQMndEQzc4ZTJaaXVncjdseWZQYVZsMmJlQ0ZBS2EzdmJpcExneWljelVLenpuMUNwRllzWWRTa01HVUZTS2VaRUVzWmhGQWRiNnNiS0Jn?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xTk1BekEyLUt4Z2tzSE5STlplMDgzUEdXVzA1MTRFeld3cFJsSl9iQ3JpTUp3eWZDVkdzYTBFUkhETDlTQ3JfRTB4c2pBMU9nQnZB?oc=5",
+    "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
+    "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones",
+    "https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme",
+    "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto"
   ],
   "fallos": {
-    "Google Noticias · Español": 1,
-    "Google Noticias · Laboratorios": 1,
-    "Microsoft IA": 4
+    "Microsoft IA": 5
   },
   "fallos_avisados": [
     "Microsoft IA"
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-01T17:01:10.710717+00:00",
-      "k": [
-        "detection",
-        "enterprise",
-        "response",
-        "securing"
-      ],
-      "n": "securing the enterprise with ai detection and response",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T17:01:10.710717+00:00",
-      "k": [
-        "app",
-        "apple",
-        "descubierto",
-        "eliminado",
-        "era",
-        "espionaje",
-        "gubernamental",
-        "han",
-        "herramienta",
-        "llevaba",
-        "meses",
-        "tienda"
-      ],
-      "n": "apple ha eliminado una app que llevaba meses en su tienda han descubierto que era una herramienta de espionaje gubernamental",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T17:01:10.710717+00:00",
-      "k": [
-        "algunas",
-        "anthropic",
-        "cifrado",
-        "depende",
-        "ellas",
-        "internet",
-        "matematicas",
-        "material",
-        "openai",
-        "sensible",
-        "tratan"
-      ],
-      "n": "anthropic y openai ya tratan algunas matematicas como material sensible el cifrado de internet depende de ellas",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T17:01:10.710717+00:00",
-      "k": [
-        "enterprise",
-        "modernization",
-        "networks",
-        "raising",
-        "stakes"
-      ],
-      "n": "raising the stakes for enterprise networks with ai modernization",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "accelerate",
-        "cancer",
-        "cell",
-        "cellgemma",
-        "help",
-        "predicting",
-        "research",
-        "responses"
-      ],
-      "n": "cellgemma predicting cell responses to help accelerate cancer research",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "billion",
-        "chips",
-        "every",
-        "into",
-        "launch",
-        "planning",
-        "space",
-        "spacex",
-        "year"
-      ],
-      "n": "spacex is planning to launch 19 billion of chips into space every year",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "after",
-        "consent",
-        "debuts",
-        "first",
-        "generations",
-        "person",
-        "platform",
-        "preserves",
-        "soled",
-        "stories",
-        "them",
-        "thinking",
-        "voice",
-        "way"
-      ],
-      "n": "soled ai debuts the consent first platform that preserves a person s stories voice and way of thinking for the generations after them",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "embedding",
-        "first",
-        "mistral",
-        "model",
-        "multimodal",
-        "open",
-        "releases",
-        "rivals",
-        "six",
-        "size",
-        "systems",
-        "times"
-      ],
-      "n": "mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "2000",
-        "acciones",
-        "advertencia",
-        "ano",
-        "bonos",
-        "ecos",
-        "lanzan",
-        "mercados"
-      ],
-      "n": "los mercados de bonos lanzan una advertencia para las acciones de ia con ecos del ano 2000",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "arena",
-        "early",
-        "gemini",
-        "google",
-        "helium",
-        "outputs",
-        "testing"
-      ],
-      "n": "early outputs google is testing gemini 4 helium on arena",
-      "p": [
-        "gemini4"
-      ]
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "astra",
-        "cracks",
-        "cyber",
-        "gpt",
-        "hours",
-        "just",
-        "openai",
-        "test",
-        "toughest"
-      ],
-      "n": "openai s gpt 6 2 astra cracks uk s toughest cyber test in just 5 hours",
-      "p": [
-        "gpt6"
-      ]
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "all",
-        "data",
-        "lot",
-        "open",
-        "robotics",
-        "source",
-        "sudden",
-        "theres"
-      ],
-      "n": "theres a lot of open source robotics data all of a sudden",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "brain",
-        "elon",
-        "implant",
-        "lead",
-        "musks",
-        "neuralink",
-        "race",
-        "widens"
-      ],
-      "n": "elon musks neuralink widens its lead in the brain implant race",
-      "p": []
-    },
     {
       "fecha": "2026-12-01T22:01:06.159655+00:00",
       "k": [
@@ -7536,7 +7340,242 @@
       ],
       "n": "my openai dot made a discovery without me asking",
       "p": []
+    },
+    {
+      "fecha": "2026-12-05T12:01:05.127837+00:00",
+      "k": [
+        "gemini",
+        "google",
+        "instructions",
+        "out",
+        "recurring",
+        "rolls",
+        "skills",
+        "store",
+        "task"
+      ],
+      "n": "google rolls out gemini skills that store recurring task instructions",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T12:01:05.127837+00:00",
+      "k": [
+        "astra",
+        "breach",
+        "gpt",
+        "institutes",
+        "models",
+        "network",
+        "openais",
+        "security",
+        "test",
+        "toughest"
+      ],
+      "n": "openais gpt 6 astra models breach uk ai security institutes toughest test network",
+      "p": [
+        "gpt6"
+      ]
+    },
+    {
+      "fecha": "2026-12-05T12:01:05.127837+00:00",
+      "k": [
+        "ago",
+        "breakthrough",
+        "conjectures",
+        "final",
+        "groundbreaking",
+        "latest",
+        "missing",
+        "moments",
+        "openai",
+        "papers",
+        "piece",
+        "poincare",
+        "solving",
+        "succession",
+        "unveils"
+      ],
+      "n": "openai unveils 6 groundbreaking papers in succession solving the poincare conjectures final missing piece latest breakthrough moments ago",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T12:01:05.127837+00:00",
+      "k": [
+        "ai2",
+        "argon",
+        "beats",
+        "code",
+        "depth",
+        "gemini",
+        "model",
+        "molmo",
+        "not",
+        "own",
+        "posted",
+        "tests",
+        "vision",
+        "yet"
+      ],
+      "n": "ai2 molmo 3 vision model beats gemini 4 argon on depth in own tests code not yet posted",
+      "p": [
+        "gemini4"
+      ]
+    },
+    {
+      "fecha": "2026-12-05T12:01:05.127837+00:00",
+      "k": [
+        "anthropic",
+        "blind",
+        "even",
+        "into",
+        "ipo",
+        "leaping",
+        "openai",
+        "paving",
+        "way"
+      ],
+      "n": "openai is leaping blind into its ipo even with anthropic paving the way",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T12:01:05.127837+00:00",
+      "k": [
+        "artificial",
+        "cesta",
+        "compra",
+        "estafen",
+        "inteligencia",
+        "jamon",
+        "sello",
+        "vigila"
+      ],
+      "n": "la inteligencia artificial vigila tu cesta de la compra que no te estafen con el sello del jamon",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T12:01:05.127837+00:00",
+      "k": [
+        "abc",
+        "anthropic",
+        "calls",
+        "ceo",
+        "exclusive",
+        "news",
+        "regulation",
+        "stronger"
+      ],
+      "n": "exclusive anthropic ceo calls for stronger regulation of ai abc news",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T12:01:05.127837+00:00",
+      "k": [
+        "alongside",
+        "chen",
+        "chief",
+        "jakub",
+        "leads",
+        "mark",
+        "openai",
+        "pachocki",
+        "research",
+        "scientist",
+        "who"
+      ],
+      "n": "who is jakub pachocki openai s chief scientist who leads research alongside mark chen",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T12:01:05.127837+00:00",
+      "k": [
+        "across",
+        "bqp",
+        "claim",
+        "entire",
+        "gone",
+        "has",
+        "have",
+        "internet",
+        "openai",
+        "refuted",
+        "rumor",
+        "scientists",
+        "urgently",
+        "viral"
+      ],
+      "n": "the p bqp rumor has gone viral across the entire internet and scientists from openai have urgently refuted the claim",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T12:01:05.127837+00:00",
+      "k": [
+        "advierte",
+        "anos",
+        "arreglarlo",
+        "bancos",
+        "bill",
+        "cinco",
+        "gates",
+        "hospitales",
+        "infierno",
+        "puede",
+        "requiere",
+        "ser",
+        "trabajo",
+        "viviente"
+      ],
+      "n": "bill gates advierte la ia puede ser un infierno viviente para bancos y hospitales arreglarlo requiere cinco anos de trabajo",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T12:01:05.127837+00:00",
+      "k": [
+        "algo",
+        "duele",
+        "etiqueta",
+        "hacer",
+        "hecha",
+        "musica",
+        "pagarla",
+        "pero",
+        "spotify",
+        "suscripciones",
+        "youtube"
+      ],
+      "n": "spotify etiqueta la musica hecha con ia pero youtube va a hacer algo que duele mas no pagarla con las suscripciones",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T12:01:05.127837+00:00",
+      "k": [
+        "artificial",
+        "cuanto",
+        "grafico",
+        "inteligencia",
+        "miedo",
+        "pais",
+        "teme",
+        "usa"
+      ],
+      "n": "el grafico del miedo a la ia cuanto mas inteligencia artificial usa un pais mas le teme",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T12:01:05.127837+00:00",
+      "k": [
+        "000",
+        "ano",
+        "camino",
+        "dolares",
+        "este",
+        "gastar",
+        "millones",
+        "openai",
+        "previsto"
+      ],
+      "n": "openai va camino de gastar 45 000 millones de dolares este ano un 80 mas de lo previsto",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-05T07:01:02.591939+00:00"
+  "ultima_pasada": "2026-12-05T12:01:05.127837+00:00"
 }
