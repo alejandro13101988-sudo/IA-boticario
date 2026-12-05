@@ -1104,143 +1104,25 @@
     "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVVlyOWxPQWtqcjBCOUJxWXFzMmtUWFcycWpfdDMzOUtuQzZaTFZuM3ZoY2pmM2ItRVZta01pVHZIM3FPdUJCdlpyT0VWUEF5eDEtdTR2ZG5RSHQteUdNRWdUQmx2QVMtdzZjNUZDVUxhbTJSUklmbWlPSXM3VU9Mc2JHaGw3Nm80enFsNFJtMkxzSWl1TFEzOWsyMzJfM2NaNTZVOVprTjBSQ1M4Sy1KMVJpeUlLdGZSVnE5YTN6V2o0VUZKOU9YclU3eWNJc01QMmNTOTU4LWxidzZSeDQ5YmE2YkFKQWpKYWlmY0VCRzNHUWtaeGROdlRVLW4yZHhJSE9zZms5ZnQ3eEg4VHFMVlhVbw?oc=5",
     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNblZQUW1LT0x3Y21qaXZWVzVlWFNpY2xWYm1SMUNoVkJRaFBBaEpGNFE5ejNZVXBBejc4akJOUlZEZ2hZUWpoaE9COWt3YWRXVzZ4TXdLR2tJQkNwVFRjdnV4bzVHMHZzRVBYSm9HRXNZb0NPUFl5dEdaaXgtR2tLejBzWEJHU3ZGS2dTTy1Ib0E2OHVPNVFFSVZDZWdWUEo3a1V2bDE2OXdxaGhQTGpHMGtKc3lLVllkMjhQSXJtVzVPNmNZSmpTLWd5N2RkcFdZY1ZleG5DY3Z6OEEydFJlcG9SNTNBS1RD?oc=5",
     "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society",
-    "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger"
+    "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
+    "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+    "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+    "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+    "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+    "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+    "https://echo.ls/dots-cwc"
   ],
   "fallos": {
-    "Hacker News": 1,
-    "Microsoft IA": 3
+    "Google Noticias · Español": 1,
+    "Google Noticias · Laboratorios": 1,
+    "Microsoft IA": 4
   },
   "fallos_avisados": [
     "Microsoft IA"
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-01T17:01:10.710717+00:00",
-      "k": [
-        "alanis",
-        "atwood",
-        "david",
-        "fans",
-        "fincher",
-        "get",
-        "grip",
-        "margaret",
-        "morissette",
-        "off",
-        "piss",
-        "their"
-      ],
-      "n": "get a grip david fincher alanis morissette and margaret atwood piss off their fans with ai",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T17:01:10.710717+00:00",
-      "k": [
-        "building",
-        "cognitive",
-        "network",
-        "next"
-      ],
-      "n": "building the next cognitive network",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T17:01:10.710717+00:00",
-      "k": [
-        "algo",
-        "anne",
-        "asi",
-        "cada",
-        "espana",
-        "estadounidense",
-        "mucha",
-        "pueblo",
-        "rachel",
-        "suerte",
-        "teneis",
-        "tener",
-        "viviendo"
-      ],
-      "n": "rachel anne estadounidense viviendo en espana teneis mucha suerte de tener algo asi en cada pueblo",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T17:01:10.710717+00:00",
-      "k": [
-        "adx",
-        "agents",
-        "brand",
-        "browse",
-        "can",
-        "customer",
-        "every",
-        "netomi",
-        "now",
-        "personalize",
-        "studio",
-        "they",
-        "website",
-        "while",
-        "your"
-      ],
-      "n": "ai agents can now personalize your brand s website for every customer while they browse with netomi s adx studio",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T17:01:10.710717+00:00",
-      "k": [
-        "end",
-        "extremely",
-        "make",
-        "personal",
-        "recap",
-        "used",
-        "year",
-        "your",
-        "youtube"
-      ],
-      "n": "youtube used ai to make your year end recap extremely personal",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T17:01:10.710717+00:00",
-      "k": [
-        "000",
-        "ahora",
-        "build",
-        "cursor",
-        "elon",
-        "grok",
-        "menos",
-        "millones",
-        "musk",
-        "nombre",
-        "pago",
-        "quedado",
-        "todo"
-      ],
-      "n": "elon musk pago 60 000 millones por cursor y se ha quedado con todo menos con el nombre ahora es grok build",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T17:01:10.710717+00:00",
-      "k": [
-        "atacarte",
-        "contrasenas",
-        "cuanto",
-        "malware",
-        "mejor",
-        "pregunta",
-        "roba",
-        "solo",
-        "tambien",
-        "tus",
-        "vales"
-      ],
-      "n": "un nuevo malware no solo roba tus contrasenas tambien le pregunta a una ia cuanto vales para atacarte mejor",
-      "p": []
-    },
     {
       "fecha": "2026-12-01T17:01:10.710717+00:00",
       "k": [
@@ -7555,7 +7437,106 @@
       ],
       "n": "jensen huangs testimony has made nvidias mess a lot bigger",
       "p": []
+    },
+    {
+      "fecha": "2026-12-05T07:01:02.591939+00:00",
+      "k": [
+        "100b",
+        "adds",
+        "arizona",
+        "because",
+        "chips",
+        "everyone",
+        "factory",
+        "thirsty",
+        "tsmc"
+      ],
+      "n": "tsmc adds 100b to arizona factory because everyone is thirsty for chips",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T07:01:02.591939+00:00",
+      "k": [
+        "50b",
+        "annualized",
+        "hovers",
+        "openais",
+        "reportedly",
+        "revenue"
+      ],
+      "n": "openais annualized revenue reportedly hovers at 50b",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T07:01:02.591939+00:00",
+      "k": [
+        "computer",
+        "harder",
+        "matrix",
+        "multiplication",
+        "openai",
+        "paper",
+        "problem",
+        "science",
+        "solved"
+      ],
+      "n": "openai s matrix multiplication paper solved a harder problem in computer science",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T07:01:02.591939+00:00",
+      "k": [
+        "cybersecurity",
+        "incident",
+        "pipedream"
+      ],
+      "n": "pipedream cybersecurity incident",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T07:01:02.591939+00:00",
+      "k": [
+        "conjecture",
+        "dimensional",
+        "disproved",
+        "four",
+        "openai",
+        "pdf",
+        "poincare",
+        "smooth"
+      ],
+      "n": "openai smooth four dimensional poincare conjecture disproved pdf",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T07:01:02.591939+00:00",
+      "k": [
+        "bosses",
+        "continues",
+        "faults",
+        "filing",
+        "huang",
+        "nvidia",
+        "own",
+        "probe",
+        "sec"
+      ],
+      "n": "in new sec filing nvidia faults its own bosses as huang probe continues",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T07:01:02.591939+00:00",
+      "k": [
+        "asking",
+        "discovery",
+        "dot",
+        "made",
+        "openai",
+        "without"
+      ],
+      "n": "my openai dot made a discovery without me asking",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-04T22:01:04.636099+00:00"
+  "ultima_pasada": "2026-12-05T07:01:02.591939+00:00"
 }
