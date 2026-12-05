@@ -1150,191 +1150,32 @@
     "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
     "https://kidger.site/thoughts/just-know-stuff",
     "https://github.com/openai/mcpfs",
-    "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic"
+    "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPM3NEcWJOTzlvem9NTmJ6b0Fmc2lCREFlcGV1VThGaGVlUzJKQVItemZBWkVQVVhpOVFQQTZHX3JSLWlEemdMOW9sdTRqaFV3dzU4UzBrRHU1R2VyY283TE1qMHdCa0lZclRFbHhiLTRvSDVzODgtQ2F3Y1lQNW5aall0U3dXOVI2NVp3U2w1Y0Fkd0psNXVzWDU0aHE2UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzYxWkxlMjdKbXJQOHJSY3dYVnBpeEt0aC1tZ0Z6eGtCSTlrc2QwZ1ZTY3F1ZDFhTi1WVDloLS16QUZSUWtxTnlqdEJrU0Qwb0dUMFBjWnpoUkpKRzZpZHktSFNCd1RvU3BsUkpqdkd2bWpkWlZ3UGhVQmRDTXYtdEpEcXBuOHBKV3VVUHFxSmJrZHFGaFNzVWRDT0pYNFZCVkZ2TmxZOWZKQURKc3ljUFlzYlU5RTEzb05xdXJGWkJVbU9PTmdSTFhFQTF6RkN4WFFteVhhejlEa2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdjA3Q3JiLUJ4aUxxdi1wUHhiRWpwaEIzZFRNNXZfQ2tVdFJnZXB4QkpSUUtJbUktRjNUU3dxOHc4X2VJbm5lVF9PSENwV3FRV1FWdGtBOE1hc0h5dTVOX2ppSmpVNHF3X2tyb0YwcWdla3NVTWpScm9EcENQRW03M1JmN0wwRGUtQlVpc1V0aDRXNElOaU05UWZzbTZ0emlST0JEemI1U1dNQlU?oc=5",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQODdzTVd5eTRzNnpHbVdSTTliVmhHV0FYc3E3N2FtUmpIbTNXQ21zbDIzT2lKVGczMndvRmlBd19nQzNQT1ZuZWlNbXNaU2pDank5WTNzWnBuVk1VX2hjX1lyT3hHVFg0TmpmOHpxeVVjekZINHJuU1F1Z1lWdjY4cVVYSW85Y1NGZm9uUERfTEVnT1NmR3VBXzMwZG5FMmx6RzJYOVB2aXBITmdtX1J5WVZPR3BqTVpiTXlIUHRjbERNUzhzYWNjSjFwelhsdzdJbEdDRWoyS1h0VVJp?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQlpzS3JFRGNXM0c2Sm91azd5WFhPNWQ5LUFlOVlpdjVkNElFekFrdmZrcG5OX0trX21zYTd3TXBJVEFocWhCOWtrYkNwSFlSOGtIdmtUZWNiNWxjVV91aVdKR1l3RHNaY1ozcVJ3aTNLZm5vcGJCTVo3ajJwTGw2dlZXZjE4MlZuV2FKc2JR?oc=5",
+    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUdJVkpOdzNqdWtobGJoTXpwcWVnUUhORHozcXFXWEV0aTRzbzQ4MlhVZFVueWdFVThjOEZjbFlNcndQTjllZjVlZTBLSVF0d0Qtc0RUeGtrQmJSbk9waExJWjB0dUhfZ0w1Q21PMU5KZXRkNDdRVXdVNHVhQmNkdXlqc2JEWmY3c3lKdzNScFBNQVUzdGxJYXRIOVlwazVkUXJ2NW9PUFRaU19NTFJfYVBWV3RwNXNwNE1pY3BneVA2M0sydGc4UmRGRU1TRF9rUlQ3MnRvMTTSAfMBQVVfeXFMTTZNay1KVV9hdDhzcFk1QjAzLV9zOWJKWHRMVnVoWEVQV2oyNndGZjg5NDJXajEwSWpKTVBET3dvMjhPekVCZ21Wa25qb0ZrUmtHcXIwNGhWbzJBbGhraDJGb1hqaXRYajNWWFIxLS1fdmw1dGkyMXdvcmtMR0x2eVBDMktZaWJZdmRrMGhKYWNPeEtBcGstS2M3Vmh3VWZtUTNLVXNSR3N2eERwbldfRFhrOHhBc3JnZk9ab1Z4Q2tTUlJqMmpiU0FxWU9FMEI4LXRzUm0wb3NvcXZDWkI2dEFUWlVJYTQyTkhJSXN0M3BUU05V?oc=5",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWXFZd21zQmRCc3lZU0drQVdVUGthOEtETHkwWkFFemxpdXdreGpFY3VGV1dwZWlnSGVQV0U0WnZTNkdRR3k1RW1RNkxzNGk5QWtUUXNQbXRpZFNTTmxNaTJvanZEMGJ3cjFleWJOVlRBQVRuLWdEOUxOQkt2dDJpdGlWMm40UERiaW5GdE9CSlF6cThEOERyZEkzeVVDeUFHRU1OaWs0cHBnR3JISi16M25tVENDeElDTHVBVFFNZEJVTEhQdGFsSU5IOUFCNHl5Z2N6ajVjSGFSYWdsbVE?oc=5",
+    "https://d20bench.com/",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMzF1OVRsZG9WV1ZZdkpJWVdyWkJ6UUtCeTRLZHdBR0ZtUnJLaTJvUE9XZURLdmxPTkxZcnBJeHNCeUZ5WTdEby1NV0FDT2cyR0NKbTl4RnVFSmpQenJEaElXVE5wVC1MYWp0UjNuQTNJNWQzNHhGSUh3OUVoR2xXcHdrZm9VOFJtbU1zaUIzd1JOZmdTY0R6ZEJvNE5jSTRIVEZqcElkbkFubVZzU1lHUA?oc=5",
+    "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVi1zd0tIQktmYUNacXRtcTZLS1YwM2dRVmFvNm8wT1J2NlFOZFJZWmRTMnBwRWdQRFl6OXpacXcxZEpNWlFHb3RFZktIendOV1ZXSVE1UGI5Zk11bUVTYVIzNFd6c0FMNFdiRl94dGkwcTd5Q2Z4SWVjWHFtWkV4X0NiNTFUZklMT0VLRWMxLW1MWl9nTDBET3pzaDlETmNpTHZHcGFzZzBmRTloMGZYM05sdHBBa2RpR0wySHRuQUZMV1ZrYUh1bHpsRTVIUEhXQUE4Q1N5RjZUdU03cGJTVDVhZUZqOWN6M25IVk9ibzZ1Z2MxWnI1eA?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80eVZPY05hbkNrNzVCTW9mVGNycjJDWnlQMWhRSzg2dWJzbUNFbmlsZUVqcDZIblgweWtyUE9wZGVMcjlQV0pTY1BrZU5IMU1nR2Nhc3R5N0x3Z2V1WFE?oc=5",
+    "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+    "https://www.anthropic.com/news/joint-statement-cryptography"
   ],
   "fallos": {
-    "Microsoft IA": 6,
-    "VentureBeat IA": 1
+    "Microsoft IA": 7
   },
   "fallos_avisados": [
     "Microsoft IA"
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "agents",
-        "anthropic",
-        "cheat",
-        "far",
-        "find",
-        "less",
-        "openai",
-        "rivals",
-        "tests",
-        "than"
-      ],
-      "n": "openai and anthropic ai agents cheat far less than rivals new tests find",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "2026",
-        "billion",
-        "burn",
-        "cash",
-        "hit",
-        "information",
-        "openais",
-        "says"
-      ],
-      "n": "openais cash burn to hit 45 billion in 2026 information says",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "above",
-        "billion",
-        "burn",
-        "cash",
-        "expects",
-        "forecasts",
-        "openai",
-        "surge",
-        "year"
-      ],
-      "n": "openai expects cash burn to surge to 45 billion this year above forecasts",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "anthropic",
-        "calls",
-        "doubles",
-        "down",
-        "federal",
-        "regulation"
-      ],
-      "n": "anthropic doubles down on calls for federal regulation of ai",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "anthropic",
-        "calls",
-        "ceo",
-        "congress",
-        "development",
-        "limits",
-        "regulations",
-        "weighs"
-      ],
-      "n": "anthropic ceo calls for limits on ai development as congress weighs new regulations",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "chromebooks",
-        "eight",
-        "gemini",
-        "google",
-        "parents",
-        "pull",
-        "school",
-        "sue"
-      ],
-      "n": "eight parents sue google to pull gemini from school chromebooks",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "artificial",
-        "demandan",
-        "escuelas",
-        "google",
-        "herramientas",
-        "inteligencia",
-        "padres",
-        "uso"
-      ],
-      "n": "padres demandan a google por el uso de herramientas de inteligencia artificial en las escuelas",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "air",
-        "center",
-        "data",
-        "major",
-        "pollution",
-        "power",
-        "regulations",
-        "skirting",
-        "source",
-        "spacex",
-        "starmind",
-        "wants"
-      ],
-      "n": "spacex wants to power starmind data center by skirting major source air pollution regulations",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "artificial",
-        "conferencia",
-        "escala",
-        "inteligencia",
-        "morgan",
-        "stanley",
-        "velocidad",
-        "walmart"
-      ],
-      "n": "walmart en la conferencia de morgan stanley escala velocidad e inteligencia artificial",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "admonishes",
-        "almost",
-        "court",
-        "depended",
-        "entirely",
-        "judge",
-        "lawyer",
-        "real",
-        "time",
-        "use",
-        "who"
-      ],
-      "n": "us judge admonishes lawyer who almost entirely depended on real time ai use in court",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "alleging",
-        "elon",
-        "grok",
-        "lacked",
-        "mexico",
-        "musk",
-        "safeguards",
-        "sues",
-        "xai"
-      ],
-      "n": "new mexico sues elon musk and xai alleging grok lacked safeguards",
-      "p": []
-    },
     {
       "fecha": "2026-12-01T22:01:06.159655+00:00",
       "k": [
@@ -7584,7 +7425,174 @@
       ],
       "n": "vagueposting is fueling ai related encryption panic",
       "p": []
+    },
+    {
+      "fecha": "2026-12-05T22:01:00.181595+00:00",
+      "k": [
+        "anthropic",
+        "arent",
+        "cryptography",
+        "immediate",
+        "newfound",
+        "openai",
+        "say",
+        "threat",
+        "vulnerabilities"
+      ],
+      "n": "openai and anthropic say newfound cryptography vulnerabilities arent an immediate threat",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T22:01:00.181595+00:00",
+      "k": [
+        "anthropic",
+        "cryptography",
+        "found",
+        "internet",
+        "openai",
+        "weaknesses"
+      ],
+      "n": "openai and anthropic found weaknesses in internet cryptography",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T22:01:00.181595+00:00",
+      "k": [
+        "chatgpt",
+        "claude",
+        "comprar",
+        "entrar",
+        "libre",
+        "mercado",
+        "perplexity",
+        "prohibe",
+        "sitio",
+        "usuarios"
+      ],
+      "n": "mercado libre prohibe a chatgpt claude y perplexity entrar a su sitio para comprar por los usuarios",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T22:01:00.181595+00:00",
+      "k": [
+        "boost",
+        "cbrs",
+        "cerebras",
+        "nasdaq",
+        "nvda",
+        "nvidia",
+        "openai",
+        "overshadow",
+        "partnership",
+        "spending",
+        "worries"
+      ],
+      "n": "openai spending worries overshadow cerebras nasdaq cbrs and nvidia nasdaq nvda partnership boost",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T22:01:00.181595+00:00",
+      "k": [
+        "bench",
+        "benchmark",
+        "code",
+        "d20",
+        "game",
+        "graded",
+        "llms",
+        "masters",
+        "show"
+      ],
+      "n": "show hn d20 bench code graded benchmark for llms as 5e game masters",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T22:01:00.181595+00:00",
+      "k": [
+        "after",
+        "anthropic",
+        "cryptographic",
+        "down",
+        "findings",
+        "fresh",
+        "lock",
+        "openai",
+        "research"
+      ],
+      "n": "anthropic and openai lock down cryptographic research after fresh findings",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T22:01:00.181595+00:00",
+      "k": [
+        "anthropic",
+        "ideals",
+        "living",
+        "not"
+      ],
+      "n": "anthropic is not living up to its ideals",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T22:01:00.181595+00:00",
+      "k": [
+        "answer",
+        "around",
+        "away",
+        "built",
+        "can",
+        "claude",
+        "confidently",
+        "drive",
+        "employees",
+        "firm",
+        "heres",
+        "integration",
+        "one",
+        "risk",
+        "wrong"
+      ],
+      "n": "one confidently wrong answer can drive employees away from ai heres how a vc firm built its claude integration around that risk",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T22:01:00.181595+00:00",
+      "k": [
+        "blumenthal",
+        "patrick"
+      ],
+      "n": "patrick blumenthal",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T22:01:00.181595+00:00",
+      "k": [
+        "cutting",
+        "fully",
+        "off",
+        "payouts",
+        "says",
+        "subscription",
+        "tracks",
+        "youtube"
+      ],
+      "n": "youtube says its cutting off fully ai tracks from subscription payouts",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-05T22:01:00.181595+00:00",
+      "k": [
+        "advances",
+        "anthropic",
+        "cryptography",
+        "joint",
+        "openai",
+        "recent",
+        "statement"
+      ],
+      "n": "joint statement from anthropic and openai on recent advances in cryptography",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-05T17:01:05.892827+00:00"
+  "ultima_pasada": "2026-12-05T22:01:00.181595+00:00"
 }
