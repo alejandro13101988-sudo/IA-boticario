@@ -1194,249 +1194,35 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1adkZ0Ri1EQTY3X1o3bW5ESTJMZWdVOEw0eUVTdndkV3p5QW1DdUNMcnBZcnpaa1lZeVNCUkhtSE5JbnlrRzV6UUx3WlRPWWlWSGV4Z3NFTkEwZFZMWWcxdTg0UW9pc25aTmcxVF9yTF9ZdGVpd3c?oc=5",
     "https://www.xataka.com/opinion/openai-tiene-mala-pinta",
     "https://www.xataka.com/empresas-y-economia/segundo-cerebro-era-archivo-para-nuestro-yo-futuro-ia-su-sentido-ha-cambiado-completo",
-    "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata"
+    "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2wxb001TkZHZ2JfU2djOHJjanVkSVUzbUNXMHhFQnJObW1WWFN5NUlCSm1SMV93UkdGbFlZVzZTdFZDOWQ5NXFIWlY3bk8wU0pscVdnWVN5ZXExM3lzX2V1V0YzdmhoNTduREVHR1VHNDFBekFINkVtb09OV1p0NGhQRXpIeXNkcmdnMWNDMA?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWRXdGFULUJvTmVjYTZQbFNVc2RpbmduTkUxSDluTDFaLUNsVVg4TmFBXzdUUnBscG9yUXNLZ1BWWm5ZRS16WGtMV1pCOHFBbnpmWmhvQklSMnhXYXhYQjlhYXl5QkhaT0d5cEJHeVdhekFJNDVWcUJkWExkRXJlV29RdVhRSk9SV25LNV9B?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGl6clZESUtMOGlRT083WEUtYi1iSk8wdWdNY1Z1R3d0Q3FhZ09nMWdPd3Q1Z2oycHM4cTloTWRScmZyeUh3OUVjUk9kRkt5ZE1iaEVucFdYZmt2X1J0UjdKcjJtUHNPYWtObWkzb29NTlhuN0VwT0lHNF9CdlhUZ3JkQjdXSTBoODMyUHlsNlFLdGNlNUdpVVM1XzBFS1dTOEpBOHFnQjlKYmJPeGc?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxObG9uWWRPMjVQTnVXdEI0MDZCT0FYa0JrWTZZOU9XaVNWUktFRHlNN0xpVlJMcVVtZDYtWndMdHZoYmMyZ2tROXdDLUQ1MmdQTm1rMFA4cG93ZzJJcGNCNzIwMERvSmltS3JLb3pNWlJiVmhad1kzZGV2UVRHNlVvVGlnZGdmQXlxMUhqNC1WeUw?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRU1OcUx3VzdGVVMxeldHb1lsX28tS3F4bEh1ZEp1b1dYNU1xMlBOSWF5Uk1rR0tDdElLTlYwUVFIU2NjdEJKc0tKT0dXX3V2WV9qTWJUQ1pfd1doR25ueUxZV1JiblJSQ2dUdEtBUFNnYVh2dmJCVjRzLWhFWDVFZ3lRN29PUQ?oc=5",
+    "https://www.xataka.com/robotica-e-ia/richard-socher-ceo-recursive-experto-automejora-recursiva-no-hay-camino-ia-termine-humanidad",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV1VHNXRhWTMyaTdTaHdBYjVBUXN1NGlBaEhSVlp0VEFzdUhfTjFVRFgwaWd4clY5Nk1kUHMzN0FaaW1CRHItQVJMcjByd0hRaFFyRXlQYlExYkhHS3hQdkpNMXVvYWhQdWRWUnFoX252OFlmRzJLSlNTc3hWczZ3UWlrMDI0dnlqM0p6dnUyczhHb0IwV3c?oc=5",
+    "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9UOHFqekRhLVRTU0x0U2JRNTRyendkU1JlZTZTN1ZEZXNONlJxdzRMWTE5a1hEeWE5eFdWMDRDc2hhQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVVNWlBqX25BN181YmUyQVROM2FDMFF6WjVtWjczaTB2cTdYcFFZTmNtOHRpQTEwTkE3NG5DQUIzWDFxOHJ5bEhpblhaZjc4aEhvYmFsZDBvckY0c2hZb1p0d1dNenpKcFJrci01TERiRGsybXVJYUUxc1R1NXU5c1Jwd3dKc1NDRUJ1d2djWTV3a0NEZ2owOUhTMWJScWFoRzVvZkN3aDNuWjNP?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbUZFOFI1dm1pWXNJUWZPcDBZaF9ZVEhMLWJpbGFIVlVzQmpyMm9STjU5c21pc2w1c1E1RjF5aHNJVm43ZmZOWVVIOGpVMXI1bnFSMHVrR2gyQW1sZVNtaEJBMTVoTkI5NFhCeGNkSDhPS3htX1V0NzBZdmFqdmJnS3VwNFVZZ090cFE?oc=5",
+    "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
+    "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9kcG1XZlI2S0tfNjJuUnc5N3RQWjFGZ2pKLWpVYTBRMkdEYl8yMEgxYkFmN2tkLTliTk1QLUFHSQ?oc=5",
+    "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+    "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "https://twitter.com/ns123abc/status/2128911006709457268",
+    "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
+    "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
+    "https://www.genbeta.com/inteligencia-artificial/solo-16-empresas-cree-que-generacion-z-esta-preparada-para-trabajar-ia-complica-su-entrada-al-mercado-laboral"
   ],
   "fallos": {
-    "Microsoft IA": 9
+    "Microsoft IA": 10
   },
   "fallos_avisados": [
     "Microsoft IA"
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "anthropic",
-        "benefit",
-        "growth",
-        "ipo",
-        "stocks",
-        "will"
-      ],
-      "n": "3 growth stocks that will benefit from anthropic s ipo",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "anthropic",
-        "boosts",
-        "infrastructure",
-        "ipo",
-        "penguin",
-        "stocks",
-        "terawulf",
-        "vertiv"
-      ],
-      "n": "anthropic ipo boosts ai infrastructure stocks terawulf penguin vertiv",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "alianza",
-        "altar",
-        "huang",
-        "trono",
-        "trump"
-      ],
-      "n": "trump y huang alianza del trono y el altar de la ia",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "confiando",
-        "entiende",
-        "estamos",
-        "estos",
-        "examen",
-        "investigadores",
-        "nadie",
-        "nuestra",
-        "ponen",
-        "salud",
-        "tecnologia"
-      ],
-      "n": "estamos confiando nuestra salud a una tecnologia que nadie entiende estos investigadores ponen la ia a examen",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "175",
-        "anthropics",
-        "brief",
-        "historic",
-        "income",
-        "inequality",
-        "ipo",
-        "policy",
-        "profits",
-        "technology"
-      ],
-      "n": "anthropics ipo historic profits historic income inequality technology policy brief 175",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "anthropic",
-        "huang",
-        "investors",
-        "jensen",
-        "matters",
-        "nvidia",
-        "return",
-        "stock"
-      ],
-      "n": "why jensen huang s return to nvidia matters for anthropic stock investors",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "anthropic",
-        "below",
-        "both",
-        "buys",
-        "ipo",
-        "now",
-        "prices",
-        "smart",
-        "spacex",
-        "their",
-        "they"
-      ],
-      "n": "anthropic and spacex are both below their ipo prices are they smart buys now",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "2026",
-        "billion",
-        "burn",
-        "cash",
-        "openai",
-        "projection",
-        "raises"
-      ],
-      "n": "openai raises 2026 cash burn projection by 80 to 45 billion",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "eliminate",
-        "gemini",
-        "google",
-        "parents",
-        "schools",
-        "sue",
-        "technology"
-      ],
-      "n": "us parents sue google to eliminate gemini ai technology from schools",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "facts",
-        "gemini",
-        "key",
-        "know",
-        "lawsuit",
-        "need",
-        "parents",
-        "school"
-      ],
-      "n": "gemini school lawsuit 5 key facts parents need to know",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "bar",
-        "classrooms",
-        "gemini",
-        "google",
-        "merced",
-        "parents",
-        "star",
-        "sue",
-        "sun",
-        "tools"
-      ],
-      "n": "parents sue google to bar gemini ai tools from classrooms merced sun star",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "anthropic",
-        "control",
-        "first",
-        "losing",
-        "race",
-        "researcher",
-        "risks",
-        "safety",
-        "says"
-      ],
-      "n": "ex anthropic researcher says safety first race risks losing control of ai",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "altman",
-        "amodei",
-        "anthropic",
-        "ceos",
-        "dario",
-        "each",
-        "implores",
-        "make",
-        "nice",
-        "other",
-        "quit",
-        "researcher",
-        "sam",
-        "who"
-      ],
-      "n": "a researcher who quit anthropic implores ceos dario amodei and sam altman to make nice with each other",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "code",
-        "driven",
-        "illustrations",
-        "image",
-        "images",
-        "models",
-        "more",
-        "than",
-        "useful"
-      ],
-      "n": "code driven ai illustrations are more useful than images from image models",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "huang",
-        "jensen",
-        "scandal",
-        "timeline",
-        "unfolding"
-      ],
-      "n": "the unfolding jensen huang scandal a timeline",
-      "p": []
-    },
     {
       "fecha": "2026-12-02T07:01:07.241844+00:00",
       "k": [
@@ -7616,7 +7402,238 @@
       ],
       "n": "openai y anthropic se ponen cripticas con las debilidades del cifrado de internet no son una amenaza inmediata",
       "p": []
+    },
+    {
+      "fecha": "2026-12-06T17:01:08.068230+00:00",
+      "k": [
+        "deepseek",
+        "may",
+        "models",
+        "most",
+        "open",
+        "powerful",
+        "releasing",
+        "stop",
+        "weights"
+      ],
+      "n": "deepseek may stop releasing its most powerful ai models as open weights",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T17:01:08.068230+00:00",
+      "k": [
+        "automejora",
+        "camino",
+        "ceo",
+        "experto",
+        "hay",
+        "humanidad",
+        "recursiva",
+        "recursive",
+        "richard",
+        "socher",
+        "termine"
+      ],
+      "n": "richard socher ceo de recursive y experto automejora recursiva no hay un camino para que la ia termine con la humanidad",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T17:01:08.068230+00:00",
+      "k": [
+        "app",
+        "geek",
+        "gemini",
+        "google",
+        "lets",
+        "open",
+        "play",
+        "services",
+        "source",
+        "use",
+        "without",
+        "you"
+      ],
+      "n": "this open source app lets you use gemini without google play services how to geek",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T17:01:08.068230+00:00",
+      "k": [
+        "anthropic",
+        "investor",
+        "not",
+        "shutdown",
+        "timeout",
+        "training",
+        "wants"
+      ],
+      "n": "anthropic investor wants an ai training timeout not a shutdown",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T17:01:08.068230+00:00",
+      "k": [
+        "anthropic",
+        "ipo",
+        "means",
+        "really",
+        "trade"
+      ],
+      "n": "what the anthropic ipo really means for the ai trade",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T17:01:08.068230+00:00",
+      "k": [
+        "artificial",
+        "chatbots",
+        "ebay",
+        "inteligencia",
+        "juguetes",
+        "mundial",
+        "ninos",
+        "prohibe",
+        "venta"
+      ],
+      "n": "ebay prohibe la venta mundial de juguetes con chatbots de inteligencia artificial para ninos",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T17:01:08.068230+00:00",
+      "k": [
+        "building",
+        "haven",
+        "music",
+        "safe",
+        "slop",
+        "tidal"
+      ],
+      "n": "tidal is building a safe haven from ai music slop",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T17:01:08.068230+00:00",
+      "k": [
+        "clash",
+        "independent",
+        "model",
+        "openai",
+        "over",
+        "researchers",
+        "safety"
+      ],
+      "n": "openai and independent researchers clash over model safety",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T17:01:08.068230+00:00",
+      "k": [
+        "ceo",
+        "detector",
+        "infallible",
+        "not",
+        "pangram",
+        "pretend",
+        "says",
+        "should"
+      ],
+      "n": "pangram ceo says we should not pretend its ai detector is infallible",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T17:01:08.068230+00:00",
+      "k": [
+        "demonetizing",
+        "music",
+        "youtube"
+      ],
+      "n": "youtube is demonetizing ai music",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T17:01:08.068230+00:00",
+      "k": [
+        "annualized",
+        "cfo",
+        "day",
+        "off",
+        "one",
+        "openai",
+        "rate",
+        "reveals",
+        "run",
+        "was"
+      ],
+      "n": "openai s cfo reveals 3b ad run rate was annualized off one day",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T17:01:08.068230+00:00",
+      "k": [
+        "acelerador",
+        "anthropic",
+        "china",
+        "dicen",
+        "haber",
+        "levantado",
+        "openai",
+        "pie",
+        "quiere",
+        "seguirles"
+      ],
+      "n": "anthropic y openai dicen haber levantado el pie del acelerador con la ia china no quiere seguirles",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T17:01:08.068230+00:00",
+      "k": [
+        "avoid",
+        "llm",
+        "smells",
+        "them"
+      ],
+      "n": "llm ui smells and how to avoid them",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T17:01:08.068230+00:00",
+      "k": [
+        "amigo",
+        "amigos",
+        "asi",
+        "chatgpt",
+        "dot",
+        "este",
+        "funcionado",
+        "invisible",
+        "mejor",
+        "mis",
+        "organizar",
+        "prompt",
+        "utilizado"
+      ],
+      "n": "asi he utilizado dot de chatgpt para organizar el amigo invisible con mis amigos este es el prompt que mejor me ha funcionado",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T17:01:08.068230+00:00",
+      "k": [
+        "aun",
+        "complica",
+        "cree",
+        "empresas",
+        "entrada",
+        "esta",
+        "generacion",
+        "laboral",
+        "mercado",
+        "preparada",
+        "solo",
+        "trabajar"
+      ],
+      "n": "solo el 16 de las empresas cree que la generacion z esta preparada para trabajar la ia complica aun mas su entrada al mercado laboral",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-06T12:01:05.322824+00:00"
+  "ultima_pasada": "2026-12-06T17:01:08.068230+00:00"
 }
