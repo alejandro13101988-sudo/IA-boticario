@@ -1213,321 +1213,35 @@
     "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
     "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
     "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
-    "https://www.genbeta.com/inteligencia-artificial/solo-16-empresas-cree-que-generacion-z-esta-preparada-para-trabajar-ia-complica-su-entrada-al-mercado-laboral"
+    "https://www.genbeta.com/inteligencia-artificial/solo-16-empresas-cree-que-generacion-z-esta-preparada-para-trabajar-ia-complica-su-entrada-al-mercado-laboral",
+    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNE5WYW1fVEZjaHN4dGFSX3NiSUdsVWdJNGhhLVgxdUdVenMyRWZpT29yUXFEZHN6VXJVX2pjVlFkaHd4X2Q1RldOM2loQUlKWFQ3RGtaQnhhWGk0ODNoUDdPaktpeG92b3hlaFJPeXJkWjNkZlpkS3JudzFhOHdtcHZIV05wVHYyb3lNNzN2blNlbmMydGxaZXlqRFRTSmc0Y3VuelpmVmlBeFdoVW9YM09CVHhRRUtwSHlJWU8xc0RRSzh0aWRGYzQyMk1Xd3lVT2EzRHpsUnlpVGRYWXZNTl9lSVh5QnJUTmdWNGlHbVIzd1dxUnh5Wm8yUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1hjdXJGQ1RJeWVTZXZ3YnlWblN0MU5FeEdTSjI4SmZwY0p2U0llMm0tLTBGT3FVc2Y1c1hmNHpoWjIzSG1sTjFGOEwwb1dWQng2OTAzZ1A5QVplNGZGQXRZN0dJVUpkdzMwZHo2ZUxWY2RmVGo4ZjNXem02Qng3cW1pLW1UOXZGOF9sT0dZc2tZbVluMThQVFQ2T2QtQzR0cDlQNC1WSnp4OXd0cC1Ec2JnM3RYeV9uTDhBQWdRa0ZQNEF3?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGswUzRwM0REOHdESXJ6UVlncDBsWXFzYWhJcWVKRWFSM2lTWnBKUEQxY1lMM083c2Z5YXpDWDBSRFdMODNObjNaYUViWXFIX3dLYUs1Sy1RSHZ1X3N2ZHA5SU5kVk9EQklyTm5sSFN1bExHemM2ZDlRSlVRLVlMaHMzd2MtdkwzQXlGTHozUHp5UHl4dHVwOEZlSFh5anhETG9VWWxXQU81NFhXNUlPOA?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVGl1dUZ5QjJDbHRPQm1hdlVKaTNXM21tWHVTdm9XWnYyNFFCbmJUaDlQZlNDUVh0T0R4QlE5LTkzQVVha1VwZE1SWUlDeUZzRmdmaTRrVnlrVjk2Yzh5d3hTbm1jV21XYmtwbUxRMHowckdxcVFxZkFTbU90ZXVpTFk2TkFzdXRaaW9sSkRkTEVHSE9PS2hWdE9wdjB5SjVrbmcxWXVzdUpMUGZ3a3pXOU15YnZjaDJKdlpzSXhiT2J6Qlk?oc=5",
+    "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVWdqRHdraGxneTZMZ2l3Zk9fU1Q1bGZYQzJXZmR6U2NnTjRsWTRRaXhlRWVIcUtOQThpdUZCQ3hISHFyaHBKVmM0bmg5TEpaVXFHempJVXNlZVlPQXJzZmZXNGpIdGx4YlB3X1d2bHZVVTNYMGlJNVlTcWtSdVF2aENnRmlMUGxXMmRkaXdRNWc4NU9TUGdWcjJ2MzJPYm8xRHppNjA0Zy1Ja0ZHTG5WRk05ZnVlWUZERVNuYUw4VUFOX3M1T2dkLQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSTZsRlp5V00ybjRMMS1lYXpSa0NHTHBvYXA2Q3pCWkhzcTZERktBMDBkczl2NlJNWVVHOVpwSW1QcWNTZlNhQW1EZm9FemRpRElRNXA4dDBZczM1c0d4MjJRQmtwMVdTV2RtdEtRellJU2doajNUUURVei1CV1ZXazcwMWdnNXh2M1VGQnAwajFLZUJEZFpGUFlOekhKWE5YbHZr?oc=5",
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WcTl3enhtLU05WEVCTnphYURIWUk0U2d0N0Y0a2E1N2pIclkwSkNmcGJOcFpFREVwcUtDNTZrdjJoRGxaa0gzaXJ1dG5NV0E?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2hwQnh2aW1QTDlvMmJEUE9waVBtWnkyUmRwZWYxcVJhc25FSzNXdC05RnRhaWdmM2NzWTA1M3FwUHZNcXZHaFlSMlBGMGR0cXJpeTY0Szd5THdpNVMxUy1qN2VSTFpuVVZtaUV2bUpvZDNyU0k1clNwdGxQMUg5c3lmdGw5ZDRaMTEyMjEtMXlXam9rVHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNVNyREk2bElOejRWUmtGMHRnR3o3aHh5UVVRZTJwM29xWEVGbHN2eERvNWdHMHM2am5HVl9SOGdHTklQeVpXMks1UmNvMUU5bENNSGhCR2hZZE5uTzY2bk1PTWdQblU1RGFJTGk5a3pmaGxDUmlVbmZZZTg0a29hbklkZGNwVkJSRlBVRFBuTTAtRG5ROWVxZzlfUGZYQjQtYXR4RU51ZTE?oc=5",
+    "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSU1GVm1XaWhCd1c0dUtFYU9iSjR4OGphUFg1SWhtWHQwc2dOb21PZVEwYUVCYTlCMTlHQW9keFRuM01qUVFHbWlWa21DVTV0Q3ZFQ3pRdVcxMVRyOW5nSmMtYWNwcGdlSGltcHV6dVNqYlpIalhPWFpnV2tKVVJQTHhtSTV1M3ktZU9qdlhzWUE3cTZUckhnSXVfSVhoeHdfd00tWGZB?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbjU5UzlVNXBPR2ctT2VRT0UxbG00eEUwR1VYRFpzR1Yzak5rU1d3R1lSQzRSRkYtZVUwdWh6Q1VVOEZLcEpTV1pBcU1FOXlyYl90Q3JlZXhKdllOTFhPUlV1WThQa0QycmlkNXBFdkhsaXhUZVcwRUYwZ2RHSmFpY214SW9QNml5M3AwYkZPQ0IzQmhoOGF6RlJIb1liR0w0dFpkN3JKLXJlV2RaaXBXdlA2aw?oc=5",
+    "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+    "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+    "https://vectoral.com/blog/llm-honeypot-network",
+    "https://www.xataka.com/robotica-e-ia/imaginabamos-a-robots-humanoides-trabajando-fabricas-su-mercado-esta-creciendo-tiendas-parques-tematicos",
+    "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
   ],
   "fallos": {
-    "Microsoft IA": 10
+    "Microsoft IA": 11,
+    "VentureBeat IA": 1
   },
   "fallos_avisados": [
     "Microsoft IA"
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "apple",
-        "can",
-        "claude",
-        "now",
-        "talking",
-        "use",
-        "watch",
-        "you",
-        "your"
-      ],
-      "n": "you can now use claude by talking to your apple watch",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T12:01:11.551023+00:00",
-      "k": [
-        "anthropic",
-        "frenemos",
-        "miedo",
-        "quiere",
-        "suya",
-        "tengamos"
-      ],
-      "n": "anthropic no quiere que frenemos la ia quiere que le tengamos miedo a la suya",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T12:01:11.551023+00:00",
-      "k": [
-        "anos",
-        "cambia",
-        "capaz",
-        "cellgemma",
-        "celulas",
-        "dentro",
-        "durante",
-        "entender",
-        "eso",
-        "esta",
-        "google",
-        "hacerlo",
-        "modelo",
-        "ningun",
-        "pasa",
-        "punto",
-        "sido",
-        "todo"
-      ],
-      "n": "durante anos ningun modelo de ia ha sido capaz de entender que pasa dentro de las celulas cellgemma de google esta a punto de hacerlo y eso cambia todo",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T12:01:11.551023+00:00",
-      "k": [
-        "100",
-        "amazon",
-        "artificial",
-        "basado",
-        "compromiso",
-        "hasta",
-        "inteligencia",
-        "investigacion",
-        "lanza",
-        "millones",
-        "programa",
-        "usd"
-      ],
-      "n": "amazon lanza un programa de investigacion basado en inteligencia artificial con un compromiso de hasta 100 millones usd",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T12:01:11.551023+00:00",
-      "k": [
-        "alianza",
-        "almacenamiento",
-        "amd",
-        "amplian",
-        "artificial",
-        "hpe",
-        "infraestructura",
-        "inteligencia",
-        "nuevos",
-        "redes",
-        "servidores",
-        "soluciones"
-      ],
-      "n": "hpe y amd amplian su alianza de infraestructura de inteligencia artificial con nuevos servidores y soluciones de almacenamiento y redes",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T12:01:11.551023+00:00",
-      "k": [
-        "aguanta",
-        "barato",
-        "comprar",
-        "hasta",
-        "mediamarkt",
-        "nada",
-        "perro",
-        "peso",
-        "puedes",
-        "rapido",
-        "robot"
-      ],
-      "n": "en mediamarkt puedes comprar un perro robot con ia aguanta hasta 8 kg de peso es rapido y no es nada barato",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T12:01:11.551023+00:00",
-      "k": [
-        "agentico",
-        "anged",
-        "asi",
-        "comercio",
-        "compra"
-      ],
-      "n": "comercio agentico asi compra la ia por ti anged",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T12:01:11.551023+00:00",
-      "k": [
-        "ante",
-        "artificial",
-        "buffett",
-        "dow",
-        "futuros",
-        "gasto",
-        "inteligencia",
-        "investigaciones",
-        "jones",
-        "muerte",
-        "nasdaq",
-        "noticia",
-        "nvidia",
-        "retroceden",
-        "sobre",
-        "street",
-        "wall"
-      ],
-      "n": "futuros de wall street retroceden ante la noticia de la muerte de buffett las investigaciones sobre nvidia y el gasto en inteligencia artificial dow jones s p nasdaq",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T12:01:11.551023+00:00",
-      "k": [
-        "apple",
-        "artificial",
-        "chats",
-        "compra",
-        "explora",
-        "hardware",
-        "inteligencia",
-        "permitir",
-        "traves"
-      ],
-      "n": "apple explora permitir la compra de hardware a traves de chats de inteligencia artificial",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T12:01:11.551023+00:00",
-      "k": [
-        "alla",
-        "angel",
-        "artificial",
-        "carlos",
-        "herrero",
-        "inteligencia",
-        "investigador",
-        "libro",
-        "lleva",
-        "paso",
-        "segundo",
-        "zamorano"
-      ],
-      "n": "el investigador zamorano angel carlos herrero lleva la inteligencia artificial un paso mas alla en su segundo libro",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T12:01:11.551023+00:00",
-      "k": [
-        "artificial",
-        "delegar",
-        "docente",
-        "guia",
-        "inteligencia",
-        "investigador",
-        "programar",
-        "publica",
-        "saber",
-        "sin",
-        "tareas",
-        "zamorano"
-      ],
-      "n": "un docente e investigador zamorano publica una guia para delegar tareas en la inteligencia artificial sin saber programar",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T12:01:11.551023+00:00",
-      "k": [
-        "casos",
-        "deepfakes",
-        "estos",
-        "europa",
-        "infantil",
-        "mallorca",
-        "pornografia",
-        "prohibe",
-        "sexuales",
-        "son"
-      ],
-      "n": "europa prohibe los deepfakes sexuales y la pornografia infantil con ia estos son los casos de mallorca",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T12:01:11.551023+00:00",
-      "k": [
-        "all",
-        "has",
-        "local",
-        "many",
-        "might",
-        "problems",
-        "solve",
-        "them"
-      ],
-      "n": "ai has so many problems local ai might solve them all",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T12:01:11.551023+00:00",
-      "k": [
-        "ahora",
-        "arturo",
-        "cientifica",
-        "curiosidad",
-        "derrumba",
-        "educado",
-        "escritor",
-        "existe",
-        "fui",
-        "mundo",
-        "perez",
-        "reverte",
-        "sobre",
-        "veo"
-      ],
-      "n": "arturo perez reverte escritor sobre la ia fui educado para un mundo que ya no existe y veo ahora como se derrumba con curiosidad cientifica",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T12:01:11.551023+00:00",
-      "k": [
-        "amazon",
-        "barato",
-        "conseguido",
-        "cosa",
-        "ergo",
-        "hecho",
-        "liberar",
-        "mejor",
-        "modelo",
-        "mundo",
-        "muy",
-        "otra",
-        "rapido",
-        "uno"
-      ],
-      "n": "amazon no ha conseguido el mejor modelo de ia del mundo con ergo ha hecho otra cosa liberar uno muy rapido y muy barato",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T12:01:11.551023+00:00",
-      "k": [
-        "accelerate",
-        "built",
-        "cancer",
-        "cellgemma",
-        "discovery",
-        "help",
-        "model",
-        "therapies"
-      ],
-      "n": "cellgemma model built to help accelerate discovery of new cancer therapies",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T17:01:20.064739+00:00",
-      "k": [
-        "advancing",
-        "agents",
-        "introducing",
-        "learning",
-        "molmoweb",
-        "open",
-        "reinforcement",
-        "visual",
-        "web"
-      ],
-      "n": "introducing molmoweb 2 advancing open visual web agents with reinforcement learning",
-      "p": []
-    },
     {
       "fecha": "2026-12-02T17:01:20.064739+00:00",
       "k": [
@@ -7633,7 +7347,278 @@
       ],
       "n": "solo el 16 de las empresas cree que la generacion z esta preparada para trabajar la ia complica aun mas su entrada al mercado laboral",
       "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "167th",
+        "accounting",
+        "alibabas",
+        "anthropic",
+        "bad",
+        "claude",
+        "cost",
+        "matched",
+        "news",
+        "qwen4",
+        "sonnet"
+      ],
+      "n": "alibabas qwen4 matched claude sonnet 5 5 on accounting at 1 167th of the cost bad news for anthropic",
+      "p": [
+        "qwen4"
+      ]
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "entrenado",
+        "europea",
+        "infraestructura",
+        "lanza",
+        "modelo",
+        "openeurollm",
+        "primer"
+      ],
+      "n": "openeurollm lanza su primer modelo de ia entrenado en infraestructura europea",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "agente",
+        "artificial",
+        "integrado",
+        "inteligencia",
+        "juridica",
+        "lanza",
+        "primer",
+        "prudencia",
+        "whatsapp"
+      ],
+      "n": "prudencia ai lanza el primer agente de inteligencia artificial juridica integrado en whatsapp",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "100m",
+        "after",
+        "anything",
+        "app",
+        "builder",
+        "coding",
+        "down",
+        "reaching",
+        "shuts",
+        "startup",
+        "valuation",
+        "vibe",
+        "year"
+      ],
+      "n": "vibe coding startup anything shuts down its ai app builder a year after reaching 100m valuation",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "another",
+        "anthropic",
+        "big",
+        "buy",
+        "got",
+        "investors",
+        "just",
+        "missed",
+        "openai",
+        "reason",
+        "revenue",
+        "stock"
+      ],
+      "n": "openai missed big on revenue investors just got another reason to buy anthropic stock",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "anthropic",
+        "billion",
+        "bond",
+        "expansion",
+        "finance",
+        "sale",
+        "targets",
+        "terawulf"
+      ],
+      "n": "terawulf targets 5 billion bond sale to finance anthropic s ai expansion",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "2028",
+        "278",
+        "billion",
+        "losses",
+        "money",
+        "openai",
+        "out",
+        "run",
+        "track"
+      ],
+      "n": "278 billion in losses why openai is on track to run out of money by 2028",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "ahead",
+        "cnbc",
+        "growth",
+        "ipo",
+        "openai",
+        "prep",
+        "puts",
+        "revenue",
+        "user"
+      ],
+      "n": "openai puts revenue ahead of user growth in ipo prep cnbc",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "appeal",
+        "court",
+        "decided",
+        "dmca",
+        "lawsuit",
+        "openai"
+      ],
+      "n": "openai dmca lawsuit appeal what the court decided",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "bipartisan",
+        "hearing",
+        "huangs",
+        "jensen",
+        "lampoons",
+        "senate",
+        "snl",
+        "whoopass"
+      ],
+      "n": "snl lampoons the bipartisan whoopass of jensen huangs senate hearing",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "against",
+        "appeals",
+        "copyright",
+        "court",
+        "news",
+        "openai",
+        "outlets",
+        "reopens",
+        "suit"
+      ],
+      "n": "us appeals court reopens news outlets copyright suit against openai",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "another",
+        "center",
+        "challenges",
+        "county",
+        "data",
+        "effingham",
+        "lawsuit",
+        "openai",
+        "rules",
+        "tied",
+        "zoning"
+      ],
+      "n": "another lawsuit challenges effingham county zoning rules tied to openai data center",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "any",
+        "attorney",
+        "blanche",
+        "committed",
+        "crimes",
+        "doesnt",
+        "general",
+        "nvidia",
+        "think",
+        "todd"
+      ],
+      "n": "attorney general todd blanche doesnt think nvidia committed any crimes",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "cryptography",
+        "nsa",
+        "powered",
+        "restrictions",
+        "weighing",
+        "work"
+      ],
+      "n": "nsa weighing restrictions on ai powered cryptography work",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "honeypot",
+        "learnings",
+        "llm",
+        "network",
+        "running"
+      ],
+      "n": "learnings from running an llm honeypot network",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "creciendo",
+        "esta",
+        "fabricas",
+        "humanoides",
+        "imaginabamos",
+        "mercado",
+        "parques",
+        "robots",
+        "tematicos",
+        "tiendas",
+        "trabajando"
+      ],
+      "n": "imaginabamos a los robots humanoides trabajando en fabricas su mercado esta creciendo en tiendas y parques tematicos",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T22:01:05.981008+00:00",
+      "k": [
+        "agents",
+        "app",
+        "apple",
+        "build",
+        "could",
+        "store"
+      ],
+      "n": "apple could build an app store for ai agents",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-06T17:01:08.068230+00:00"
+  "ultima_pasada": "2026-12-06T22:01:05.981008+00:00"
 }
