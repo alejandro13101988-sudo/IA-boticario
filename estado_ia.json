@@ -1185,127 +1185,25 @@
     "https://openexecutive.ai/",
     "https://ghollbeck.github.io/claude-coke-blog",
     "https://oleksgorpynich.com/blog/claude-drone",
-    "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+    "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ0k2S2g0RF80aEMybjZrTzZfU2NFVm81bGZWcnVzSFFCU0l2U0Z5S2RyOC1weXZNUHlvUHVjYlp6dEtaOUZ5dER2eGZYXzJ4SnAyZjZxeHBrWTZzLXZ5QVczVUtwZ2l5NGs2M2Ntcl93VVdEeFJSUGt2ejdhcExOMVRaRDBRUTdCTFp6TEhUclZPeFN4SElCeU50NTRCZXNISFFPZDc0N000cnJ4SXJkVnd4YXVqOG11bHc0YVNST3Qxc3c2XzdJc1RPMl9sX25aN3FTb1Z2R3pwV3BJWHpv?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tcHhiNDlzSGZpczZ1dGpSMW55RXphMkJtTFI1elpWNVhjSzNzcFlzV09PT0ZoRUpaeVgxekNLWUtSZE5WN3pCcnVQaTQtUnBUYk02V1dveFJlV1I0SUNpMTAxQlR6ajlSN3NhT0loeXNEdE1PenVNdA?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMXRWX0xiUVNZclZvMzcxNmJGYUJ1VTBYS09icHVwbHdRMGV2RjBQdHg1RUZOTlJ6LVJ5UzNXTWhDMDhlMTdXci1aeVJ2dFBWbjM2bllCcHFNRWFfM2hmSFRWc1ZCVTktWmF1TVZmZ3QtZ1Q3ejJXZkk3bEJ6eEtkRGdWSzMwT0lkdW5pUW9jWWhZbDFBYzZ6dDBEV2gxVHNvVlY0d3pGU2t3c0pOUm1tM25lcDhVa201OTNBa20zTnJmX2VB0gHfAUFVX3lxTE1Ycjd3NVZfUzZwOWpXSHpld3ZXWTZWREFURllGTVUwYXM4WEFEVUlZVjBmalNYblZaNm8xZmFibW92anplVFNmb082MTk5Y0FvYU1NX2hBajJPV1BMNVFWMnJLaDlYS3pKV3ZpTTFfRlZLT3c4TmFGX0pBUDJvUy1VcmpXdjNxWjlBd0ktd3pWUDBFRDRiS0hMa0JjTU43QU1May1iTERIWm54YnNyX2lZRDRvbE42ZFNSZ0ZwbDlxQXRhZGdwNjh0UWFLdENVLVk3OE5zbUFGYzVVLTlEQzg?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wc3VyQnVEanZUY0ZScDZQZ3Nnc3luRGt3WFJUY3h6YUctRjZXdGpDRzFpdDhNd05HOFFBNzB6bmFDVjJta2VSTXZ4MkRhR3NqZUExTTNuSi1RTjVnVHh5c3JrMHlYQjFGcVotVXZJY1B2NU9OeElqMWR3?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE52a3pSYmNjVzZCWU9KbTBnVzlMWDBqMWlRZmdLYzNXZ3dXZU40eEQwZERPUFRaV3ZfeUNJYVNYQlpLd0ZnQ1FYaEtJbnJhSE5KRHdLUXpranFfNzg5WERRbGhaVGxkRllUQW4ydEJhYTdpNlNQd0NrWHJMSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1adkZ0Ri1EQTY3X1o3bW5ESTJMZWdVOEw0eUVTdndkV3p5QW1DdUNMcnBZcnpaa1lZeVNCUkhtSE5JbnlrRzV6UUx3WlRPWWlWSGV4Z3NFTkEwZFZMWWcxdTg0UW9pc25aTmcxVF9yTF9ZdGVpd3c?oc=5",
+    "https://www.xataka.com/opinion/openai-tiene-mala-pinta",
+    "https://www.xataka.com/empresas-y-economia/segundo-cerebro-era-archivo-para-nuestro-yo-futuro-ia-su-sentido-ha-cambiado-completo",
+    "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata"
   ],
   "fallos": {
-    "Microsoft IA": 8
+    "Microsoft IA": 9
   },
   "fallos_avisados": [
     "Microsoft IA"
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "amazon",
-        "capable",
-        "date",
-        "ergo",
-        "model",
-        "most",
-        "open",
-        "says",
-        "weight"
-      ],
-      "n": "amazon says its open weight ergo ai model is the most capable to date",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "2026",
-        "china",
-        "copan",
-        "lista",
-        "millonarios",
-        "primera",
-        "ricos",
-        "vez"
-      ],
-      "n": "por primera vez los millonarios de la ia copan la lista de los mas ricos de china en 2026",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "anthropic",
-        "cryptography",
-        "four",
-        "papers",
-        "practical",
-        "releases",
-        "says",
-        "threat"
-      ],
-      "n": "anthropic releases four cryptography papers says no practical threat",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "americas",
-        "comeback",
-        "factory",
-        "humans",
-        "lebaredian",
-        "machines",
-        "nvidias",
-        "pairs",
-        "rev"
-      ],
-      "n": "nvidias rev lebaredian americas factory comeback pairs humans with machines",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "allow",
-        "google",
-        "history",
-        "losing",
-        "opt",
-        "out",
-        "search",
-        "training",
-        "will",
-        "without",
-        "you",
-        "your"
-      ],
-      "n": "google will allow you to opt out of ai training without losing your search history",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "alenia",
-        "alianza",
-        "anuncian",
-        "artificial",
-        "cisco",
-        "inteligencia",
-        "orbita",
-        "space",
-        "thales"
-      ],
-      "n": "thales alenia space y cisco anuncian una alianza de inteligencia artificial en orbita",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T07:01:07.241844+00:00",
-      "k": [
-        "167",
-        "becomes",
-        "billion",
-        "charity",
-        "largest",
-        "nonprofit",
-        "openais"
-      ],
-      "n": "openais nonprofit becomes largest u s charity with 167 billion",
-      "p": []
-    },
     {
       "fecha": "2026-12-02T07:01:07.241844+00:00",
       "k": [
@@ -7605,7 +7503,120 @@
       ],
       "n": "brooklyn art space faces backlash after hosting palantir holiday party",
       "p": []
+    },
+    {
+      "fecha": "2026-12-06T12:01:05.322824+00:00",
+      "k": [
+        "agentes",
+        "anthropic",
+        "aprobar",
+        "claude",
+        "codigo",
+        "corregir",
+        "lanza",
+        "revisar",
+        "ship"
+      ],
+      "n": "anthropic lanza claude ship para revisar corregir y aprobar codigo con agentes de ia",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T12:01:05.322824+00:00",
+      "k": [
+        "after",
+        "anthropics",
+        "cap",
+        "ipo",
+        "market",
+        "meta",
+        "rivals",
+        "two",
+        "weeks"
+      ],
+      "n": "anthropics market cap rivals meta two weeks after its ipo",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T12:01:05.322824+00:00",
+      "k": [
+        "anthropic",
+        "chips",
+        "intel",
+        "into",
+        "investment",
+        "nvidia",
+        "openai",
+        "portfolio",
+        "spacex",
+        "stakes",
+        "turn"
+      ],
+      "n": "nvidia s stakes in openai anthropic spacex and intel turn its chips into an ai investment portfolio",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T12:01:05.322824+00:00",
+      "k": [
+        "anthropic",
+        "bet",
+        "billion",
+        "bulls",
+        "burns",
+        "call",
+        "cheaper",
+        "openai",
+        "sales",
+        "times",
+        "trades",
+        "while"
+      ],
+      "n": "anthropic trades at 27 times sales while openai burns 45 billion and bulls call it the cheaper bet",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T12:01:05.322824+00:00",
+      "k": [
+        "mala",
+        "openai",
+        "pinta",
+        "tiene"
+      ],
+      "n": "openai tiene mala pinta",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T12:01:05.322824+00:00",
+      "k": [
+        "archivo",
+        "cambiado",
+        "cerebro",
+        "completo",
+        "era",
+        "futuro",
+        "nuestro",
+        "segundo",
+        "sentido"
+      ],
+      "n": "el segundo cerebro era un archivo para nuestro yo del futuro con la ia su sentido ha cambiado por completo",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T12:01:05.322824+00:00",
+      "k": [
+        "amenaza",
+        "anthropic",
+        "cifrado",
+        "cripticas",
+        "debilidades",
+        "inmediata",
+        "internet",
+        "openai",
+        "ponen",
+        "son"
+      ],
+      "n": "openai y anthropic se ponen cripticas con las debilidades del cifrado de internet no son una amenaza inmediata",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-06T07:01:13.349911+00:00"
+  "ultima_pasada": "2026-12-06T12:01:05.322824+00:00"
 }
