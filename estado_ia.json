@@ -1166,258 +1166,35 @@
     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVi1zd0tIQktmYUNacXRtcTZLS1YwM2dRVmFvNm8wT1J2NlFOZFJZWmRTMnBwRWdQRFl6OXpacXcxZEpNWlFHb3RFZktIendOV1ZXSVE1UGI5Zk11bUVTYVIzNFd6c0FMNFdiRl94dGkwcTd5Q2Z4SWVjWHFtWkV4X0NiNTFUZklMT0VLRWMxLW1MWl9nTDBET3pzaDlETmNpTHZHcGFzZzBmRTloMGZYM05sdHBBa2RpR0wySHRuQUZMV1ZrYUh1bHpsRTVIUEhXQUE4Q1N5RjZUdU03cGJTVDVhZUZqOWN6M25IVk9ibzZ1Z2MxWnI1eA?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80eVZPY05hbkNrNzVCTW9mVGNycjJDWnlQMWhRSzg2dWJzbUNFbmlsZUVqcDZIblgweWtyUE9wZGVMcjlQV0pTY1BrZU5IMU1nR2Nhc3R5N0x3Z2V1WFE?oc=5",
     "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
-    "https://www.anthropic.com/news/joint-statement-cryptography"
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORnI3MGNBM2ZhS0hUQXUxVUU3Vi0xRnpydnpuVi1rREowLWRUTmFVZFEzNzlJd2NCUlBiLTc0Z1J5aHJIdXBzWjI1dVl4TjdTRllrZGJrTy1uc1h5LUtJWllSVXhuVVZGUkFOLTNsNXJlYXBCYjdzOHljd3F0TjZNcTJSZ0tVSldSUUFpSlc4NmZDYW1sZFRDX0RETjktekJDbW5Ma1BDQzlia0ZfZDRhZ25nWlplX29FMUZ6cUZqQ0V4S0dfUjMzSWszSmxBRUpBN0ZzMDcwMlhVYUFwLVl1N042UmNIM1Yx?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbVN1Ui1JRk1qZEN3WWhlcFExX2sySDVJNkRDbkdZcDl6UVd6WDRIYlZDeFg3Q2R0WkZIZEh5TlV6UkJaMS02WW0zTUlZNlV4SUlqeDRVSkxGTVk3b2J2cmg4OGd5YWk1VFY4VGl1RWFOdlUyN3Y5UXdRa0xIZ1RYejd6ZzFTSzFz?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Jc3Y1bjcwNzVOY0VmQ3pYQmI0UkNLcjJLVVBQVVJlWkphazlQSU9OTUxXVVFXV3lfMTgxMjFxcjR3aDc0U2c4Vmx5X3loZldseENDREdqYVdqWDZwbUwtNlNmeE93YTFYZXd2b2IxR21hZlA0dEE?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWXFsUkNYaW5wb2pXQjFQU0Y2UURlRzZ5XzBORVJkU2tXTnNWOE9VYkFDLTlPMFFVN19UX1lMbHAycmIwa1J4MlJlR2hyaVhSNlhINDJIaXRiSUwtR0NBckJoSXZweXVpZ1IxM1g0RG16ZExxYUM3Ti12SVZMY3pXUGYwNFl3MVhM?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOVcybHVlTWZWSUIzX1NQVjQ2QUF1VzE0bllHaXY2X2Y1c3RjckdycnA1WEVoLWtWTWhqeE1iLWVBaERYOE1xLWRqTW5RVUZvSU40anZMRHhzZE1vQldtLXFSZU11dzZYV3luMjd6UUhlbXV5ZzdUUnpUcmdYajNXcDJqNWNGdEIyVDJwRkFONGE?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHktTDlUWGhFNmlaUE5NZ2FLX2toQWhDb212SnIycnF5NDNwMzBTeVlhdnlWLVB2dmFmeE5PTjc5WkVoVHM0a3Z4aU9STUNqWXQtblpqdEFzU3Vsenlwd0RYbnlNTHU5WExsa1ZJSEFGU0FDWU1qUG91U2czUVF2V3JXbUFleHEzVlpz?oc=5",
+    "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "https://news.google.com/rss/articles/CBMikgJBVV95cUxOU1NoazZ4cEpkdFA2bjZudUxmRDh5MVNxUjJVSmJ1MGFlQlNadFprN3pOWDlLTmVFMkc0RmstMkduTjZhQ0lhTTBTeTRGa1hmWnVLTThnc3VmWVdMaFRQOU5YdE1vUUlPVnJGSktXWEpkUzJJVFFoSzczTUxXcmhkQXBJTVdrSlBuSlY0elpLQUtVbW55Uk9McGFhQ0xEaVdiRThPZ3lUQkhFRG82MnRkb1VaLWlhSVVocDh2eFMyT08zd1hyLTZ1STRSTnlpSGVhdFE0R3dZTjA1aWkzNmNDaGJ1bTUtZDVVejhhX2daUGZDNU9Sc1V3QUhUUmlKQy1rOUdFRm14UVVXSUh1T1NOSnJn0gGLAkFVX3lxTE5nN2xGc2dTM0NaTkd6c0pXUUV1OVdaWXFUVVFWUmprQkUyNmppMGlsT2pLUXhyWFFYZl9neldxN0IwRHVLOGs0MmhYekZvQmFVbXh4WHExMFVsMFE4amNRVGs2U2hhVjFCNFc3Ui1oTFMybDl2d2pqZ0hCT1k1N3RhcDJfQ1NjSllfVENkT09YMVJ1c2lVWUQwUnNBWFYtU196UmhKWlBZZ2tzNmZ6Y1pZZ3ZRek5OS3UxT2IwRU8xQ2xlTUVKempYV2pVR0pKcDZmaUY0RnlWVk5IS0ItTng3c3BtTEpvYXVRN3c3V1dMaVVOX0hlSHdWbi1NMnExOW5zVWJuekhXcVVBbw?oc=5",
+    "https://news.google.com/rss/articles/CBMipAJBVV95cUxNRG9sZEVpOWw2WW5FQXBnUUZXYnpzS0twcXdGYWI5dmhfU3NuZDg1QnU5TFZQSC1PbW1GMTVTOWYyYzFFZHJtcnQxcm55ek9SWnphXzI3ckhqbDlvYmgzSUhMY2Y5eDgzcHV5MGZCNkF5b0hlcFZia0ctZmYxazZicTRIYUhTRlhRano2VElwbEVIcmNpeXVVWmVmYVd0UXVZbDY4T2tWLWtSSzI3djZWTzcwU1lmZ19mVjVVaUtIUEFZZUlkOTVuZ1EwRGRLbFRTOGF6REZrSTFTeW0zUFludVRxTlJVT2VpcklmZl92OEpmUUthVXFTb19weFQ4dXJpRlA1ZzV0ZjBOcXRyQ0U3M0YxQVJkMHZPQjh6VDhsdllocHZa0gGqAkFVX3lxTFBSSXlpeWYydVBvQUlMbzVXaklQQVdoblF4TWVOZ1o3RTdPVHZaTGdraUFKNkxYMUdXdzV1NkFDNjZmRFZYX2QyT1M5UWItMnVwZFZmTmFxdjFuUWdOV1NsQ2VBVkR2R18wNENCenZsZS05Q2N6dkpiQ0RIcDRzSkIySkZzUXB5OFF2eTBlNnRhUE5mc2dtUWZqd3VUQlc0N2VKNGNwWWEtOUR4aVBkaEMzNFpmdE1CVVJsTm5UbFpXWEFRb0NoZDh2V1NuUFhpR05TVnRFaURPYlpKZTdLVDJpNzkyNUF6VE5uN1lybU1IMERlcGVuYXBzV1YyQnFqWHdQTFFnU3lPZlpaa3JnVEFZTERkNzJBYks1WHMwdTY0M1JaRmwxaF9pcFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUQxdGxtUEdjLVptQUhZcFNYSUZKRHhjMXpjTjY1NWdWUFMwYVVpNlZHZzNTU19oQ0V3eW16ZE9mdWI0bXd6UWJpUVVLNE0xVXR6RjNPa3hTeTdHQlkxNjFaN19yUmcyQUR4b3NCUnVZS1FnMDVuN2dJanA2bXdSYktUWFpwQ2xBaUdtRWFZSk1aU1pqbm50QXhmZWJXOXAzMXc?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX3VaelE2azRTTk16VkNrWC0yajNuWlpJVEtLV1NNOWREekcwUTV5bVRabXJLTW5uaGZuUFVsQVdEVnJMX21GcWJfSEZhbDRfU1RnQ3VpRDVjR1h3T1dzclgtMUpuNVp6Sm5ma0x2a2MtQTQ0b0xxcnRaRzBWaHJTZWlYTlRQLUp1aEFkX3k2WnNPQXotdzNPTXd6ODdXVVpK?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTWhGYUNsNURZSXVNYWhua0xFNXZGUVlqTlhUc1BZcVVHTm1pZUpGNVBNWWpJOWFIeWdUVVdzZFhVd2lRWG9HUHBKZFFmUVQ4Sml1c1diMWNYbjFza0Q5SXNtN0N2Ni16Vm1LRjZUR1lZUUN1X25OZmprdGFzWHNUeXBuQkNiTHI2ejVvS3J2SWtqOHM3T3I0M2lSaXpHTm5XdnVhRnNpRnA0S2NJUmhyc1ZPSlNoaTlWVHhRWEhyQnZJZ2ExdWxKdG5fNjVxOGRSTUVGODJmQU16V0ZrMWRBZlVwMTFsRGhNYTFQSjQ4QUVCeF9aeGROLXJXNmJlTy1Od3gyWnNVaUFwSVnSAZACQVVfeXFMTVN4RE5zR3o1cENGQ1RlOWQ0cWQwemtvakZXcE1pOGM0eThEOFpKX2tIS1hJeEppUm01S2htdzBCaEgtU3MzZG51Z1U4Z3JUSFV3c2kxdFZmWGo1YWpQcEJDMlpRVlZ1X28yeTR5VHZGU2NGS0p3Y21PT0lNN3VOUnJOcnFKYXJmLW9Ga2lrbEdHbDFmYXJkZl9VUEljUVU5Sm5pZmdPSENBZDVUdjJYaDJJSUpYYW5lX1BlNlo0Zm94UjRXWW54UXAwODdudE5QMUhoM3RNMUpneGZ6UFRPRTFoUGV4RmhKSHhmZlJnbmZVX2s3N2xFZDdFQnJRaXBGX2NWM1JsLWlaczBCWWpXN3k?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lMOVljM3ZmaWVndnFYYU51NUpLblo1cDBPR0sxUjhuS0VVcUYtakROUjdORHF3dDNNNHB6MmtjSVFuMm1fQ3QxOEdweWZCN01ULTdRRjBtTkZpcHZPa0toLVBDb2h5eVpPVTdsa3V6dHY3YlIyNnNaNy02MlNNOUE0MjdWTGMzaFNCWmhzQ29UcElYLXVQNTJ3cEZZZHp4?oc=5",
+    "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBfOXJUcXBNVmUyMEdvVUFONWxzSk95QVkyaURYcG8tUlhZcUFXS3hKWWxQemhlMUpnSEY1N1ZRd2pTdw?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmh2NUV1aWdtRC1Jdk91bU53Wl9zSU00RkVxdE5hVUo4N0MwWXl2bkhkMVdSXzZCeUpUdVVVQ0l5SnlhR2EzTTlJaGNzTkVIaTJ3bzZxOVd6YXgtcGFHWXoxZEh5ZFdvM1VxMFNvUjdBUzd3b3RLdGQwN1BTZ1VxcEQ4M3Jpa2N6ZFNjbW1OMzBYb3BhNmsw?oc=5",
+    "https://openexecutive.ai/",
+    "https://ghollbeck.github.io/claude-coke-blog",
+    "https://oleksgorpynich.com/blog/claude-drone",
+    "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
   ],
   "fallos": {
-    "Microsoft IA": 7
+    "Microsoft IA": 8
   },
   "fallos_avisados": [
     "Microsoft IA"
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "apple",
-        "asiatica",
-        "cadena",
-        "descubierto",
-        "manda",
-        "openai",
-        "paga",
-        "quien",
-        "suministro"
-      ],
-      "n": "openai ha descubierto que quien paga manda y en la cadena de suministro asiatica paga apple",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "anthropic",
-        "back",
-        "cryptography",
-        "ionq",
-        "jump",
-        "play",
-        "puts",
-        "quantum",
-        "research",
-        "rigetti",
-        "wave"
-      ],
-      "n": "rigetti ionq d wave jump as anthropic s ai cryptography research puts quantum back in play",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "anthropic",
-        "dropped",
-        "end",
-        "poised",
-        "privacy",
-        "research",
-        "seemed",
-        "then"
-      ],
-      "n": "anthropic seemed poised to end privacy then its research dropped",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "artificial",
-        "coger",
-        "estudio",
-        "inteligencia",
-        "lleida",
-        "negocios",
-        "pequenos",
-        "pone",
-        "telefono",
-        "xerinolia"
-      ],
-      "n": "xerinolia el estudio de inteligencia artificial de lleida que pone a la ia a coger el telefono de los pequenos negocios",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "anthropics",
-        "bitget",
-        "coinbase",
-        "crypto",
-        "cryptographic",
-        "defenses",
-        "industry",
-        "keep",
-        "more",
-        "quantum",
-        "react",
-        "research",
-        "testing",
-        "urge"
-      ],
-      "n": "coinbase bitget and more react to anthropics quantum research urge crypto industry to keep testing cryptographic defenses",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "anthropic",
-        "encryption",
-        "forget",
-        "here",
-        "hyperbole",
-        "means",
-        "paper",
-        "really"
-      ],
-      "n": "forget the hyperbole here s what anthropic s encryption paper really means",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "another",
-        "breakthrough",
-        "last",
-        "made",
-        "math",
-        "missed",
-        "openai",
-        "probably",
-        "stunning",
-        "weekand",
-        "you"
-      ],
-      "n": "openai made another stunning math breakthrough last weekand you probably missed it",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "adoption",
-        "enterprise",
-        "gaining",
-        "ground",
-        "platforms",
-        "vertical"
-      ],
-      "n": "why vertical ai platforms are gaining ground in enterprise adoption",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "chips",
-        "corea",
-        "dado",
-        "demas",
-        "exportaciones",
-        "noviembre",
-        "productos",
-        "superaron",
-        "sur",
-        "todos",
-        "vuelco"
-      ],
-      "n": "la ia ha dado un vuelco a las exportaciones de corea del sur en noviembre los chips superaron a todos los demas productos",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "10m",
-        "anonymous",
-        "bankrupt",
-        "bidder",
-        "character",
-        "data",
-        "once",
-        "over",
-        "poised",
-        "sell",
-        "user",
-        "worth"
-      ],
-      "n": "once worth over 1b bankrupt character ai is poised to sell user data for 10m to an anonymous bidder",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "fundamentally",
-        "google",
-        "plans",
-        "reportedly",
-        "search",
-        "shift"
-      ],
-      "n": "google reportedly plans to fundamentally shift search with ai",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "agentic",
-        "businesses",
-        "chosen",
-        "found",
-        "get",
-        "means",
-        "search"
-      ],
-      "n": "what agentic ai search means for how businesses get found and chosen",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "case",
-        "compute",
-        "hybrid",
-        "idle",
-        "makes"
-      ],
-      "n": "idle ai compute makes the case for hybrid ai",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "body",
-        "contour",
-        "desk",
-        "layer",
-        "physical",
-        "redesigning",
-        "work"
-      ],
-      "n": "the body at the desk how contour is redesigning the physical layer of work",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-01T22:01:06.159655+00:00",
-      "k": [
-        "advancing",
-        "agentic",
-        "amazon",
-        "availability",
-        "aws",
-        "bring",
-        "ec2",
-        "general",
-        "nvidia",
-        "physical",
-        "rubin",
-        "vera"
-      ],
-      "n": "nvidia and aws bring vera rubin to general availability on amazon ec2 advancing agentic and physical ai",
-      "p": []
-    },
     {
       "fecha": "2026-12-01T22:01:06.159655+00:00",
       "k": [
@@ -7592,7 +7369,243 @@
       ],
       "n": "joint statement from anthropic and openai on recent advances in cryptography",
       "p": []
+    },
+    {
+      "fecha": "2026-12-06T07:01:13.349911+00:00",
+      "k": [
+        "chat",
+        "dead",
+        "logs",
+        "must",
+        "openai",
+        "release",
+        "ridge",
+        "tumbler"
+      ],
+      "n": "8 dead why openai must release tumbler ridge chat logs",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T07:01:13.349911+00:00",
+      "k": [
+        "chinese",
+        "gemini",
+        "labs",
+        "models",
+        "targeted",
+        "turn"
+      ],
+      "n": "chinese ai labs turn to gemini 4 2 models targeted",
+      "p": [
+        "gemini4"
+      ]
+    },
+    {
+      "fecha": "2026-12-06T07:01:13.349911+00:00",
+      "k": [
+        "global",
+        "key",
+        "let",
+        "llm",
+        "other",
+        "plato",
+        "representations",
+        "rotation",
+        "scale",
+        "use"
+      ],
+      "n": "plato s key a rotation and a global scale let an llm use other s representations",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T07:01:13.349911+00:00",
+      "k": [
+        "after",
+        "announce",
+        "anthropic",
+        "encryption",
+        "flaws",
+        "internet",
+        "models",
+        "openai",
+        "overhaul",
+        "security",
+        "uncover"
+      ],
+      "n": "anthropic openai announce security overhaul after ai models uncover internet encryption flaws",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T07:01:13.349911+00:00",
+      "k": [
+        "anthropic",
+        "concern",
+        "encryption",
+        "models",
+        "openai",
+        "raising",
+        "security",
+        "systems",
+        "uncover",
+        "unreleased",
+        "weaknesses"
+      ],
+      "n": "unreleased openai anthropic ai models uncover weaknesses in encryption systems raising security concern",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T07:01:13.349911+00:00",
+      "k": [
+        "anthropic",
+        "between",
+        "fortune",
+        "frontier",
+        "google",
+        "horse",
+        "ipo",
+        "race",
+        "reframes",
+        "two"
+      ],
+      "n": "fortune anthropic s 1 5t ipo reframes frontier ai as two horse race between anthropic and google",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T07:01:13.349911+00:00",
+      "k": [
+        "2027",
+        "analisis",
+        "decepciones",
+        "inversiones",
+        "posibles"
+      ],
+      "n": "analisis las inversiones en ia posibles decepciones en 2027",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T07:01:13.349911+00:00",
+      "k": [
+        "artificial",
+        "centros",
+        "crece",
+        "datos",
+        "demandas",
+        "europa",
+        "finlandia",
+        "inteligencia",
+        "irlanda",
+        "rechazo",
+        "satisfacer"
+      ],
+      "n": "de irlanda a finlandia crece el rechazo en europa por los centros de datos para satisfacer las demandas de la inteligencia artificial",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T07:01:13.349911+00:00",
+      "k": [
+        "artificial",
+        "estados",
+        "europa",
+        "inteligencia",
+        "podria",
+        "regulacion",
+        "superar",
+        "unidos"
+      ],
+      "n": "estados unidos podria superar a europa en la regulacion de la inteligencia artificial",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T07:01:13.349911+00:00",
+      "k": [
+        "act",
+        "anthropic",
+        "bloomberg",
+        "citing",
+        "into",
+        "openai",
+        "plans",
+        "posts",
+        "probes",
+        "say"
+      ],
+      "n": "eu plans ai act probes into openai and anthropic posts citing bloomberg say",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T07:01:13.349911+00:00",
+      "k": [
+        "anthropic",
+        "army",
+        "brief",
+        "completes",
+        "encryption",
+        "execution",
+        "firing",
+        "openai",
+        "research",
+        "restrict",
+        "squad",
+        "world"
+      ],
+      "n": "world in brief openai and anthropic restrict encryption research us army completes execution by firing squad",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T07:01:13.349911+00:00",
+      "k": [
+        "managers",
+        "replace",
+        "time"
+      ],
+      "n": "time to replace the managers with ai",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T07:01:13.349911+00:00",
+      "k": [
+        "agents",
+        "buy",
+        "claude",
+        "cocaine",
+        "coke",
+        "dark",
+        "web",
+        "would"
+      ],
+      "n": "claude coke would al agents buy cocaine from the dark web",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T07:01:13.349911+00:00",
+      "k": [
+        "100",
+        "claude",
+        "drone",
+        "gave",
+        "instructions",
+        "some"
+      ],
+      "n": "i gave claude a 100 drone and some instructions",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-06T07:01:13.349911+00:00",
+      "k": [
+        "after",
+        "art",
+        "backlash",
+        "brooklyn",
+        "faces",
+        "holiday",
+        "hosting",
+        "palantir",
+        "party",
+        "space"
+      ],
+      "n": "brooklyn art space faces backlash after hosting palantir holiday party",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-05T22:01:00.181595+00:00"
+  "ultima_pasada": "2026-12-06T07:01:13.349911+00:00"
 }
