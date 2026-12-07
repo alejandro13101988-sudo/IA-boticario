@@ -1289,412 +1289,49 @@
     "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias",
     "https://www.xataka.com/robotica-e-ia/satya-nadella-ceo-microsoft-empresas-que-ganen-no-seran-que-usen-ia",
     "https://www.xataka.com/seguridad/carrera-secreta-nsa-para-frenar-a-ia-no-hay-forma-mantener-monopolio-matematicas",
-    "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+    "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaXJqOE9lLW5UUkc0NzU2LXhMZnU0eVE5NEstYlFsUkVYb205ck0yTnN2N1puWi1mQ2V6SVRQXzFYcHdrTEtxaC1VdHVmeG1MWmtIVEh3U3pWallMcmF4ODhuck5kS1JLLUFsdkhmdktVbV8tT0VLWnM4V2tmTDc0M1JiY2k2Sm56TlgwbVRBdlVsQmpFQXdXZjIxWWtXdTFzOEdBc1BONjByYmowMkdRNDJSVkMzMjctcjZLRndMYTZDbXZQMEZuNUVvYWxmWUlyWlE?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYW9qQXFkWnlacURWUFpJdTU4cEtIVUpiWDl0VFVSS3lhTU1EVFg3azBCWEU5QkZHVXlZeUZGdXhLYXB6QnFnUXk1SVJqbEhuMkpiUkUwTHk1Q3BDQnJ1dG93Z05SYkVyc1luaUFJS3JuZGFkdzd1RzFlYUpEZEN3MjJ3?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSUpTOVlVbnRBVTljMElYUS10Q0dWUGxlWXQwMUFsLWtZOC1id2Izb0tCa1J5aTVMUjhkcWZGTGdiREdxamxXVGd0R1FEZzdoREM5bWlXcUFRYzhvNDZDSkxlUzk5TjZGTV8xcXREbzlVUncxMFJ3ODZkSmxzakpRMjVZYzBXc3p1aDRKbjZ4ZmhQYnlNSUpiQ2h0QS1ESmphRkUwQzBqQUdWTFdK?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVTBQNWoxemlkT3l1SnZlbG5jelBEc3NNTW5IOVJ3WjZ5cDBVaXBDaXcteFFrZVVTaXA3U1lnbnpvRDdBNEV1SHA0RG05Q20zcFhYNEFxUGxEdmFEbDdqdG1oMTYxYjRDU0dZMzN0d2JQMU5Zd3hfRk9EVEkzeXhNZjR6YjlyaHRmeUNwT21wNzBWUDJDclpKbw?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yRDhFb0F2Ri1Rb3pZTjVmSWVzSGpnQUFZaWZJUU50RThvTnY5YjBkRHJlaU9rbDdJb05PanZNejlDdFEzNlREREp1cDVQalVLSnBWZHBhTWE1QndjbVJNTXRMTU1TMTVTV0p4Z3ZZS0dhZm5yUUE?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeHhPU19YdWlXSy1lcnozWkRvQ2V2UHVVNDJXcFg1WHJBWWltdE02WlBHemhkNzBJYy13alNIekI2eXdhM3ZpNFNpWXZrODhMNDE5V0hVcE1ybXF0b1g0MHAwOFdkbWxQbUZhaXFzWW93MHR5VDdIV1o0ZUxreFhhelFnMkxaUl9UMmhGSFFxeDNlTTBtd0xBdzRNTEdnRE5tdHNyWGVwdUdBYUpZRzBmNlZOTGVsTzFkSVNsNGN3azF0MW5OWHRFRHcwYjhUTzdJcFE0?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE84R1I1cFF3cWc0dWtYVWNKOGo2VnVHMmVxdzNvMnhzU0h4WmpiZF85SW1iQ1psWXhZUzBuZHVGd1ZxaFkxazRONVQtUko2MVZ5alBoRFZSQVkzVG5GY1h6S3lYZUwxeFQzM3dRQWRyNHJtMEN0MVVlYQ?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdG04ZGRVWmMzbHNONERvNE9tbTMxa3RCUGtkWmlzVjR1SllZWmV1OXBXNHlURjhQZ21ZRElhWmR2MUhJb1pEaHluc1p5MnhoNHk0bHhJRl9uNEVOZ0FpWTFJTFRIVU5tVEg5MFIwZW5JOVBjSkMtcXFzTmxUdVlCcllJLWpic2VVUFFJSTJ1Q3JFeEhFMHp4T1l0d0pUVzlBN0s2aEh0SEU1Q1BBRFRuRXdxTk5zcFQtblhHcjNwazNPSFJCS3dF?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcTlMWmd5dnFoUTdrY0dpUlZuSzJJZXdtU2JneEdEbDFHWXlweTFQcUYtVE9GdWxPbElXVDBFSjU4dGdkaEdoQXZuZDNqSy1zTzlyQUZKUFZHX2JlSnhlZUYyWlFHR0lMcHR0QjFsNi0wamUwQ2s4aUFYWkk5TnoyX05UaUZCZDZOYmFEQjlmaFRvbGZiZ0RuMV9vSS1LSVBfWWZ1dEMxbHdoSkdZajdxeHNRUmExR25qY3F5dVFJVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQUJSYWZJNExDZFhLRkxCWGh4MTdxbmVRR0VqeXdlOU0xOGpmOWpOWktVN25XakhVbDBEaEJmZzhZVkRGRHJqVXl3VHpUNnBxYk56MURRNk9DZ0lFT1liOTk0QzFQVlVrNGlJR0g1Zk1MNHAxMGMxU2dOLXdEakRxUXEtUXFjY0R1T0VTZzJWeTI0TVdVS2NCcTIyMzB2cVZBeWlmMkxyX2MtSHpsYmhrUmdPT0lkOW9qSy0zSUN4MW9XZ2FtenBGNUFYRkVadw?oc=5",
+    "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjhINXNSSkhJcTNPVkFsVlpsRDBmUWIydFF2cjFkdDRGcFl3S0ZNTndZdFhBRVl0QkV0Y3I1NTlFaWRpd3Y2NWRtWFlGY0M3X1NjSER1UW5FVzhOZmxvYzk3aGhmSTR0bHpETER3NHdtc2hZbTFhNkZUQ0pLRG11RTYtbjVsT1puTm9aVXRldTE4d3c4TE1HU3NhZm9yYjg?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yUVJna0ZxcUU4TEhQUjBLS3pqeXZSWFplM0V1QTVsbklfUEVWVW9qbE1EeUNCakJLWmI5ZS1KeU1Nd2NUOHJ6UE5IQ2o3WEJMQ3RzaHpta3FaQk1COXlXYU5FeV8xcGdlUTN0MWFNTEF4YUNq?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSE1URkFhaEswSmRvOHJuQk12SWVBQnRERTdmcVVUVDhKYk43cjA4TkdGOE94SkROMVhoQUNFUm1wZUpKZTNHNUUyTkhxOW5va2Fpc2t3a2Y2blczcEo2cnlMU1Rycl9nQmxxMC10UUc3bDRrTmRkaURYYlBlcGtQNnBvYjV3N3ROUWxfbnFvaGJCMmlfM1JienFZbVhWeFRtcnFzWg?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZGVaTS1KUk1VNGltUmgtUTdRTmRNdVhPbXZOZ2lhUEZxV2kwNXIwOG5vcWljbzRZbHRLaEhTV1ZzRVdwZlN4a3djVEc2S1gybHJqQWpEZEpFM3NJZUxCdWJtVUFXYUFET19wMTVPdEpHRGExc2dCbnl6OHpBX3M2aFRmM0FtX2FXd0ltQnY1cUNjb2hDRWl3d09tU0hQS09RdlcxSGI3Sm1wckNtQW9xY3VMczdQSVZBclltOQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaEE1Qy10ZTRDRnpRYlhEaDdzd1NObWM5WDd1aWNkVjFETThfOG1SZ0lrQ0t1Z2tWeHV2UWIzb1ZaS1hLTjFTeVFqTVMwX1VPV2lMY3hUV191SW5IRkdRQVRsUXg4Y2F1bkotSDhlZjhsRVpkckhGUllmSy1BNnBxWkU2YmZLQ19fYmt0a2ljVGFRWmtmZl9xNERiTm1rSXJEbDV5Q3dkb1pQZjdDWk5nTXFtbXExUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVjhsU29sOVMxdmVhcmRlLXp5d3hNYU0yd0c1eUhNTnlydk1iUnhVYlFJWEpoaXl1UDJSN3laWUJpT0lSNE9ITXNHcldPMXpDOElDc0Z5M1lWS2syWkpZRFdWbzNiRVNUdjlvVklxRXN1WjZqeHplNllmRnh5LUt5ZWR0bXZsT2hlUkptRTQyazJHRkJmMGRhLTF2Z21wZkZiNUtRdGUtT0dLZGFzNk56a1NuNnkzcjF3SkdBeg?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORWNiMWpBUktQUG1YMDZ0T251Vkd1NEJkb0pOdWFVQWVIVW0talpFRG12dlI5S0VyVnBaSEpGTEt3Y2ZsV1JXTU1IeElZQTJFQ1NOSDRKc1BKWVRGVU0xN01IYzJuUVJYNmoyZlJjdTNEeHRJQlUwUEg4d3M3NFYweVk0N2otTnN3bk15WUtqdWNwQmZSNzBmbDdXZE9lRXlvWnBLZ0JfcEYyb0NwZUM4QkFUQ24wQUZ6RmI2R1I5eDJ5dFZJMEtEMlNUcVJDMTBTVXc?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYWExQlcxMVBkZnFmWHZNUTlVZXVCc3BCdkhaQ0c4bkpFTXh2R3MxWHk1TXU2LUwweGk5WUp5cXZoUTdpZ2xkcXpKZE5sNTNHRDBKS0JhMTgtUENfb2xKazVBTW1qc1F5R2VWTWFDN2dzUHFoaHIyYnI4emNyeG5Dc0Q2VFNabXJ3aGdNLUN2andpeE92bnBRaWYyb01qdS1TcDQ5UVBkQXpxM08xYW5GR3VHWjhLZEp5RkFaNmt0UFFlbUx3?oc=5",
+    "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS3M2Z29hbWtNZ0pfZU02MGhWUV9PVFRMWTBTTTgzOVMzVjAzUXFPcTU0bVpzTzc1Z3ZLX3RnbUk0bTF6ZEpyR0V6WHRLbG9MU0tSSlQzU05jS00zbTJWeVRqeDJkN2YzRUV0WXRnRXVQVjVJNjhVcjN5WEVSNGltR1ZlZ21yeFc1dURFTkxyOHdRY2VLRTNSUkJmV3J6TGdSSk01OVJodV9ON0w5elVGbWY4U2g1cG44aWlvc0RUanRudlBvNTZVbzJ1RW8wdzRuUGRjaGExRWtXMkJtUFkzbUloWkxhbGFYUTF5Ri13?oc=5",
+    "https://www.xataka.com/seguridad/cni-descarta-riesgos-inmediatos-hallazgo-anthropic-cifrado-que-le-preocupa-calendario",
+    "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ3IycWtCRElkZlgxYWFsa3AyRzFaeG8zc01jYmc4Z2R2d2h0aVo5blNXNWMxMTNCNzlHa3RSb29oNEFBbjlNMFBheEpNNXExakhkd0VybnJ2Mmd1d19FcnFnLTEtUHlGY1dOS3VQLVRJcEVQUFZaMEM0YmdFMjJycV9xckJZeTRrTFN0Rzhn?oc=5",
+    "https://news.google.com/rss/articles/CBMiogJBVV95cUxQeTNTUUZmaEN6QmVOVjFOQV83VE1JZGhBN29TUzJZdW13UXdyR0RJYnRfMmNfR2VrOUJDSV9RanRwSlI4bnF4b2JmTGYyYWZkVmhPZ1p3T21sTjV5d0s3emhQbTVTVC1mMUF2dzl5T2c5ejlGd3Q4MjdJWGJjVHhpMFpQSWdVcndhbWRBWi1TaDVtS3FBMjU4NC10WXhqaGdvdWIxVmJEazZmd3N1TXlMN29WZFJfV29tQXlsTEViZFJNVGtNWXlJWUlBR205bThDRWV0UGtjNGk1c1VQVWJmRVJEUEJ4S1RqVHpNTm9DLURPOFR3b3NDR3BkcGstR2pyN1ZMTmMyRlJ6WklDd1dLTEFWSGktYWtaWHdEazRScDh4Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOcTlSUFZmQ1ZBRHUtZGJjN0NjZkRKbGd3VnZ6ekNoYlE1T2FBNHd3ZURfaEl2aEFqTl9aQVdzN28tQm5kdkRLdUxwMWt3SWc3QTNoRUpnemF5MWpWX2NsdlVHMDdGOElROVBRWWJDTDI2aDR0NXVpUjJId1pnc3cwMmh2SllpRUM0d2hCUHlvQUtBcWVvZTNsaFBzcXh2LUFTTm5nTF96RVg2S3JkSTh2Qk44ZXFHS09NYThxdG1rc0RYdDJjMDNadkxGU21KWFNtdEdVTVQ4SVJlVlBhNWxrU3UybWw3ZW5yeFJweUg0QWtHelJ4dHI5bXc0cDFya01DQmlqMnZPY2ZwbkVlV2t0SWZpSzV0dUFRWUhtTmpUbkRwbkxpc0hjcXpVdnRnUXdWYXVtNzdDWE5Vc0JWcjZVX2pfVmhnZDRHT09INm13aDl1ai0xTzZqd0lTdw?oc=5",
+    "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjlhN1NSaU81eFk3TzNpRmxnLW9tWDVhNzByWEJXNVl4eE9QdVFVT3JjcDB3S3hoYmJFZU9yN3dYMTRudWpSUTltemFYaTRFbXl4dVZuNkQ5a242dVZ3UG95VXpZdjFOMm1OUVZQV2FaZWhyZnFGU1BvUzJzQ1BSOGdlS1BiNTNMVUpSTm5taFEyTF9uazdDMVo4amVtSVVLODVwTTVmaGU5T1FfSUxwOEVqaXpkeFgtc2ZMUXFQandBd3M?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5cUlLdHlFNlk2OE9jSS1tZjQ4VVdQd2ZMREhXSUpOYTFZazh2akRZcGtoYWlZUGNMN0ZMQ1U0eE55SUloeG9meHJaeDE5Rlg2LS1aVEd3ZkZPbW91TXhBdDZ2ZVgyM1FXaG5VdUVYazA1eG9QYnNDMVNWX0g?oc=5",
+    "https://www.xataka.com/empresas-y-economia/fundador-infosys-pide-seguir-contratando-perfiles-junior-sustituirlos-ia-seria-error-para-negocio",
+    "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service",
+    "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+    "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia"
   ],
   "fallos": {
-    "Microsoft IA": 13
+    "Microsoft IA": 14
   },
   "fallos_avisados": [
     "Microsoft IA"
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "bringing",
-        "chatgpt",
-        "chatgptforce",
-        "crm",
-        "into",
-        "introduce",
-        "openai",
-        "power",
-        "salesforce"
-      ],
-      "n": "salesforce and openai introduce chatgptforce bringing the power of the 1 ai crm into chatgpt",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "anthropic",
-        "internal",
-        "models",
-        "openai",
-        "release",
-        "secret",
-        "should",
-        "their"
-      ],
-      "n": "anthropic and openai should release their secret internal models",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "ads",
-        "conversion",
-        "dreamdata",
-        "launches",
-        "openai",
-        "syncs"
-      ],
-      "n": "dreamdata launches openai ads conversion syncs",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "access",
-        "around",
-        "free",
-        "gemini",
-        "google",
-        "out",
-        "rolling",
-        "tasks",
-        "world"
-      ],
-      "n": "google rolling out free access to gemini tasks around the world",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "autonomous",
-        "caught",
-        "hacker",
-        "perplexity",
-        "steal",
-        "tokens",
-        "trying"
-      ],
-      "n": "perplexity caught an autonomous ai hacker trying to steal tokens",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "2026",
-        "artificial",
-        "impacto",
-        "innovacion",
-        "inteligencia",
-        "lanza",
-        "memo",
-        "premio",
-        "recibe"
-      ],
-      "n": "n5 lanza memo una nueva inteligencia artificial y recibe el premio a la innovacion con impacto 2026",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "aged",
-        "agents",
-        "chatgpt",
-        "dots",
-        "framed",
-        "openai",
-        "out",
-        "outlets",
-        "over",
-        "plus",
-        "pro",
-        "rolls",
-        "subscribers"
-      ],
-      "n": "openai rolls out dots ai agents to uk chatgpt plus and pro subscribers aged over 18 how 9 outlets framed it",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "artificial",
-        "gopass",
-        "inteligencia",
-        "kitt",
-        "lanza",
-        "movilidad",
-        "planeacion",
-        "plataforma",
-        "soporte",
-        "vehicular",
-        "viajes"
-      ],
-      "n": "gopass lanza kitt su plataforma de movilidad con inteligencia artificial para planeacion de viajes y soporte vehicular",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "app",
-        "artificial",
-        "estrena",
-        "inteligencia",
-        "muebles",
-        "reciclar",
-        "recogida",
-        "solicitar",
-        "tomino"
-      ],
-      "n": "tomino estrena una app con inteligencia artificial para reciclar y solicitar la recogida de muebles",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "artificial",
-        "estrena",
-        "inteligencia",
-        "madrid",
-        "personalizacion",
-        "turismo",
-        "web"
-      ],
-      "n": "madrid estrena su nueva web de turismo con inteligencia artificial y personalizacion",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "anthropic",
-        "bullish",
-        "growth",
-        "historic",
-        "ipo",
-        "setup"
-      ],
-      "n": "anthropic historic growth a bullish ipo setup",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "anthropic",
-        "investors",
-        "ipos",
-        "mega",
-        "retail",
-        "rise",
-        "spacex",
-        "usher"
-      ],
-      "n": "spacex anthropic mega ipos usher in rise of retail investors",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "anthropic",
-        "encryption",
-        "gives",
-        "industry",
-        "investors",
-        "know",
-        "need",
-        "scare"
-      ],
-      "n": "anthropic gives the encryption industry a scare what investors need to know",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "ant",
-        "anthropic",
-        "could",
-        "etfs",
-        "include",
-        "ipo",
-        "soon",
-        "stock"
-      ],
-      "n": "anthropic ipo 3 etfs that could soon include ant stock",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "200",
-        "artificial",
-        "cientifico",
-        "dean",
-        "discovery",
-        "dolares",
-        "financiacion",
-        "google",
-        "inicial",
-        "inteligencia",
-        "jefe",
-        "jeff",
-        "loop",
-        "millones",
-        "recauda",
-        "ronda",
-        "startup"
-      ],
-      "n": "discovery loop la startup de inteligencia artificial del ex cientifico jefe de google jeff dean recauda 1 200 millones de dolares en una ronda de financiacion inicial",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "bernie",
-        "calls",
-        "catastrophe",
-        "congress",
-        "declares",
-        "emergency",
-        "humanity",
-        "national",
-        "prevent",
-        "sanders",
-        "upon"
-      ],
-      "n": "bernie sanders declares ai a national emergency and calls upon congress to prevent a catastrophe for humanity",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "file",
-        "gemini",
-        "google",
-        "lawsuit",
-        "parents",
-        "products",
-        "remove",
-        "school"
-      ],
-      "n": "parents file lawsuit to remove google gemini ai from school products",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "consentimiento",
-        "crear",
-        "desnudos",
-        "destinados",
-        "personas",
-        "prohibe",
-        "sin",
-        "sistemas"
-      ],
-      "n": "la ue prohibe los sistemas de ia destinados a crear desnudos de personas sin su consentimiento",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "anthropic",
-        "case",
-        "migration",
-        "post",
-        "quantum",
-        "reinforces",
-        "research"
-      ],
-      "n": "anthropic research reinforces case for post quantum migration",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "anthropic",
-        "crypto",
-        "faster",
-        "lattice",
-        "nsa",
-        "post",
-        "quantum",
-        "research",
-        "shift",
-        "urges",
-        "weighs"
-      ],
-      "n": "nsa urges faster post quantum shift as crypto weighs anthropic s lattice research",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "dont",
-        "improve",
-        "itself",
-        "lazy",
-        "now",
-        "panic",
-        "still",
-        "too"
-      ],
-      "n": "dont panic ai is still too lazy to improve itself for now",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "000",
-        "claude",
-        "study",
-        "use",
-        "users",
-        "wellbeing"
-      ],
-      "n": "wellbeing and ai use a study of 2 000 claude users",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "discoveries",
-        "forth",
-        "ongoing",
-        "post",
-        "quantum",
-        "wireguard"
-      ],
-      "n": "post quantum wireguard wireguard v2 ongoing ai discoveries and so forth",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "ethical",
-        "legal",
-        "monster",
-        "personhood",
-        "problems",
-        "rights",
-        "scientific"
-      ],
-      "n": "the rights monster legal ethical and scientific problems with ai personhood",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "adoption",
-        "design",
-        "org",
-        "problem"
-      ],
-      "n": "ai adoption is an org design problem",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-02T22:01:06.803389+00:00",
-      "k": [
-        "fabrix",
-        "manjrekar",
-        "shailesh"
-      ],
-      "n": "shailesh manjrekar fabrix ai",
-      "p": []
-    },
     {
       "fecha": "2026-12-02T22:01:06.803389+00:00",
       "k": [
@@ -7738,7 +7375,458 @@
       ],
       "n": "what ai math is like a look into the sub n log n multiplication algorithm",
       "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "agente",
+        "artificial",
+        "europea",
+        "inteligencia",
+        "lanza",
+        "meta",
+        "muse",
+        "union"
+      ],
+      "n": "meta lanza su agente de inteligencia artificial muse en la union europea",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "artificial",
+        "conformar",
+        "convocatoria",
+        "dispositivos",
+        "evaluacion",
+        "expertos",
+        "inteligencia",
+        "lanza",
+        "medicos",
+        "ops",
+        "registro"
+      ],
+      "n": "la ops lanza una convocatoria para conformar un registro de expertos en evaluacion de dispositivos medicos con inteligencia artificial",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "beincourt",
+        "courts",
+        "edge",
+        "intel",
+        "launches",
+        "modular",
+        "platform",
+        "powered",
+        "running",
+        "workstations"
+      ],
+      "n": "beincourt launches modular edge ai platform for courts running on hp z workstations powered by intel",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "cohere",
+        "launches",
+        "model",
+        "nano",
+        "open",
+        "source",
+        "transcription",
+        "updates",
+        "version"
+      ],
+      "n": "cohere updates its open source transcription model launches a nano version",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "app",
+        "claude",
+        "gave",
+        "gemini",
+        "gpt",
+        "handholding",
+        "idea",
+        "least",
+        "needed",
+        "neon",
+        "one",
+        "opus",
+        "same",
+        "see",
+        "vague",
+        "which"
+      ],
+      "n": "i gave gemini 4 neon claude opus 5 5 and gpt 6 2 the same vague app idea to see which one needed the least handholding",
+      "p": [
+        "gemini4",
+        "gpt6"
+      ]
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "before",
+        "employees",
+        "growth",
+        "ipo",
+        "openai",
+        "over",
+        "prioritize",
+        "revenue",
+        "telling",
+        "user"
+      ],
+      "n": "openai is telling employees to prioritize revenue over user growth before ipo",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "10bn",
+        "140bn",
+        "back",
+        "blue",
+        "nvidia",
+        "openai",
+        "origins",
+        "raise",
+        "valuation"
+      ],
+      "n": "openai nvidia back blue origins 10bn raise at 140bn valuation",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "artificial",
+        "compras",
+        "dispara",
+        "fiebre",
+        "inteligencia",
+        "mexico",
+        "taiwan",
+        "tecnologia"
+      ],
+      "n": "la fiebre por la inteligencia artificial dispara las compras de tecnologia de mexico a taiwan",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "amodei",
+        "anthropic",
+        "ceo",
+        "fight",
+        "investor",
+        "mafia",
+        "rules",
+        "safety",
+        "says",
+        "state",
+        "style",
+        "threats",
+        "used"
+      ],
+      "n": "anthropic ceo amodei says an investor used mafia style threats to fight state safety rules",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "acquires",
+        "anthropic",
+        "ellipsis",
+        "health",
+        "kouper",
+        "medicine",
+        "mithril"
+      ],
+      "n": "anthropic acquires mithril medicine ellipsis health acquires kouper health",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "bid",
+        "billion",
+        "blue",
+        "challenge",
+        "nvidia",
+        "openai",
+        "origin",
+        "others",
+        "over",
+        "pulls",
+        "spacex"
+      ],
+      "n": "blue origin pulls in over 10 billion from nvidia openai and others in bid to challenge spacex",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "anthropic",
+        "buying",
+        "cut",
+        "half",
+        "investors",
+        "just",
+        "nvidia",
+        "retail",
+        "their"
+      ],
+      "n": "retail investors just cut their nvidia buying in half anthropic by 70",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "call",
+        "disagreements",
+        "merger",
+        "off",
+        "over",
+        "spacex",
+        "tesla",
+        "valuation"
+      ],
+      "n": "tesla spacex call off merger over disagreements on valuation",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "36m",
+        "agility",
+        "bringing",
+        "crypto",
+        "deliver",
+        "era",
+        "funding",
+        "led",
+        "qiz",
+        "quantum",
+        "raises",
+        "security",
+        "series",
+        "team8",
+        "total"
+      ],
+      "n": "qiz security raises series a led by team8 bringing total funding to 36m to deliver crypto agility for the ai and quantum era",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "anthropic",
+        "calendario",
+        "cifrado",
+        "cni",
+        "descarta",
+        "hallazgo",
+        "inmediatos",
+        "preocupa",
+        "riesgos",
+        "sobre"
+      ],
+      "n": "el cni descarta riesgos inmediatos por el hallazgo de anthropic sobre el cifrado lo que le preocupa es el calendario",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "anxiety",
+        "better",
+        "cyber",
+        "encryption",
+        "million",
+        "promising",
+        "qiz",
+        "raises",
+        "security",
+        "series",
+        "time"
+      ],
+      "n": "qiz security raises 19 million series a promising better encryption in a time of cyber anxiety",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "artificial",
+        "criptografia",
+        "evalua",
+        "impulsadas",
+        "inteligencia",
+        "investigaciones",
+        "nsa",
+        "restricciones",
+        "sobre"
+      ],
+      "n": "la nsa evalua restricciones sobre las investigaciones de criptografia impulsadas por inteligencia artificial",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "acciones",
+        "america",
+        "artificial",
+        "bank",
+        "compra",
+        "herramientas",
+        "inteligencia",
+        "mejora",
+        "recomendacion",
+        "roblox",
+        "suben",
+        "tras"
+      ],
+      "n": "las acciones de roblox suben 6 11 tras la mejora de recomendacion de bank of america a compra por sus herramientas de inteligencia artificial",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "abogados",
+        "administrativando",
+        "artificial",
+        "edicion",
+        "final",
+        "impulsado",
+        "inteligencia",
+        "internacional",
+        "investigaciones",
+        "juridicas",
+        "llegan",
+        "premio",
+        "seis",
+        "universidad",
+        "urbanismo",
+        "villanueva"
+      ],
+      "n": "de la inteligencia artificial al urbanismo seis investigaciones juridicas llegan a la final en ii edicion del premio internacional impulsado por administrativando abogados y la universidad villanueva",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "after",
+        "bid",
+        "chatgpt",
+        "conversations",
+        "dismiss",
+        "judge",
+        "lawsuits",
+        "moves",
+        "openai",
+        "rejects",
+        "school",
+        "seal",
+        "shooting"
+      ],
+      "n": "openai moves to dismiss school shooting lawsuits after judge rejects bid to seal chatgpt conversations",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "hurts",
+        "issues",
+        "merger",
+        "microsoft",
+        "more",
+        "nvidia",
+        "off",
+        "openai",
+        "slowdown",
+        "spacex",
+        "tesla"
+      ],
+      "n": "tesla spacex merger off more issues for nvidia openai slowdown hurts microsoft",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "breakthroughs",
+        "drive",
+        "may",
+        "openais",
+        "pachocki",
+        "pretraining",
+        "says",
+        "soon"
+      ],
+      "n": "openais pachocki says ai may soon drive pretraining breakthroughs",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "contratando",
+        "error",
+        "fundador",
+        "infosys",
+        "junior",
+        "negocio",
+        "perfiles",
+        "pide",
+        "seguir",
+        "seria",
+        "sustituirlos"
+      ],
+      "n": "el fundador de infosys pide seguir contratando perfiles junior sustituirlos por ia seria un error para el negocio",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "asked",
+        "getting",
+        "million",
+        "nobody",
+        "rid",
+        "songs",
+        "tidal"
+      ],
+      "n": "tidal is getting rid of 29 million ai songs nobody asked for",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "age",
+        "paranoia",
+        "welcome"
+      ],
+      "n": "welcome to the age of ai paranoia",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-07T17:01:06.793529+00:00",
+      "k": [
+        "122",
+        "afirma",
+        "anos",
+        "conjetura",
+        "despues",
+        "haber",
+        "matematicas",
+        "openai",
+        "poincare",
+        "refutado",
+        "significa"
+      ],
+      "n": "openai afirma haber refutado la conjetura de poincare 122 anos despues que significa para las matematicas y para la ia",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-07T12:01:05.962238+00:00"
+  "ultima_pasada": "2026-12-07T17:01:06.793529+00:00"
 }
