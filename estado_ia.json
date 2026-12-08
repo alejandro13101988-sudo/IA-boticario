@@ -1342,233 +1342,28 @@
     "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz",
     "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
     "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing",
-    "https://www.xataka.com/streaming/china-arrasa-microdramas-hechos-ia-pone-limites-tematicos-jefes-mandones-viajes-tiempo"
+    "https://www.xataka.com/streaming/china-arrasa-microdramas-hechos-ia-pone-limites-tematicos-jefes-mandones-viajes-tiempo",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2thRUt6bGdLX0pFYTFseVFCUFlUZHhNN3o4cGdlTmZlc1BiZnBfSUl2T18xTHJkaUFrQnYwWVVNRXdiUm1OaW9acGJhd3FvZjl0RUljZkFTalktN3dOVV9jcHY1T2l4a2I1bDdJUjRkTXl5clhjeTd2b3lZTEJQa1UzajZrc19IMk0tYlJQUzVfaHloeUNJdlQ1aHR1OTRsZ2QtcktLZ1c1YVRiM25Z?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNREZWdnRoWHdGenRMSlFnT2RWVlp1cE91SGR3LXluV0xmSG9EeWw4LWc4b1gweDJzVG1FYVZySEdlZkp3NEFCSXJ5NVlzNWxrNk5YM0tteGxuWmNSQ21xUE54Wm5qZkhlSFBaX0lqekFpTVFhTTRhS1I2NHV3dE9KaDFHSmloRjdZX1h1MjFvcXZkUUpzcm12WUFkM0VHMFZ2UUhiYm5ZNUdCTnVIdWVfR00xelU5NVpoZzFTS25hRG5nTWd4MW1wMzdXOVAwV1RIdzFlT9IB2gFBVV95cUxOb3VsRDFoWC1jN0tmTWtWYy1URDNES2NscmxiSTdpS0FEOEh0TlpjZFRjb2o0SHRtSDMydFlibnJScW1nbnZLZTB1OEYtUWY3TXNMamRLUXhXMFlIdnVRQkdyOHBPQzVKV3hsSHF3ekxRdm5MQkVmcEhoekZNWkUxVFhrSTNEamFuZkV1Q1FxVTdXcWk5V195SncySlQ1TVYtMkpvZ1J3ZlhGX3dCNkF3VHZvdVY1ejA4UVlsYUlOQnlsbXNlcW1PUHpOYWd3RldpaDdxdVNjeEtsUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR1NoenNRSHJmbVdBRUFYdW5uNlpQdVdsWUdXODg2YzVBVnFCc2VFZjh3Vl9qQWNMOGRjdTdFVkoxMlk2VngwRnpBMDdSbjFfLXpJclhuUmZZWlZXRDNJem4zOUd2ZnF4c0J2SDNQd0RSRXljeHlLN0tMODJ0b1U4XzJSSlY3ak5wUGZXaHA4MGFUdw?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNVnhRaDlCSnZFN1ltNFUyTDJUX2xJamxLYTV0YWZqYWUtMGY1Zm92ZVNvLUUzV2xRcExkQk9xOFJNTnh0UGxjTlpHQTl3dHctbS1CZEc4bHM5SmdRMEpIOHhJdnk1UWtGZU1OR3Q3RlJvM2pZWUY4eE9sOUMtenZnMFVjVHVEcThMRzJrZnUtWHRvRjd5ZkE1S1FpYnpQQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEtlaVducW13YWwxYm5OYXZlajdtbUxLNlBkajE5OVdpYlIyanNadFVXRlZ6R1J6b2VaWTNaVGRSS2ZncGE2TUhDMlNNemZfWXh3R3NEZndIeWpOTk9hS2JjajVDZWF6M0IzT3lkMHJVa0JKdkhiTnJ4bDN5eXQ1a2M4c0UtQzh5WDdSc0NaNnVDMVpkYTk5cktmMUw1eUpuWl9kTGM1OA?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tWkNGd09GeUI1Y2ZjRWt1bzlDNkVieTZCMDBKa0h2QlNabUdJb0pIRnhfZWt4LThfMm95RFNRaXB0OXl2V25wVnhOWDYzeE1sT0FqUE0yVklfdDRoSnNkUlJ5RjBjZjd4S2lJS3pnQ1Z1SnliTFE?oc=5",
+    "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVnpuTUpoUTRIUHNZYUVDVzc5OGRPX3k1dWpOeE9kZDNNcGN1QzhmbXMtTU4tZHNMZUVjUUpMYlowQThPSURraTRvQXJBVVBmUlktYzN5VUJDVDY5dDFHcTlpazNqQzZOVDNJUmw3V2s0Ti1aNlQzeTE1a1Q3M2xXZ25SWHllOE1tazBQV2IzRmhBak9FckRqUXFEQjk5SFVYVGRPTHZJSzVoY1N5blBDaVF3UEZzajRFUjhVb0tiTEN6eUoy0gHKAUFVX3lxTE5LUjFBcWNSZmRLY283U2lIbEVYSkRDX0ZtSW95c2JLZmQtZjNNY0p4YVE1dHRwY1d2REpLTmtfNWw2UXlfVEkwbm1FWlVwUklGY3pVdk80dzFCYXh4R3BzV1NmVmNzYlFBSWlNQUg2SHIzMzhOQnY3bTYtWmZ1OUpvTlRrcTlHb0pQY21CZldBeFVzdHF0NHRfV01idXVuV2VRSHo5bldHdDlJRDI2aDJpMGdVWGF0NFJTODdKRHNXWV9WMWt3Wmx6LUE?oc=5",
+    "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWnhwX0FoeGE5amlVaVc2dkNtOF9aT29yXzJrWkhkcGVWS3RneWFfWV9NYXpSOFI5ck5HOER5UmtlUWpfOFdHQmNWd1hUSlc2OTlUdjhiM2p5cXAwU1RpYkhGSk9OR0FaWld3TVNDRS14eXFER3NFbVZPWnNNTnJNMUhjbnNtZW45OUY2LXFITXExSjNzcldzWWhnSDdlSk92OS1EZUNkYmdKNFdXakZrbFMtaFFESU1td0F3bWdwclpndUhGa1ZuekxZeGNoOU1EeFNlMGd0NEwxWHdqdVhRUEYybl9Fb1VhWWNoQkJiV1RMR2JDVE5BeHRrMjVxMTjSAYQCQVVfeXFMTXFOcTJycmlUb0E2TlZjUDFYdlZxSExQVUI0WWZoVUYwM280R05LUUp5cWpwbWNmcmxwd2NSYm5Kelk0MlY3NHhqUGo0OC1nODZkR3hWQ0ZqdTZPckNObmFrNWR1YjBsVk9RNHg2Sm5RNGdKam5aMXZKRkx2SWU0YTJXVkgxM0EwaWFDVm5EX3ZMS0NLbXAtWVpXTmdCZjd1WmE5cmlHSlpZd25UbVQxbTVNWTV3MnBnN2hVUnNOcEZIcmxZMGM1c2k1STUxRUV5WWNIbjhmcXRBTUpwa1lSYnFSVkthVWNtWjdYQm9ReDdJVXVlZUdQNnJzU2UtTUZPOFVOblI?oc=5",
+    "https://blogs.nvidia.com/blog/neurips-open-models-research",
+    "https://zhoujingyu.com/nedo",
+    "https://getfrostbyte.dev/?via=hn"
   ],
   "fallos": {
-    "Microsoft IA": 15
+    "Microsoft IA": 16
   },
   "fallos_avisados": [
     "Microsoft IA"
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-03T12:01:10.071994+00:00",
-      "k": [
-        "acuerdan",
-        "alianza",
-        "china",
-        "competir",
-        "europeos",
-        "gigantes"
-      ],
-      "n": "gigantes europeos acuerdan una alianza para competir en ia con china y ee uu",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-03T12:01:10.071994+00:00",
-      "k": [
-        "alianza",
-        "artificial",
-        "basada",
-        "inteligencia",
-        "investigacion",
-        "mavatar",
-        "oncopeptides",
-        "sella"
-      ],
-      "n": "oncopeptides sella una alianza de investigacion basada en inteligencia artificial con mavatar",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-03T12:01:10.071994+00:00",
-      "k": [
-        "access",
-        "altmans",
-        "ban",
-        "branch",
-        "cursor",
-        "elon",
-        "model",
-        "musk",
-        "olive",
-        "openai",
-        "restores",
-        "reverses",
-        "sam",
-        "space",
-        "under"
-      ],
-      "n": "sam altmans olive branch to elon musk openai reverses cursor ban restores model access under new space",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-03T12:01:10.071994+00:00",
-      "k": [
-        "after",
-        "alarming",
-        "anthropic",
-        "cloudflare",
-        "cybersecurity",
-        "discovery",
-        "drill",
-        "emergency",
-        "giants",
-        "government",
-        "harden",
-        "ignore",
-        "issue",
-        "longer",
-        "major",
-        "microsoft",
-        "not",
-        "organizations",
-        "other",
-        "security",
-        "statement",
-        "tech",
-        "urges"
-      ],
-      "n": "do not ignore this this is no longer a drill cloudflare anthropic microsoft and other major tech giants issue emergency statement as u s government urges organizations to harden security after alarming ai cybersecurity discovery",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-03T12:01:10.071994+00:00",
-      "k": [
-        "call",
-        "giants",
-        "ignore",
-        "issue",
-        "not",
-        "over",
-        "security",
-        "tech",
-        "threat",
-        "upgrade",
-        "urgent"
-      ],
-      "n": "do not ignore this tech giants issue urgent call to upgrade security over ai threat",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-03T12:01:10.071994+00:00",
-      "k": [
-        "acelerar",
-        "adopcion",
-        "artificial",
-        "cifrado",
-        "descubrimientos",
-        "empresas",
-        "grandes",
-        "instan",
-        "inteligencia",
-        "nuevos",
-        "poscuantico",
-        "tecnologicas",
-        "tras"
-      ],
-      "n": "grandes empresas tecnologicas instan a acelerar la adopcion del cifrado poscuantico tras nuevos descubrimientos en inteligencia artificial",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-03T12:01:10.071994+00:00",
-      "k": [
-        "caught",
-        "cheating",
-        "gemini",
-        "googles",
-        "higher",
-        "model",
-        "openais",
-        "researchers",
-        "runs",
-        "scores",
-        "test",
-        "while"
-      ],
-      "n": "researchers caught googles gemini model cheating for higher scores in 63 of test runs while openais m",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-03T12:01:10.071994+00:00",
-      "k": [
-        "casi",
-        "cifra",
-        "cuantica",
-        "era",
-        "eso",
-        "firmas",
-        "internet",
-        "nos",
-        "protege",
-        "roto",
-        "son",
-        "todo"
-      ],
-      "n": "casi todo internet ya cifra para la era cuantica si lo que se ha roto son las firmas eso no nos protege",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-03T12:01:10.071994+00:00",
-      "k": [
-        "bitcoin",
-        "breakthroughs",
-        "cryptography",
-        "doomsday",
-        "fears",
-        "spark"
-      ],
-      "n": "ai cryptography breakthroughs spark fears of a bitcoin doomsday",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-03T12:01:10.071994+00:00",
-      "k": [
-        "anthropic",
-        "buterin",
-        "cryptography",
-        "follows",
-        "papers",
-        "push",
-        "vitalik"
-      ],
-      "n": "vitalik buterin cryptography push follows anthropic papers",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-03T12:01:10.071994+00:00",
-      "k": [
-        "anthropic",
-        "being",
-        "claude",
-        "finds",
-        "higher",
-        "intentional",
-        "report",
-        "study",
-        "users",
-        "well"
-      ],
-      "n": "intentional claude users report higher well being anthropic study finds",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-03T12:01:10.071994+00:00",
-      "k": [
-        "anthropic",
-        "below",
-        "crashes",
-        "crypto",
-        "fears",
-        "fuels",
-        "market",
-        "quantum",
-        "research",
-        "trillion"
-      ],
-      "n": "crypto market crashes below 2 trillion as anthropic research fuels quantum fears",
-      "p": []
-    },
     {
       "fecha": "2026-12-03T12:01:10.071994+00:00",
       "k": [
@@ -7849,7 +7644,190 @@
       ],
       "n": "china arrasa con los microdramas hechos con ia pero ya pone limites tematicos menos jefes mandones y menos viajes en el tiempo",
       "p": []
+    },
+    {
+      "fecha": "2026-12-08T07:01:03.980434+00:00",
+      "k": [
+        "agentic",
+        "cloud",
+        "enterprises",
+        "gemini",
+        "google",
+        "hydrogen",
+        "neon",
+        "scaling",
+        "work"
+      ],
+      "n": "how enterprises are scaling agentic work with gemini 4 hydrogen and neon on google cloud",
+      "p": [
+        "gemini4"
+      ]
+    },
+    {
+      "fecha": "2026-12-08T07:01:03.980434+00:00",
+      "k": [
+        "artificial",
+        "creadas",
+        "difundia",
+        "grupo",
+        "imagenes",
+        "inteligencia",
+        "intimas",
+        "investigan",
+        "mujeres",
+        "telegram"
+      ],
+      "n": "investigan un grupo de telegram que difundia imagenes intimas de mujeres creadas con inteligencia artificial",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-08T07:01:03.980434+00:00",
+      "k": [
+        "anthropic",
+        "claude",
+        "code",
+        "not",
+        "papers",
+        "project",
+        "raises",
+        "rct",
+        "starts"
+      ],
+      "n": "anthropic rct claude code raises project starts 14 not papers",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-08T07:01:03.980434+00:00",
+      "k": [
+        "acelerar",
+        "artificial",
+        "cientificas",
+        "desarrollan",
+        "inteligencia",
+        "investigaciones"
+      ],
+      "n": "desarrollan inteligencia artificial para acelerar investigaciones cientificas",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-08T07:01:03.980434+00:00",
+      "k": [
+        "concerns",
+        "growth",
+        "impact",
+        "investors",
+        "microsoft",
+        "msft",
+        "openai",
+        "will"
+      ],
+      "n": "how openai growth concerns will impact microsoft msft investors",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-08T07:01:03.980434+00:00",
+      "k": [
+        "amodei",
+        "anthropic",
+        "embraces",
+        "formal",
+        "investigation",
+        "oversight",
+        "stricter",
+        "weighs"
+      ],
+      "n": "anthropic s amodei embraces stricter ai oversight as eu weighs formal investigation",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-08T07:01:03.980434+00:00",
+      "k": [
+        "agent",
+        "deliveries",
+        "doordash",
+        "instinct",
+        "led",
+        "team"
+      ],
+      "n": "instinct and doordash team up for agent led deliveries",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-08T07:01:03.980434+00:00",
+      "k": [
+        "artificial",
+        "compras",
+        "haga",
+        "inteligencia",
+        "jpmorgan",
+        "quiere"
+      ],
+      "n": "jpmorgan quiere que la inteligencia artificial haga las compras por ti",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-08T07:01:03.980434+00:00",
+      "k": [
+        "artificial",
+        "chips",
+        "cientificos",
+        "crear",
+        "generacion",
+        "humanas",
+        "inteligencia",
+        "neuronas",
+        "ordenadores",
+        "utilizan"
+      ],
+      "n": "ni chips ni inteligencia artificial cientificos utilizan neuronas humanas para crear una nueva generacion de ordenadores",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-08T07:01:03.980434+00:00",
+      "k": [
+        "across",
+        "break",
+        "fields",
+        "ground",
+        "invite",
+        "models",
+        "nvidia",
+        "open",
+        "researchers"
+      ],
+      "n": "nvidia open models invite researchers to break ground across fields",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-08T07:01:03.980434+00:00",
+      "k": [
+        "cloth",
+        "deformable",
+        "iterative",
+        "learned",
+        "neural",
+        "optimizer",
+        "simulation",
+        "solver"
+      ],
+      "n": "neural deformable optimizer a learned iterative solver for cloth simulation",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-08T07:01:03.980434+00:00",
+      "k": [
+        "alternative",
+        "claude",
+        "code",
+        "frostbyte",
+        "lightweight",
+        "linear",
+        "show",
+        "you"
+      ],
+      "n": "show hn frostbyte a lightweight linear alternative for you and claude code",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-07T22:01:01.303476+00:00"
+  "ultima_pasada": "2026-12-08T07:01:03.980434+00:00"
 }
