@@ -36,8 +36,8 @@ Xataka | https://feeds.weblogssl.com/xataka2 | filtrar
 Genbeta | https://feeds.weblogssl.com/genbeta | filtrar
 
 # --- Comunidad ---
-Hacker News | https://hnrss.org/frontpage | filtrar
+Hacker News | https://news.ycombinator.com/rss | filtrar
 
 # --- Google Noticias (rastrea Anthropic, Meta, Mistral, xAI, DeepSeek... que no tienen RSS) ---
 Google Noticias · Laboratorios | https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+Gemini+OR+%22Meta+AI%22+OR+Mistral+OR+xAI+OR+DeepSeek+OR+Qwen+when:1d&hl=en-US&gl=US&ceid=US:en | relevante
-Google Noticias · Español | https://news.google.com/rss/search?q=%22inteligencia+artificial%22+when:1d&hl=es&gl=ES&ceid=ES:es | relevante
+Bing Noticias · Español | https://www.bing.com/news/search?q=inteligencia+artificial&format=rss&setmkt=es-ES | relevante
