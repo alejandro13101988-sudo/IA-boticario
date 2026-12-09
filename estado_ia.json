@@ -1594,33 +1594,17 @@
     "https://www.wired.com/story/openai-power-users-water-and-energy-use",
     "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe",
     "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-    "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us"
+    "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
+    "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z"
   ],
   "fallos": {
-    "Google Noticias · Español": 2,
-    "Hacker News": 1
+    "Google Noticias · Español": 2
   },
   "fallos_avisados": [
     "Google Noticias · Español"
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-05T12:01:05.127837+00:00",
-      "k": [
-        "anthropic",
-        "blind",
-        "even",
-        "into",
-        "ipo",
-        "leaping",
-        "openai",
-        "paving",
-        "way"
-      ],
-      "n": "openai is leaping blind into its ipo even with anthropic paving the way",
-      "p": []
-    },
     {
       "fecha": "2026-12-05T12:01:05.127837+00:00",
       "k": [
@@ -8063,7 +8047,25 @@
       ],
       "n": "chatgpt is once again apples most downloaded free iphone app in the us",
       "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:20:47.270430+00:00",
+      "k": [
+        "a16z",
+        "after",
+        "checks",
+        "discovery",
+        "drug",
+        "hits",
+        "index",
+        "sequoia",
+        "startup",
+        "valkai",
+        "valuation"
+      ],
+      "n": "ai drug discovery startup valkai hits 1 5b valuation after checks from sequoia index a16z",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-09T22:01:04.373391+00:00"
+  "ultima_pasada": "2026-12-09T22:20:47.270430+00:00"
 }
