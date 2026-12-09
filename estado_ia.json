@@ -1483,54 +1483,21 @@
     "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says",
     "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
     "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-    "https://openrouter.ai/state-of-ai/2026"
+    "https://openrouter.ai/state-of-ai/2026",
+    "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+    "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaXhlZFQ4TlFFbTh4UVZzMDl1T2pIb1JIVWFVUVhscEExSk1pbGtXNXhTRzVDV0hGSnVWdUtrRFlMSzE1VDJaY2M2WGlTdWZ3V0N0SmpwMkN2aG54cUp1bnh4TFk2eWhNR0V5c1U3blpYSjVDQjRiRVJDZndsYm5ZTnotTm5nMEtSaHY4N3dtUW1PUQ?oc=5"
   ],
   "fallos": {
-    "Microsoft IA": 1
+    "Google Noticias · Español": 1,
+    "Google Noticias · Laboratorios": 1,
+    "Microsoft IA": 2
   },
-  "fallos_avisados": [],
+  "fallos_avisados": [
+    "Microsoft IA"
+  ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-04T07:01:03.870493+00:00",
-      "k": [
-        "big",
-        "build",
-        "quit",
-        "tech"
-      ],
-      "n": "i quit big tech to build with ai",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T07:01:03.870493+00:00",
-      "k": [
-        "apocalypse",
-        "coming",
-        "encryption",
-        "keep",
-        "rumors"
-      ],
-      "n": "rumors of the encryption ai apocalypse keep coming",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T07:01:03.870493+00:00",
-      "k": [
-        "alternativa",
-        "cohete",
-        "conseguir",
-        "dificil",
-        "falcon",
-        "japones",
-        "planet",
-        "sumado",
-        "vuelo",
-        "vuelto"
-      ],
-      "n": "conseguir un vuelo con falcon 9 se ha vuelto mas dificil planet ha sumado una alternativa con un cohete japones",
-      "p": []
-    },
     {
       "fecha": "2026-12-04T07:01:03.870493+00:00",
       "k": [
@@ -7954,7 +7921,52 @@
       ],
       "n": "state of ai 2026",
       "p": []
+    },
+    {
+      "fecha": "2026-12-09T07:01:09.882695+00:00",
+      "k": [
+        "agents",
+        "calls",
+        "control",
+        "human",
+        "laws",
+        "microsoft",
+        "out",
+        "slipping",
+        "warning"
+      ],
+      "n": "microsoft calls for ai laws warning that agents are slipping out of human control",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T07:01:09.882695+00:00",
+      "k": [
+        "add",
+        "elon",
+        "going",
+        "mega",
+        "merger",
+        "musks",
+        "never",
+        "spacex",
+        "tesla",
+        "was"
+      ],
+      "n": "elon musks tesla spacex mega merger was never going to add up",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T07:01:09.882695+00:00",
+      "k": [
+        "bottleneck",
+        "development",
+        "hud",
+        "software",
+        "solving"
+      ],
+      "n": "how hud is solving software development s new bottleneck",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-08T22:01:06.837076+00:00"
+  "ultima_pasada": "2026-12-09T07:01:09.882695+00:00"
 }
