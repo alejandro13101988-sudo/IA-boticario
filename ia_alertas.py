@@ -31,7 +31,7 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 import feedparser
-import requests
+import requests, reintentos
 
 # --------------------------------------------------------------------------
 # CONFIGURACIÓN
@@ -489,7 +489,7 @@ def main():
 
     # 1) bajar feeds en paralelo
     with ThreadPoolExecutor(max_workers=HILOS) as pool:
-        contenidos = list(pool.map(descargar_feed, fuentes))
+        contenidos = list(pool.map(reintentos.con_reintentos(descargar_feed), fuentes))
 
     # 2) leer noticias y controlar fuentes que fallan
     todas = []
