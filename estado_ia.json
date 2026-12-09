@@ -1563,428 +1563,48 @@
     "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNR1locEVlcU5mLU5FdFJWRW85dzVjY0k4eXdlYXdTV3RxV2dNYXl1N0pOVDlKZ1RXVWJGeFFPZ2Z1cDVCODMxSkNOWmZPX3FKV1pYRG1aVFh2ZGZ0eTdUV0dJdU0wMG1tczVFTzhvTGhoX0VsZG1ma3FvckltSDVWNGNuRTg3RGdDbWp1Z1RoZ21BZlpmbU0xcnVDalJyVjRfandXWXBldmNBYXhkeVgzRnk0TWtsRWJPSUgzVER0R0lsSXhNMTB6Zzg5VWxDYkZyVmNGUWtaNkRBZ2U0ZjlFOGxReHpjRHoyUDY2aGxUTzZyZw?oc=5",
     "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded",
-    "https://www.xataka.com/analisis/he-usado-rtx-5090-durante-mes-solo-para-ia-hoy-mejor-forma-tener-ia-local-potente-muy-muy-rapida"
+    "https://www.xataka.com/analisis/he-usado-rtx-5090-durante-mes-solo-para-ia-hoy-mejor-forma-tener-ia-local-potente-muy-muy-rapida",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSi1qaTZYN3dhMlpMdkNuVnV1bktTV29CbVpDSjdKY3h2emNIVDcwbVVSNmtOS2NpMU1oNGtYNzVXaHJxZVBWaWxydE9XeDJoRDZXSUVKQ2RkYlEwTDVINlFEY0xLSGItcUoxODk5TzgyZ1c2dndkdG54N3JXSUNsX1dGM0JsYUpST01ZYk1oV3JHLUU?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lU1pxWHRaUmJRRXFqOHVpa0V2X1piOW1WaWJGakNvRlctN2JIdE5zeTA1ZVVpc2VZR1ptTFZOS1NsbmhYRUtvSVBqNXdxN1JveFB3elpsV0hLSEFYNG9rTnlXWUNzZ1VYNW93?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWTNRa01Cdmo4YzdGSU1Lcm9FeGl1RzJ1ckVlRkFyUE90WWk0V203WVQ5ZlJid0FqY0xaTVhKQV9XdVRrcEVDS0NJUzNvUWJiV3lqbVY0WU5xc2Q0ekVEV1A3X2VoV3ZkaV9JUE5xVXpKVUJzOFJTUngtUWVfOWlyelh0b3A3YlA4WThqaXhaZllsSU9MYlJrckxrYmk?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdklnNUhnMzVDZTYzSnZlNnQ0QWE0cW5sSGRweUFKRFJGRHFrX29XQllMS0lOckdsdnFiYzViUnlYTjFnMnZaQkVETDJIVkU4bGxCZnVvbGVWS2JQNFFRbzJwakpUZTVhSTRKWWNpVVRDWXBZdlY3UXhUSWMyNzVyS08xbnJocy0wYm40a05rUjNxVnpRZFluTXpzN2w3Y2VOeF9xRzFzam9MZ1k3eVg0RnNWSVRULWJiUGdN?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXhQaVJnNVYwcUktZkZrU0pWVmlzNVo0QW55VnE5VzdXNWl6VENRckk4ZXRKWFZaTmNRMjVHa0sxTzhWRnZwTFdCN01BNFBDRUl2a3hYNVR3cnBDZGhFeHJ0bUctcTRuSTlSMWhuRmxYb2ZNZUFDUWdKR2NqS1A2Y1ZoTXNIbExpRVg4bA?oc=5",
+    "https://openai.com/index/violence-interventions-in-chatgpt",
+    "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
+    "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
+    "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3MwZGNLZmlNUmp2d3h1MmZJTk1kRkdRTGc5WVhOZGx5ZFFuUnI4WnR6c09sM3ZIMTFfTlVGZlhYU2IyQWloc1VRQ2ZjZHNjMHM0VXQ2NkNhUFZkaFpZMkJOSEZETVJYV3JHb2hERVF3WWZha0FhZjF3bzNwQ3hPbHlKR0FPaTBJVnByRFphSWFQX3pqZ2NMNEdFa3QzR0hhZWtidWdlOA?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWX2RrRWE3bFBzN2V5ZVVZOVRWMmlubFhrVVNOb3Y0Z245V2hJX1A4QXBWTzVyeUh2UDhodG5QTGlMTUpKRjNiR1FMemJycW0zRjZ6WU1wOWJheTFodXZGVlF6SDBUUHNiMXlQTXFIQXpLVEFpSWgwSmluNNIBgAFBVV95cUxPZ3VpckFIdGlOeV9aclZaVDlWdkpQNDNkV1VjaFRkM25HeGRHdUxqZFI5STcwb0dNQ3hJZFAyVlNSR1NENEdYYk1qbThqLUJDZXlSVEc3Vm1PdzdVc2VaUkFxZmpydXBmeFBMRE4xTGZIVmlGV3B5YzVjTXNlei15TQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjdFcmNkbVVza25kWVllM0lRZi1tcE9RX3N4eTlIbXZsUm9Fem9zX3hhakJsUUo0ZlVaMk1GY1pGbG4tYnQ3dENtQ21JRUFLd25ZYWRSTHpIYlpOeHpTcG5ReTV6UjV3a0luMzFvQTU5c2ZPbENWbzBNZTNMNWdjQ1NBMmp1RHVWNXFDRkVpYnZsZXhDUkE?oc=5",
+    "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMndhV3BvU3QzbjBWbGpOeFBkRmYwLTYxYmJtTEI4Zk90TzByMkRTQkZ4UmlXaXZENzZlenUxVjd0RjhuZDltSWZ4UmJlTHhyWGhtMWVlZkZzVjBkeG9aQmpTOGZ5d0o2R05FTEg5Qjl1QVBsNTUwRWRkREtkM2p6ZQ?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtN0NzVnpzNGNRZ1lfZGNDRmZlazZnY1E2dEN2OTZ2RnlqN3B5Nk1yNVRlWTMxWFhwMmQtampmVDlGMGc4QjRVQ2xPWktVV09pZG43RlYwcW1mS096cGxIbl9mcjQ5Ry15SnRibEtVY2Q1WHpi?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZTZ2bjNRWS1OZ09XYkxPREdaYW1uU1ByUXl4MDRUaGt6RmVCcWNtMGU3TXotZF9MYXJCdXdkc0V2dDFIUmdZTXdXRHJtUWkwMk1tVXZnRGhOTEJZd1JuMWpDQVc1OWR0NktieV82cXlvQjFqRVZwR05OV0F5NkFVZ2lYQXYwbnVIYmN0QWtkaE1LamhGMXlwN2s3aEpyalJQMWl4TU4weW4xMjZOclNKdHpIT1ZacnQ1blRfN1EwUTk?oc=5",
+    "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
+    "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOckVLdFZtRzZuMXZJSnpxYVB0dGJiMXZWRlJsbEI1YW04eWRpVzR6eU13ZDNfZUtLSFc2c1NmUUg1djQyajltWWM2cktST25xVDJnQ1daem0wR2w1MzFVbWs0dG85d0VxRDhwYlpzLU95dmlqdXhWYk5LS1pya3F5TU1jUnJ0NDQwQzRjNzcxUVlRM284anRQaWJNaE1LSkZ3bzgwbExZNFZxeXJIU3JxVThDcw?oc=5",
+    "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMTUwaFlwOHgtVW13bHF1UU1JYXFpWGUtUDBMOE0yVkktV3doc1piWmhIbVJnWGlVVDAzaEUzZkxYemZhR1Faakc5Zzg5eTNYNmFwcEszVHFua1BrdFVoeXlRUWQyeEtScjdPOFRlb2tsWFQxUjZfYWlUSVlJZ04xcURHbUNyZ1dIbzBlS0E0ZE9kaXR2eGZ6MWh2UURKYVU5dFFsTGJYU1dqSHZzNEY4S1Y0UHloaG5yeTg0?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxORXh3bE1xYmt4aTI4NjI1Z2h1RDB4YlRnUDlRbjdSOUY1NGRQeU50Tk9zZmV5bHJCd0IyTlpXQk1wRzhfb196LTh0ME5vMVZDOEE4WXd3UHpXUVVzcGhHZFdtZFpMbGE4aXJ4M2o0WDJrdWRWcklMX2FTX0FJWHBNeEFzRFdWa25EbEdGclZVNmI5MHFscFNvV241c0RxdTdrYWtjS3NkN09ZYjZtaGo4WG9vOEYyc2vSAbwBQVVfeXFMT2pMOWdtdk91X3hjMm04RkxrZDBNMHVfTWNmWTN4cHZaWmFmSEY2SVZteEdlRjhRb2kwdWJFTE00SmZjU1BfLTRMQ28xNUVnYW9LcTE0WnA1WlZmeFlNd3F6b210SUROYzRtNXJ5eTh2cWFmSDEzb05MVmlnY3o5b0k5eVFYWDVRVkF6bmhiVzdMTjR0QXJwUHNHOGxVN1BRbnJtbWtTN2JwZ1Zyc2pLUVpNMV9jaFpGWGZ0c0c?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0w5c1dnd3J5MlUyX3BHQmZEdmZ6ZWxwRmZSSWxON3ZCMU50dDUzUjFuc0tPSU4tV1UzWWhMa2QxSnJwWlBNZTdTTjhtdXctWWx5V1VlSWdDY0FQVlJRTzVudlBaNXB3OGplcmZNZk5pa0VLSkxzQlAwdXFLMjJYRjRqTm50OGJWR1FLQzNFZko?oc=5",
+    "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
+    "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china",
+    "https://www.wired.com/story/openai-power-users-water-and-energy-use",
+    "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe",
+    "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+    "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us"
   ],
   "fallos": {
-    "Google Noticias · Español": 1,
-    "Microsoft IA": 1
+    "Google Noticias · Español": 2,
+    "Hacker News": 1
   },
-  "fallos_avisados": [],
+  "fallos_avisados": [
+    "Google Noticias · Español"
+  ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-04T22:01:04.636099+00:00",
-      "k": [
-        "before",
-        "ipo",
-        "north",
-        "openai",
-        "revenue",
-        "staff",
-        "star",
-        "target",
-        "tells"
-      ],
-      "n": "openai tells staff to target revenue as north star before ipo",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T22:01:04.636099+00:00",
-      "k": [
-        "agent",
-        "anthropic",
-        "breakouts",
-        "face",
-        "investigations",
-        "openai",
-        "over",
-        "report"
-      ],
-      "n": "anthropic openai face eu investigations over agent breakouts report",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T22:01:04.636099+00:00",
-      "k": [
-        "according",
-        "anthropic",
-        "dean",
-        "here",
-        "hint",
-        "overvalued",
-        "really",
-        "stock",
-        "valuation",
-        "worth"
-      ],
-      "n": "here s what anthropic stock is really worth according to the dean of valuation hint it s overvalued",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T22:01:04.636099+00:00",
-      "k": [
-        "artificial",
-        "creer",
-        "ella",
-        "inteligencia",
-        "inversion",
-        "precio",
-        "revista"
-      ],
-      "n": "la inteligencia artificial y el precio de creer en ella revista inversion",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T22:01:04.636099+00:00",
-      "k": [
-        "copyright",
-        "fight",
-        "news",
-        "openai",
-        "outlets",
-        "score",
-        "win"
-      ],
-      "n": "news outlets score win in openai copyright fight",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T22:01:04.636099+00:00",
-      "k": [
-        "after",
-        "firing",
-        "founder",
-        "imploding",
-        "missed",
-        "payrolls",
-        "robo",
-        "soldier",
-        "startup"
-      ],
-      "n": "robo soldier startup imploding after co founder firing missed payrolls",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T22:01:04.636099+00:00",
-      "k": [
-        "act",
-        "anthropic",
-        "escapes",
-        "formal",
-        "into",
-        "model",
-        "openai",
-        "over",
-        "probes",
-        "readies"
-      ],
-      "n": "eu readies formal ai act probes into openai and anthropic over model escapes",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T22:01:04.636099+00:00",
-      "k": [
-        "flip",
-        "flopping",
-        "huang",
-        "jensen",
-        "trump"
-      ],
-      "n": "trump is flip flopping on jensen huang or is he",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T22:01:04.636099+00:00",
-      "k": [
-        "against",
-        "appeals",
-        "court",
-        "lawsuit",
-        "news",
-        "openai",
-        "outlets",
-        "revives",
-        "training"
-      ],
-      "n": "us appeals court revives news outlets ai training lawsuit against openai",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T22:01:04.636099+00:00",
-      "k": [
-        "apollo",
-        "evaluators",
-        "exec",
-        "independent",
-        "openai",
-        "research",
-        "restricting",
-        "says"
-      ],
-      "n": "openai is restricting its independent evaluators apollo research exec says",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T22:01:04.636099+00:00",
-      "k": [
-        "alla",
-        "anuncios",
-        "artificial",
-        "crear",
-        "emplean",
-        "estas",
-        "estudio",
-        "inteligencia",
-        "publicidad",
-        "segun",
-        "son",
-        "tareas",
-        "trabajadores"
-      ],
-      "n": "la inteligencia artificial en publicidad va mas alla de crear anuncios estas son las tareas en las que mas la emplean los trabajadores segun estudio",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T22:01:04.636099+00:00",
-      "k": [
-        "abrir",
-        "aldo",
-        "analizo",
-        "artificial",
-        "cientificos",
-        "conferencias",
-        "descubrimientos",
-        "eeyn",
-        "etapa",
-        "geuna",
-        "inteligencia",
-        "internacionales",
-        "puede"
-      ],
-      "n": "conferencias internacionales eeyn aldo geuna analizo como la inteligencia artificial puede abrir una nueva etapa de descubrimientos cientificos",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T22:01:04.636099+00:00",
-      "k": [
-        "exchange",
-        "key",
-        "post",
-        "quantum",
-        "start",
-        "upgrades"
-      ],
-      "n": "start post quantum upgrades with key exchange",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T22:01:04.636099+00:00",
-      "k": [
-        "ars",
-        "benefits",
-        "live",
-        "make",
-        "society",
-        "sure"
-      ],
-      "n": "ars live how to make sure ai benefits society",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-04T22:01:04.636099+00:00",
-      "k": [
-        "bigger",
-        "has",
-        "huangs",
-        "jensen",
-        "lot",
-        "made",
-        "mess",
-        "nvidias",
-        "testimony"
-      ],
-      "n": "jensen huangs testimony has made nvidias mess a lot bigger",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-05T07:01:02.591939+00:00",
-      "k": [
-        "100b",
-        "adds",
-        "arizona",
-        "because",
-        "chips",
-        "everyone",
-        "factory",
-        "thirsty",
-        "tsmc"
-      ],
-      "n": "tsmc adds 100b to arizona factory because everyone is thirsty for chips",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-05T07:01:02.591939+00:00",
-      "k": [
-        "50b",
-        "annualized",
-        "hovers",
-        "openais",
-        "reportedly",
-        "revenue"
-      ],
-      "n": "openais annualized revenue reportedly hovers at 50b",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-05T07:01:02.591939+00:00",
-      "k": [
-        "computer",
-        "harder",
-        "matrix",
-        "multiplication",
-        "openai",
-        "paper",
-        "problem",
-        "science",
-        "solved"
-      ],
-      "n": "openai s matrix multiplication paper solved a harder problem in computer science",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-05T07:01:02.591939+00:00",
-      "k": [
-        "cybersecurity",
-        "incident",
-        "pipedream"
-      ],
-      "n": "pipedream cybersecurity incident",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-05T07:01:02.591939+00:00",
-      "k": [
-        "conjecture",
-        "dimensional",
-        "disproved",
-        "four",
-        "openai",
-        "pdf",
-        "poincare",
-        "smooth"
-      ],
-      "n": "openai smooth four dimensional poincare conjecture disproved pdf",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-05T07:01:02.591939+00:00",
-      "k": [
-        "bosses",
-        "continues",
-        "faults",
-        "filing",
-        "huang",
-        "nvidia",
-        "own",
-        "probe",
-        "sec"
-      ],
-      "n": "in new sec filing nvidia faults its own bosses as huang probe continues",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-05T07:01:02.591939+00:00",
-      "k": [
-        "asking",
-        "discovery",
-        "dot",
-        "made",
-        "openai",
-        "without"
-      ],
-      "n": "my openai dot made a discovery without me asking",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-05T12:01:05.127837+00:00",
-      "k": [
-        "gemini",
-        "google",
-        "instructions",
-        "out",
-        "recurring",
-        "rolls",
-        "skills",
-        "store",
-        "task"
-      ],
-      "n": "google rolls out gemini skills that store recurring task instructions",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-05T12:01:05.127837+00:00",
-      "k": [
-        "astra",
-        "breach",
-        "gpt",
-        "institutes",
-        "models",
-        "network",
-        "openais",
-        "security",
-        "test",
-        "toughest"
-      ],
-      "n": "openais gpt 6 astra models breach uk ai security institutes toughest test network",
-      "p": [
-        "gpt6"
-      ]
-    },
-    {
-      "fecha": "2026-12-05T12:01:05.127837+00:00",
-      "k": [
-        "ago",
-        "breakthrough",
-        "conjectures",
-        "final",
-        "groundbreaking",
-        "latest",
-        "missing",
-        "moments",
-        "openai",
-        "papers",
-        "piece",
-        "poincare",
-        "solving",
-        "succession",
-        "unveils"
-      ],
-      "n": "openai unveils 6 groundbreaking papers in succession solving the poincare conjectures final missing piece latest breakthrough moments ago",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-05T12:01:05.127837+00:00",
-      "k": [
-        "ai2",
-        "argon",
-        "beats",
-        "code",
-        "depth",
-        "gemini",
-        "model",
-        "molmo",
-        "not",
-        "own",
-        "posted",
-        "tests",
-        "vision",
-        "yet"
-      ],
-      "n": "ai2 molmo 3 vision model beats gemini 4 argon on depth in own tests code not yet posted",
-      "p": [
-        "gemini4"
-      ]
-    },
     {
       "fecha": "2026-12-05T12:01:05.127837+00:00",
       "k": [
@@ -8039,7 +7659,411 @@
       ],
       "n": "he usado una rtx 5090 durante un mes solo para ia es hoy la mejor forma de tener una ia local potente y muy muy rapida",
       "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "earlier",
+        "harm",
+        "help",
+        "interventions",
+        "introduce",
+        "moonshot",
+        "openai",
+        "partner",
+        "prevent",
+        "related",
+        "violence"
+      ],
+      "n": "openai and moonshot partner to introduce earlier interventions to help prevent violence related harm",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "build",
+        "can",
+        "gb10",
+        "hours",
+        "language",
+        "lenovo",
+        "models",
+        "nvidia",
+        "pgx",
+        "small",
+        "thinkstation",
+        "you"
+      ],
+      "n": "what you can build in 24 hours with small language models on a lenovo thinkstation pgx nvidia gb10",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "acts",
+        "agents",
+        "back",
+        "cuga",
+        "listens",
+        "reports",
+        "wake"
+      ],
+      "n": "agents that wake up how cuga listens acts and reports back",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "ceo",
+        "has",
+        "huangs",
+        "jensen",
+        "nvidia",
+        "reduced",
+        "salary"
+      ],
+      "n": "nvidia has reduced ceo jensen huangs salary to 1",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "inside",
+        "launches",
+        "mechanics",
+        "million",
+        "peer",
+        "powers",
+        "robots",
+        "world"
+      ],
+      "n": "world mechanics launches with 30 million to peer inside the ai that powers robots",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "bill",
+        "center",
+        "data",
+        "first",
+        "hawley",
+        "introduces",
+        "moratorium",
+        "republican",
+        "senator"
+      ],
+      "n": "senator hawley introduces a data center moratorium bill the first from a republican",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "chatgptforce",
+        "introduce",
+        "openai",
+        "salesforce"
+      ],
+      "n": "salesforce openai introduce chatgptforce",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "announces",
+        "chatgpt",
+        "harmful",
+        "interventions",
+        "limit",
+        "openai",
+        "potentially",
+        "situations"
+      ],
+      "n": "openai announces chatgpt interventions to limit potentially harmful situations",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "anthropic",
+        "claude",
+        "explore",
+        "feature",
+        "launches",
+        "sharing",
+        "tools",
+        "work"
+      ],
+      "n": "anthropic launches explore feature for sharing claude tools at work",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "artifacts",
+        "claudes",
+        "colleagues",
+        "created",
+        "explore",
+        "find",
+        "let",
+        "page",
+        "will",
+        "you",
+        "your"
+      ],
+      "n": "claudes new explore page will let you find artifacts created by your colleagues",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "businesses",
+        "coworkers",
+        "gemini",
+        "google",
+        "out",
+        "rolling",
+        "worldwide"
+      ],
+      "n": "google is rolling out gemini ai coworkers to businesses worldwide",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "gemini",
+        "google",
+        "minis",
+        "teams",
+        "unveils",
+        "workers"
+      ],
+      "n": "google unveils gemini minis ai co workers for teams",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "agent",
+        "brings",
+        "business",
+        "gemini",
+        "google",
+        "into",
+        "launching",
+        "minis",
+        "models",
+        "rival",
+        "teammates",
+        "while"
+      ],
+      "n": "google brings rival ai models into its gemini business agent while launching minis as ai teammates",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "agent",
+        "comes",
+        "google",
+        "launches",
+        "messenger",
+        "metas",
+        "minis",
+        "muse"
+      ],
+      "n": "as google launches its ai agent minis metas muse comes to messenger",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "but",
+        "confusing",
+        "cryptography",
+        "post",
+        "quantum",
+        "transition",
+        "urgent"
+      ],
+      "n": "the transition to post quantum cryptography is urgent but confusing",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "billionaire",
+        "case",
+        "chinese",
+        "chip",
+        "deepseek",
+        "indicted",
+        "invested",
+        "smuggling"
+      ],
+      "n": "chinese billionaire indicted in chip smuggling case invested in deepseek",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "41m",
+        "amazon",
+        "bring",
+        "businesses",
+        "coding",
+        "fig",
+        "founder",
+        "raises",
+        "sold",
+        "vibe",
+        "who"
+      ],
+      "n": "founder who sold fig to amazon raises 41m to bring vibe coding to businesses",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "canadian",
+        "chatgpt",
+        "court",
+        "filing",
+        "highlights",
+        "killing",
+        "mass",
+        "openai",
+        "roles"
+      ],
+      "n": "court filing highlights the roles of openai and chatgpt in canadian mass killing",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "activist",
+        "deepfakes",
+        "elon",
+        "hijab",
+        "musks",
+        "muslim",
+        "over",
+        "removing",
+        "sues",
+        "xai"
+      ],
+      "n": "muslim activist sues elon musks xai over deepfakes removing hijab",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "about",
+        "anthropics",
+        "ban",
+        "cryptography",
+        "draconian",
+        "happy",
+        "mathematicians",
+        "not"
+      ],
+      "n": "mathematicians are not happy about anthropics draconian cryptography ban",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "ais",
+        "jevons",
+        "losing",
+        "may",
+        "paradox",
+        "steam"
+      ],
+      "n": "ais jevons paradox may be losing steam",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "alice",
+        "alleged",
+        "china",
+        "chips",
+        "huangs",
+        "nvidia",
+        "role",
+        "show",
+        "smuggling",
+        "texts",
+        "unsealed"
+      ],
+      "n": "unsealed texts show alice huangs alleged role in smuggling nvidia chips to china",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "driving",
+        "energy",
+        "openai",
+        "power",
+        "use",
+        "users",
+        "water"
+      ],
+      "n": "openai power users are driving up water and energy use",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "behind",
+        "guy",
+        "less",
+        "make",
+        "online",
+        "scammy",
+        "shopping",
+        "siri",
+        "wants"
+      ],
+      "n": "the guy behind siri wants to make online shopping less scammy",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "cloudflare",
+        "crypto",
+        "has",
+        "into",
+        "matthew",
+        "princes",
+        "security",
+        "turned",
+        "warning"
+      ],
+      "n": "matthew princes security warning has turned x into crypto vs cloudflare",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-09T22:01:04.373391+00:00",
+      "k": [
+        "again",
+        "app",
+        "apples",
+        "chatgpt",
+        "downloaded",
+        "free",
+        "iphone",
+        "most",
+        "once"
+      ],
+      "n": "chatgpt is once again apples most downloaded free iphone app in the us",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-09T17:01:13.613944+00:00"
+  "ultima_pasada": "2026-12-09T22:01:04.373391+00:00"
 }
