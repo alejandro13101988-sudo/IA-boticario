@@ -1729,7 +1729,33 @@
     "https://www.xataka.com/opinion/primero-pagamos-ia-ahora-nos-toca-pagar-sus-consecuencias",
     "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents"
+    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMmJwcWc4Vlp6WnI5YzZqaTJtREdKVjUtTlZGUkZuV3ZXd21EdzdlLUdpX2dVNXkyczJIc1JZaGs2eG1WZEtsSklZczh6dW9vUUdubjFvZFZpUEJudkxuM25RRDdubFVPcFdoZENkNFV1MUE5RUpnSzZKdnFnSWhNOG1aUHJib1llX25GZ3NoaEtIX2xiSWVLTGZuSzEyZWtkcllLQlJn?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEZtTWlaMUdhUk1XTzByUTBWWnhnd0UxaHZLRGlZX2lqQnR3OVprOWpacUNMNGFWdFdmWVRxNVYtOE5xeFo5RzNDNUFnQXpKVUctbzh5ck5ia1ZraEJxZDZuT04zQk9zbkxrM2JRaTJzd2FPUVFpWVNLejN2RGJ1eGtIYWZVdnd4Q1E?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdDdsemFiaUZyRlh1ODlXc19QcWVYU2ZSczllTk1iRFgwRHJaa1FOVURCRHVkd013SGU5SktYNm9RYmtlcUtacUt5ZTk1dlNXdDRaMzFVMWxtM09OY3V6azZobGFrSTQwTjZVMXpOelh6NWxUMHRNYjdwTU1TdXVOTzVfMWd6VkdwRjJZRFhJYnZHRmpENXBCd0RfaS00eW1kWmZ2T3pwQ1hZcHpfQV9MbWhJOHZxTHJ5LW05dVRzWjJSNnZTSkNr?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaFgyVVJDVDR0aVlaZUdxM3E5S0VCWmJuVWlFbTZ2QUVhODBaYkd3TEtpNkN3WkhyYk9LRXNfaDFJcGg3MW96UWJJRTZNNU5CbkF0Mmhpd1dnMVhpaEZYb2lpRXg2eFcwSTh5WG50M2lRVGNreGJBSkx6MU1YZFNEWXZHMkV4ZlQ4SmV3Tm8zMmxmbVpRallHV01mVVZBTUZGeGVTcA?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+    "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFpvdHdrNTY5MURGdmtvU3ZaeXk5Zzc3cUdNT3lDclVFbmFLeWhjUV91SGtYQzJEQVFFSkdNLUJhd1RjY1AxcGE1QXBLWFVpcVpmUXpOX2ZpRlEtQV9mTzdIVVZZRGpzT2s4YXJhV083MmtKUTBzMWlaWUVZRWpnME9YWGJlc2tTOW84RDdMVVBVZEtkODQ2UHNUM19sa05pWEY4?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWDJEMW9tWFZNLVlQU0dRMGRENUVyT0QxQTExOURUUFZRYTIyQ1ozbWprclRLRlpRQ2FJaEFZTzBtODJtTXp2NkFfT1I4Y2hhWGhJVFlDODZHek9WWDlJV1FZZjlIekV2VHFlRHFCNVRGbk5lZ3drSFBYTWxDWWFlMEs4Si1wZUJvTFZWZ0M5VnZpM0R6cHZXSXd3SGVoUy1tejVWRGxyd2kwMzkyUGpuTHRwY1NrYlRvVXkwS05mMkkyMENHMkJ4YXZSRG9vd0FhVk95Uw?oc=5",
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdGNOcmhtSFhVQk84R3BCbDRWSFdSLTktS29PbnVGcThET1gtY3NZZF9fdENrQmVFdnlsTVR5amR3R215dWhfTUNZeWw5QjYxSXdwdy12d1JqRHZqMmltZHJiS1dZZE83alNLcjB6MUNTd3ZmTnZYWEFRblVIZUptRXZvelFWRHNLLUNvcFBOMnNKUHFKN2tmYl9uNFRVYnZnMm0yRHNkbkk3bXVnaDE1WjNja05lMmxnMnFxTHZWa1NsUHdhSXhXbnNFTW02Nl9LeEREaE51Rm9oaGxRNWtZaEJ5Yw?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYkZFYk9iZHBQdVlyRFo2d1k4cUpoNF9OSnhmZnJrOVRuRUN4TW5ZMUI3UERhS1JDbzZmTk1uSEgtcGxIWnVNZGJPYW9RQ0c0VEV5RUtUbnBCRm1acURPc1FkLVN4cGZ4b2M0MVpMbEZfSXdDT2JQenpEa00yZ0NiWFBzM3Y3VzctaTkxWFpmRDZpV0dQ?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0NRTWdQR0x2Vm1pZEx1cUc2Z0JxYWtFb3NVbmlNN2JTcU9QWk05d1hROTc4ME9Hc3cwalNaWFlPeGJ4ci1lSkRfSVVkRnlXWVVZTUVNb3FTZUZIRDZiVHFBMmhCbEVQbEdoRDlIQndZdnJVRkRMckpKSVdMTHVhd2pDODRpYlVxbjB5bkt0TkhDT0pXMmRVREo4Ym9DMUhD?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXl1cnRHRWJET2R2RW9iQVpGVFZDMkY5VmN4SUw3dTduejhRVmc1WUkwNlJCZnNQZVR0OUMycWxZblhsWVl1TzlOOXl6aWV6YVU2bTdyelZvb1ZEQmVYUks1VnNHaDZ5RnBLOFIwQ0lhS05yS015QTBKZHJTN3g0OG9rZVlZazUyYlNTa2p2Z251TXd6ZkxXczZmUkhJaEdCSklaZ1QzWGdEX0hZNkZBd2RnY1BnaG5RSXU5dA?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAycWFMaS1HR1pUYXJLWWl6OEtaeFQ2Zi1nTHJBT0VhX05UeVZoUzZ6elJzOWEyVHcyWUozdFpQOW5UOTlCY29QMExCbTdQT3h1UDZCOXJJNU4?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZXIyTEFiMWxSTXpxQm1SX3BqcHNVamlOSnJyd0lNd1BlMEdTaWh1RzlHeUhnRFg5ckxGMGg0b1g1Zld6R2FTMS1ORnROS20weU45TWVBTGNFcmJwZjdyZW5vMjFCdU1kYVdXd0dJY0l0azNNM1Q3QU12WUtjdThjcThhbGs5QVFwUGdJNjNQcWUwNGUtN2N1ZkdNcmxCaUc3?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0lmSzdQa1JGbVBCV1FPUVc3QnZIdktIVDI4VFNmcFQtcm1pRkJlNmY0WmktZE42d2E4THRDSEVxaFFKWjZ2dVVtQU5kaHZTMnZHOFZkc0FLS0Z0OXBMenl4MEFGU3BMSzg2ejRLdlpsbTU1R2llblQ2Z0VvcURmQ1NINlRKSXg4ajV0VW5uT2FPXzJ2UkpfT2R3?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTTRucU5NSGZHY3lHbkMtcElJWmpVSU5lczU5TGZsY09oQlRSamdaa1FteUNIUmhaZjREaXRoYnhNR3BLbUFlaUlUeEZYQ2FTV00xdUxwY2laZkdqTWtSTkw0UWhlM214SURPTzlsanpudTdhSjlsamNzeGZXV0luMWJvd0NlQ2k5Vnhqa3dWSmtIdENjblQ4OFdnbVBucHkwblNXRThDZlE2VzNPYURjY0VCWF9QUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BcE1CaVhER0ExVG9jRHV1cnNVWEpYVmFjV2NJdWJBaDVIZGVjWkdmM3ZBSkxkZ3NVcEhxdFZlV1JJdEM0Q1lUV2dPTTNza2lwYVg1bTM1R1RwM3ZIeVFVQ2RZLXAwUnVILS1GbFJMaHBzQWVIZGVnZdIBfkFVX3lxTFBqX2YtMzhrLU9JMnpfOVVPLXZabWxlUkNzeFhUaDJwV0dPUUZrR05RRFJaTndQbGVfd2NFY2FFUl9rbGJ4T1VFQ0hFUUpvODhDeldTdnA4YU9VdGlxTC1WeV95enFrYXhac1NZR1QxVFdIMENiZG43cW1VNWY3dw?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeVZfaURIaGNxcS00ZlFmV0pFUk53R2hYbXZ3TjdwWkFDaFVBV1hweFN5VWUyYTROdnRpOGFpc1Y4OUp5TFN3bkcxeUtmUERDQXlXc1VETEFad09zS0lCLWZoRzVJVUg0UGJnUUdXVC1xbXlSWVowR3RrWkI2Zi0xeGpZVFh3dDVOT09ZTjZxTDdPZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5",
+    "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+    "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "https://twitter.com/echinaceous/status/2130878499208724658",
+    "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+    "https://github.com/BaaRai/ARTEX",
+    "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china",
+    "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -1739,364 +1765,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-07T07:01:02.946564+00:00",
-      "k": [
-        "anthropic",
-        "encryption",
-        "froze",
-        "google",
-        "nsa",
-        "openai",
-        "reportedly",
-        "request",
-        "research"
-      ],
-      "n": "google openai and anthropic reportedly froze ai encryption research at the nsa s request",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T07:01:02.946564+00:00",
-      "k": [
-        "enabled",
-        "encryption",
-        "halt",
-        "labs",
-        "mulls",
-        "nsa",
-        "research",
-        "restrictions",
-        "tighter",
-        "told"
-      ],
-      "n": "nsa told ai labs to halt ai enabled encryption research as it mulls tighter restrictions",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T07:01:02.946564+00:00",
-      "k": [
-        "anthropic",
-        "cryptography",
-        "curbs",
-        "nsa",
-        "openai",
-        "post",
-        "quantum",
-        "research",
-        "shift",
-        "speed",
-        "weighs"
-      ],
-      "n": "openai anthropic speed up post quantum shift as nsa weighs curbs on ai cryptography research",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T07:01:02.946564+00:00",
-      "k": [
-        "100",
-        "artificial",
-        "cada",
-        "estadounidenses",
-        "estudio",
-        "harvard",
-        "inteligencia",
-        "pagan",
-        "segun",
-        "solo",
-        "usar"
-      ],
-      "n": "solo 3 de cada 100 estadounidenses pagan por usar inteligencia artificial segun un estudio de harvard",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T07:01:02.946564+00:00",
-      "k": [
-        "anthropic",
-        "breaking",
-        "clearances",
-        "code",
-        "google",
-        "halt",
-        "nsa",
-        "openai",
-        "research",
-        "security",
-        "weighs",
-        "work"
-      ],
-      "n": "nsa weighs security clearances for ai code breaking research as google openai anthropic halt work",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T07:01:02.946564+00:00",
-      "k": [
-        "anthropic",
-        "bug",
-        "burns",
-        "claude",
-        "now",
-        "own",
-        "preparing",
-        "reports",
-        "tokens",
-        "your"
-      ],
-      "n": "claude now burns your own tokens preparing bug reports for anthropic",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T12:01:05.962238+00:00",
-      "k": [
-        "880m",
-        "among",
-        "anthropic",
-        "closes",
-        "databricks",
-        "debut",
-        "fund",
-        "holdings",
-        "late",
-        "price",
-        "rowe",
-        "stage",
-        "top"
-      ],
-      "n": "t rowe price closes 880m debut late stage fund with anthropic databricks among top holdings",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T12:01:05.962238+00:00",
-      "k": [
-        "artificial",
-        "fuerteventuria",
-        "inteligencia",
-        "jable",
-        "jornada",
-        "morro",
-        "presenta",
-        "puerto",
-        "resultados",
-        "rosario",
-        "sobre"
-      ],
-      "n": "fuerteventuria presenta sus resultados con una jornada sobre inteligencia artificial en puerto del rosario y morro jable",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T12:01:05.962238+00:00",
-      "k": [
-        "after",
-        "announcement",
-        "anthropic",
-        "encryption",
-        "future",
-        "israel",
-        "openai",
-        "proof",
-        "races"
-      ],
-      "n": "israel races to future proof encryption after openai anthropic announcement",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T12:01:05.962238+00:00",
-      "k": [
-        "b200s",
-        "comparable",
-        "deepseek",
-        "faster",
-        "flash",
-        "gb300s",
-        "made",
-        "maxwell",
-        "than"
-      ],
-      "n": "maxwell made deepseek v4 1 flash on b200s faster than comparable gb300s",
-      "p": [
-        "deepseek4"
-      ]
-    },
-    {
-      "fecha": "2026-12-07T12:01:05.962238+00:00",
-      "k": [
-        "artificial",
-        "aviacion",
-        "easa",
-        "encuesta",
-        "inteligencia",
-        "lanza",
-        "sobre",
-        "uso"
-      ],
-      "n": "lanza easa encuesta sobre el uso de la inteligencia artificial en la aviacion",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T12:01:05.962238+00:00",
-      "k": [
-        "agente",
-        "conversacional",
-        "desarrolla",
-        "myinvestor"
-      ],
-      "n": "myinvestor desarrolla un agente de ia conversacional",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T12:01:05.962238+00:00",
-      "k": [
-        "alianzas",
-        "artificial",
-        "completa",
-        "ecosistema",
-        "editoriales",
-        "espana",
-        "guia",
-        "herramientas",
-        "inteligencia",
-        "juridica"
-      ],
-      "n": "el ecosistema de la inteligencia artificial juridica en espana guia completa de herramientas editoriales y alianzas",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T12:01:05.962238+00:00",
-      "k": [
-        "129",
-        "445",
-        "alphabets",
-        "billion",
-        "cost",
-        "cut",
-        "gemini",
-        "good",
-        "google",
-        "input",
-        "margins",
-        "neons",
-        "news",
-        "per",
-        "says",
-        "semianalysis",
-        "tokens"
-      ],
-      "n": "google cut gemini neons cost to 445 from 1 129 per billion input tokens semianalysis says good news for alphabets margins",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T12:01:05.962238+00:00",
-      "k": [
-        "artificial",
-        "catalanes",
-        "cosechas",
-        "crean",
-        "drones",
-        "inteligencia",
-        "investigadores",
-        "predecir",
-        "sistema"
-      ],
-      "n": "investigadores catalanes crean un sistema con inteligencia artificial y drones para predecir las cosechas d",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T12:01:05.962238+00:00",
-      "k": [
-        "amenaza",
-        "artificial",
-        "grupos",
-        "inteligencia",
-        "investigadores",
-        "judicial",
-        "policia",
-        "sobran",
-        "vaciar"
-      ],
-      "n": "sobran investigadores la inteligencia artificial amenaza con vaciar los grupos de policia judicial",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T12:01:05.962238+00:00",
-      "k": [
-        "criptografia",
-        "eeuu",
-        "estudia",
-        "investigaciones",
-        "restringir",
-        "sobre"
-      ],
-      "n": "eeuu estudia restringir las investigaciones de la ia sobre criptografia",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T12:01:05.962238+00:00",
-      "k": [
-        "altman",
-        "before",
-        "brockman",
-        "facto",
-        "greg",
-        "half",
-        "ipo",
-        "more",
-        "openai",
-        "oversees",
-        "than"
-      ],
-      "n": "ft greg brockman oversees more than half of openai as altman s de facto no 2 before ipo",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T12:01:05.962238+00:00",
-      "k": [
-        "anthropic",
-        "bloomsbury",
-        "copyright",
-        "first",
-        "payment",
-        "receives",
-        "settlement"
-      ],
-      "n": "bloomsbury receives first payment in anthropic copyright settlement",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T12:01:05.962238+00:00",
-      "k": [
-        "appeals",
-        "byline",
-        "copying",
-        "court",
-        "extraction",
-        "lawsuit",
-        "may",
-        "openai",
-        "raw",
-        "revives",
-        "story",
-        "stripping",
-        "text"
-      ],
-      "n": "appeals court revives raw story openai lawsuit byline stripping text extraction may be copying",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-07T12:01:05.962238+00:00",
-      "k": [
-        "anthropic",
-        "copyright",
-        "gets",
-        "harry",
-        "initial",
-        "payout",
-        "potter",
-        "publisher",
-        "record",
-        "settlement"
-      ],
-      "n": "harry potter publisher gets initial 8 6m payout from anthropic in record copyright settlement",
-      "p": []
-    },
     {
       "fecha": "2026-12-07T12:01:05.962238+00:00",
       "k": [
@@ -8172,7 +7840,330 @@
       ],
       "n": "into the omniverse how developers turn ideas into simulations with frontier ai agents",
       "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "hacker",
+        "open",
+        "son",
+        "source",
+        "your"
+      ],
+      "n": "is your son an open source ai hacker",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "across",
+        "chatgpt",
+        "college",
+        "edtech",
+        "etih",
+        "news",
+        "openai",
+        "out",
+        "planner",
+        "rolls"
+      ],
+      "n": "openai rolls out chatgpt college planner across the us etih edtech news",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "anthropic",
+        "ceo",
+        "criticizes",
+        "huang",
+        "over",
+        "raises",
+        "risk",
+        "systems",
+        "understanding",
+        "warning",
+        "zuckerberg"
+      ],
+      "n": "anthropic raises ai risk warning as ceo criticizes zuckerberg huang over understanding of ai systems",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "ant",
+        "anthropic",
+        "billion",
+        "center",
+        "data",
+        "fears",
+        "financing",
+        "hits",
+        "project",
+        "roadblock",
+        "spread"
+      ],
+      "n": "ant anthropic s 45 billion data center project hits roadblock ai financing fears spread",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "ahead",
+        "cmo",
+        "georgie",
+        "ipo",
+        "jeffreys",
+        "names",
+        "openai",
+        "uber"
+      ],
+      "n": "openai names uber s georgie jeffreys as cmo ahead of ipo",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "breakingviews",
+        "china",
+        "commentary",
+        "deepseek",
+        "ipo",
+        "push",
+        "stakes",
+        "ups"
+      ],
+      "n": "breakingviews commentary china s vc push ups the stakes for deepseek ipo",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "chinese",
+        "come",
+        "deepseeks",
+        "ipo",
+        "lose",
+        "models",
+        "plans",
+        "steam"
+      ],
+      "n": "deepseeks ipo plans come as chinese models lose steam",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "amodei",
+        "anthropic",
+        "assessment",
+        "bosses",
+        "catastrophic",
+        "ceo",
+        "raises",
+        "risk",
+        "slams",
+        "tech"
+      ],
+      "n": "anthropic raises catastrophic ai risk assessment as ceo amodei slams tech bosses",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "2027",
+        "ant",
+        "anthropic",
+        "can",
+        "during",
+        "expect",
+        "investors",
+        "pbc"
+      ],
+      "n": "what can investors expect from anthropic pbc ant during 2027",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "ant",
+        "anthropic",
+        "billion",
+        "campus",
+        "compute",
+        "confronts",
+        "pause",
+        "pbc"
+      ],
+      "n": "anthropic pbc ant confronts 45 billion compute campus pause",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "anthropics",
+        "culture",
+        "fit",
+        "ipo",
+        "plaid",
+        "process",
+        "steps",
+        "take",
+        "vercel"
+      ],
+      "n": "vercel plaid take ipo steps anthropics culture fit m a process",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "anthropics",
+        "budget",
+        "californias",
+        "does",
+        "employees",
+        "ipo",
+        "made",
+        "mean",
+        "millionaires",
+        "record"
+      ],
+      "n": "anthropics record ipo made its employees millionaires what does that mean for californias budget",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "anthropic",
+        "automated",
+        "research",
+        "risk",
+        "says",
+        "uncertain"
+      ],
+      "n": "anthropic says automated ai research risk is uncertain",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "agent",
+        "anthropics",
+        "claude",
+        "drops",
+        "duet",
+        "leaves",
+        "preview",
+        "research",
+        "waitlist",
+        "work"
+      ],
+      "n": "anthropics claude duet ai agent for work leaves research preview and drops its waitlist",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "art",
+        "games",
+        "make",
+        "pixel",
+        "real"
+      ],
+      "n": "how to make real pixel art games with ai",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "frontier",
+        "govt",
+        "kill",
+        "labs",
+        "models",
+        "off",
+        "open",
+        "plotting",
+        "weight"
+      ],
+      "n": "us govt and frontier ai labs plotting to kill off open weight ai models",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "claude",
+        "decodes",
+        "hide",
+        "language",
+        "linguist",
+        "made",
+        "thinking",
+        "tried"
+      ],
+      "n": "claude tried to hide its thinking in a made up language a linguist decodes it",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "back",
+        "bump",
+        "entirely",
+        "gives",
+        "huang",
+        "nvidias",
+        "stock"
+      ],
+      "n": "nvidias stock gives back its huang bump entirely",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "artex",
+        "autonomous",
+        "penetration",
+        "system",
+        "testing"
+      ],
+      "n": "artex ai autonomous penetration testing system",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "about",
+        "americas",
+        "china",
+        "chip",
+        "getting",
+        "lost",
+        "nvidia",
+        "questions",
+        "real",
+        "spectacle",
+        "war"
+      ],
+      "n": "the real questions about americas chip war with china are getting lost in the nvidia spectacle",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-11T07:01:21.202955+00:00",
+      "k": [
+        "classified",
+        "committee",
+        "enrages",
+        "house",
+        "huangs",
+        "intel",
+        "jensen",
+        "members",
+        "testimony"
+      ],
+      "n": "jensen huangs classified testimony enrages members of house intel committee",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-10T22:01:07.221912+00:00"
+  "ultima_pasada": "2026-12-11T07:01:21.202955+00:00"
 }
