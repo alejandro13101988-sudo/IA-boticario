@@ -2182,7 +2182,45 @@
     "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YZGdmckwwb2pjODJmeHdfWV8yNEYxa2dtZ0VIN1l3bHpGTmRycDVwU2hSb2hUeEFBc0VvMGVZRDBKeUVsaV9UWF9mNnRnT0dFQThvallRZnNua0FmR0RtVA?oc=5",
     "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-    "https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa"
+    "https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxONGxaX3B5eWp2NlNCY2QwQmt4Uy1RZTExUENjZjdENl96RExuZEt5UHFtZ2ptOG5PTTVuQU5NVW5ROXpiZmM2a2NzZ2NPSlhMTk1lTW1FQkl3dmZQYnpDNnp6OXhpQ3hWaHRna0llbi0xTWhES2lrb3NIRVY4WGR5eW9hOWYyV2gxbGc?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMEMzb0xWV2trRmVZdEoxVzB1SktxVFhOcWVSdEl4SDBVWEFNZm9jMHpDazRtSmxTR0lWOXRaUDlIeGstUERaeWlBVGJDdjEtVDRnbG1iQ08wbWxVUVRaYWY3ODU1UGxObm1mbkxtTDdVdFdlMTF0Rjh6TWQzWUQyRVBKeTk5dlZHRnZVelFZWFlhazR4Q0RJ?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT19KaGx4UjZOY0Y1STJMbXBGeF83N3YyOGpEdE5WRnBhNVFuZGVOWTlhblZtX0hDcmEtVjRrZUNSTFVwNldDTDh3bm4wamowT1d2NENINi1OZ3JHaGNCY01fT2hRX1VSVUNtLVg1WjV2eWtjTE5KRWJud2dycDB2Vkl3?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa1V4WHBiZU0zdmszekdfNFFEcWhBSzBBVWhXZ1Zqdm9rQlRTZjF3bUd0cnBOTEVlS1JwRnY5UWJramZKeFZWQlhIbXVaVm9CTHYtdjVadm1UR25uczE4TDVGUDF2eUdpNlR3MC1meG56SUh1UGRoS3FqYVRjenpESWVQOTZJU3dsQzdlVVNpVHJHN3VKUFhV?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdmNUVVdCRkV2bUc2RzhWMGxhdkpCeFFTeFh5bVh4N2t5RTgtRm9GOHRGRzVZZW1OcElqS3RwMU9qTUxtV053aXdBS2JUNW5yM3ROTllqR3lWRC1Xdjh4c3ZRZmdOS2VNZmFYRk5MSS1ZSThTTkNuVmFjaEUxWTJ3eXVLbG1GWkhHVFFyUlU1RDBtUG5HdTZHbXpVVy1hNkk4MHNOa0VhUXdYZmozMzlQUU5qVGFnS2tMeExGZVhCQU1PQ0U?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMy04eW00UGE5WVUxR29sSDkxeElhT2lnWEVrZDkySXdSRm9jX2EwVFpveE1zVjMxNEZUclNuQ19QVWRTSHlfX0NkaXA0cHlDT2NEaFpCS1RZRnllMllTMXpQNTRJemx3T0xXaVN5Y25qbC1YQjBhSVV0S3FYcFFJTFYxX2tPYmdNaEZJaUw2Z0tmNEZtV1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNjBKTktTWVZCZjlCZzRrYjRmQ1RsaWYxMTRtdGZsR0FxY1V3bGJBLS1fd3lWTm9QUzE3MnBTVExqOEN1dmVFYkgtMXM2VHpCU09wMDQxeXFkWFo2UTZacW1QRG1kUHBCTUFvWFpQZF90TWFaenRYT1MxZ2txa1J2Yi1CS1dZeUl1V1hXRWtkT1A3Y1c0a2Nud0phY2x3cTV6dHNKMnhJRDhtNU51YzE5QmlQbWNDUnY5c2VUaWE2LVVkVEU2VkdrWg?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1pBWjQ4S0k4QkQ4WWhyNE9rLV9aMFZIOXBZV1hPV1NDMVlrYWp2TUtwN2tfLURORWJhVERkRmJJNUxHc0RYX0RHV0tBNWRFMXJUZkhybjF4WFNEMXZvS3BYZGsxV2c0TFdaNkdwcXpmQUtpYUUtTmlSM3pYckZjODlkeEFkUmNxbUs3amNVQ29qM1RPM19hS2ZnbDE4Z3Ax?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRUVoQ2l4eG5LRWgzMjNTOEo1NjNqLXFEUXprVUpsRndwTjlmclRZUHgyaGpIVTNHQmZhVHBVRkd1VV9qRE1Xako2bjBYUUFWOV94VVIyV0xJTFU3aV9FT1dCSmtkSkw1cHJLTzd3aWlhcWh1OFBDX0Y2WW5YME85NzVtY1F1MVBLOThQR3llcDRKd3dKbDFQZXBJbFkxUWktanQ1WTlB?oc=5",
+    "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcFRVNWJIYjNhc2FVRGNWWGVMNnRxT1E0cEI5TDdnb1lLenMtUV91TDFkYU5PT2NsVVBpMzV2bEs1OGVaN0NpbHVDRlJ1cG9kakQxYUNfRklPZGpCejFmb283Q2h4SWU0eXdYSVNrajZoYm5OSXRibm9HMnRUR2JPRFZZR21GT3RMX0ZNcUt1bTl3bF9ScDZTeEdzYXZKZHRhTjJLY2F4dmN6RkRNdEtKbQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWUFFUmM3dkhqOGdKVzhjTFlWU2F4QkVRTDVzSjk2aEh6RjJvaWhPRHdwZ3IxWFNpTERfVzE2dGd1ZFFNX3VjYS1GZTVUcVg2NmQxY0FYa0xCbkJJT0p4QUd0UnVlMVhmRFRkZ3pYVzJCcnIzV016UTVxbW9qZkFKaFNuN09MLUIwOV9OX1pCNC1zSTNGWVYwVkpnX1VhRHN6MFVKQTkyZjBJd1ZBOUI5WFNJdkdCV2dXSmIzVm1NY0pVUVlzZFJucEZqLXBaRi1YOXk3UVhmV2RCVWFNYlVRdVNKWmJqdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2l4T2lILWw4dkwydC1NcFVyQURuR0k5MXBCVlRUWFpENy1XRFprNHY0NENuS2xXdTBVQlhZMnpBNU5hZXBLZ0VaWDJscHhnUGZSYklqUnJzUFhzbEQ2VVExUGxyaDhNaUQ4WWRSVEJiTkRZT1BodVA4eUVzeEdWbncxSlpaYnVQdnc?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wekZNUkRJM1d4OFB2dWNISm9YYTR4aGgtZy16WWJoTWJySjZkTXJTU2xNSFhfTTVlNjA0N3B2VXdyUllzMXVVazRKUllZWnJ0RlhvSkVkZDZ6T3RmMGtGanFENndwQlJzUEp2VEdpWW5NUWVYQVdZVk1GbmV3UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYllzc2w2OThLM1pJSl9HMGpTZUVkZ0lpYTI4V1VIZUFSQWRiOHRoN0V5QUdsWWpSSzNkemRySGhsSnFaSUwxQmVNNzdCV1BrcU9Xcy1scmtkSHZ4ZDFVdmltTlBDcGxzbTVycnYwZHNFbllyMUFCazVnN3gyR3ZtMktR?oc=5",
+    "https://www.xataka.com/seleccion/lidl-lanza-49-99-euros-secador-pelo-modo-ia-que-mide-distancia-para-no-quemarlo",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGSFBjRGliT0xpVUJjaVA4dnBtb3JPaFhLS3paVmtBZkZEa2k3Y3dJS2JiVm1sM3hINHpfU0g1a0R6ZlZyNFlVd01uajBFTXpJbDhKZnZ6cmtKV0luSHhkRnNHdVZyY3R0NHZ1NlRhcmlKZFF0bkV0VGNkVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DQXZUSDJTMTV4SnVKamZPakx6aENhN0JvMFNQRGs4UktyN3NTaEpNdlBWRDN3d2NQMFFlZFVOT2hrazZIVk5Wcld3MnhWMGNDN1NCNDVNTVBNbGZkWFRSdnBBZWxQcHgwNkp4Zm8xUVc3STZzVnAzS29hWnA?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObFFYYm9aSDJxQmpzdHFCNTkzNFNuZTlnaEkwRFI1RzljdGJFZll3OFpYQkFhdkM1NzlWdTNLWVBrVm5fRmZFUThLY05BY3FDYzB3SkROckdMX1VYWW9EODJIbnNBZ0NBMVh4WTJ6OFU1MTk3cXhPam1aR19PZzJMMVVZZjBfVXJBS2Q5dUQ0RnRkZGppQm5oVThSbDYxczZzUlNZeEFhMFl6X19tSGVsMExfMEI2UWRpTl9LLXZ4bGtuRDBsNGtMN2JCS2lqR2pDMlM4Mg?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQczI5MmpUeHRSNEhYN1Ixd0dmOENoWmE2Z3NudTA3enFyWUQ1NmZ3RmxYS1UyeHFySE5TbmdYNEhfdkNEenVmclVoODc2bmNMWnR5OUZyQjBrTlkzb21udDE1TzVkMVU4NUZoYURQYzJ4Zl9WNlZ4VkdmN1pqd2ZoeExKSjI?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1VPTU56RzRTcEI2RGFqekVGU0FuMkU0R1JCbFRzWWJjOG5CUG1pM0JFX05lTHdZNWRiWE14VFRNS1hVdGtZOXF5N0pvRnBYSHpSYnlJdTBQS3duM2ZLYTFIQTBfYmpVcWI3aDczOV9oTkdXWVQ2N291eXVJM0VGTHlSQVZ3OGtMenBkTGxRbjFNelg2ZkRENVF1eVRScnhveEg5SHVmN09WS3htZ1Y3ZXgtNA?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOempUNWtCQW10SFJaNFVqU0RNSElKOXB6NnhIdk5zWTBId2ZPbWxDOFR0RHZiXzZBbmR6T1NQQU4zS0t0UHlPbUpXR0gzWHJzYkJLQTd5cVhhRllYMGpVSWUyR2R1WkMwTllrcGx1R3h1Z2w4dlM2M21jVEpfT1JMNndNUm9XZm9ZeGx0S2NnTdIBlAFBVV95cUxPa19JZDFOOVZPN0EzWEZuSG1hMzMxTXdwMGRRdGhtTlBZODZMUzl3QTluLXFQMHFPMUUxbnB6UVJvb1dBeEJHeEdDM25nTU4yVVgwaFFyRlZ5Zkc2QlV3QUc2WnBYTHhtMVo5WkRWV0hfN3lfbndwTzM3Z0dUUW5XOWlEWERVTnYxSUJXZXpOcXlMT2pw?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtN1VMcGwxenozYnN4alc3cXhhRnBfeWpHbjgzTnZ5Z3c5dzNlZ2d0VW1SWjdvVV9RMDRGWEpRVG9aT2V3ZndwdmlPMkt6YTEyQWJ2NWV5b0I2UkdrZzhyeDRpV1lzSzF1WU84WmhTTV9xVm5jd3UzSkpzT28?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUUNHUW1UTm5pVi1LVzh1Q3BGTWJsY1RLVi10ak0wMkZNSm9WNWpwOGpkajNfX295czdRbHVrc0EwVGdSUmZxd2xFa2lmNGlGSDlZdkxfNFc5cFRqWUNkS2MxenU5X3A1bm8xUk9ObDlMZ3YtdzlRY0hiOHNmdUZXRENidkdIVXQzbGh1MWRiejZRcHVuT0hzdFRPcnlQOGZCOFhScw?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mdUxCd28yQlZoRFRuWmlTazMtZEJJbGFyOURrX2tFR3B1aUUzNUNrSURfY3VRZHNjVEo3QlVlNnM1emZiVWxManBCYkpjcGpvek9ZUXJNUzRDRXBXTkRUZ0pySnlMdVBMT1hET3g0QUNHb3owc2ZR?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR2h2eW1hT1JTaFJiY2J1aVhLak9yNjlpMGVVajdBSjFDX0g0QWIwRklUNzV3WDAwOFdBcjR2ZFh1VHBwWUVzLS1tb1NIdzZZbVdOLTNmRTJxNHBNdGUwb0dXWFZIZUNJZTRvSG5XOXdEZUhKUVdERXFtSHItR3ZkVllCb3lPdy1HQU5XZG1DdF9uSDM4?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zNmRaOTlSSkJwekh2V1ZXM3lfQmFweUw2V1IwQW15bXptTXhNQXJnMTRMWXlmN25lNTBlc1ZEVWNuN0pacnQzWFoydV9YcDdIT2RhWEtR?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1VyS2p1VmhneGV4R04yNE5LckR4Z2tlZ1NFSy1zZ1E3TmhiNEZCMjVwbmtuX2dXVlU2ejhQRWhRRWVKMkVkdVd1bEVTd2dTZkEyN3Frd3BETXZnNl9yOU1ta1FhRF8zOTRnYmhuanlYQWFSZGdESmhQNHQtZG5URUdKYl8yRGE3Q1FNYVU5a1ZBUmhZbnpYRA?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ1dpU0xNU3ZJZ2taY0ZJN3VuVEVDLWpMY1ROMkxEZ0Myak9wV2Z6bHJnX1NIMWJnMVByTG9PZ0xaQXp3LTdUd1hKeC1ZY19Ha2lUei1HUWhfYm94dGJrTnVqLWVDRzFZOFZkb295MXN0WlExRlR4eEVQUnpveWZITml5SEpwV3NB?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHRGekJKdDFEMnlHTk02RUYzUGFVWVdKNlppdEFDVk9Idk5pR05rV1FkWkd5YmdFSzNUWW5TRlhNWkRyVzk2LXhRM1JRdFFQQzdpeGR1dnpOSWhRSXZxeVdFajZKMEhGU0ppNDJXOGtqTm03RS1GbVp1dDFLSE1HeFE4RGRhemxDZFdmWXlfQm12VElmaENJ?oc=5",
+    "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+    "https://www.xataka.com/robotica-e-ia/mac-sigue-siendo-apple-quien-decide-que-haces-cada-vez",
+    "https://www.xataka.com/inteligencia-artificial/jon-andoni-dunabeitia-psicologo-cerebro-trabaja-forma-intensa-cuando-delega-estas-tareas",
+    "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down",
+    "https://www.xataka.com/investigacion/90-banquero-texano-ofrecio-millon-dolares-a-quien-resolviera-conjetura-beal-openai-dice-que-acaba-hacerlo",
+    "https://www.xataka.com/movilidad/mercedes-patenta-sistema-que-simula-petardeos-llamaradas-tubo-escape-sus-coches-electricos-has-leido-bien",
+    "https://www.xataka.com/robotica-e-ia/que-ese-monigote-que-acaba-aparecer-tu-whatsapp-que-puedes-hacer-agente-ia-muse",
+    "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -2192,501 +2230,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-10T07:01:13.015014+00:00",
-      "k": [
-        "against",
-        "circuit",
-        "claims",
-        "cmi",
-        "companies",
-        "copyright",
-        "gives",
-        "information",
-        "management",
-        "path",
-        "publishers",
-        "pursue",
-        "second"
-      ],
-      "n": "second circuit gives publishers a path to pursue copyright management information cmi claims against ai companies",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T07:01:13.015014+00:00",
-      "k": [
-        "about",
-        "business",
-        "issued",
-        "just",
-        "nvidia",
-        "problems",
-        "slew",
-        "warnings"
-      ],
-      "n": "nvidia just issued a slew of new warnings about problems with its business",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T07:01:13.015014+00:00",
-      "k": [
-        "600",
-        "apple",
-        "executive",
-        "files",
-        "handling",
-        "his",
-        "judge",
-        "lawsuit",
-        "openai",
-        "orders",
-        "revisit"
-      ],
-      "n": "judge orders ex apple executive to revisit his handling of 600 files in openai lawsuit",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T07:01:13.015014+00:00",
-      "k": [
-        "anthropic",
-        "breakthroughs",
-        "claims",
-        "help",
-        "major",
-        "mathematical",
-        "researcher"
-      ],
-      "n": "anthropic researcher claims major mathematical breakthroughs with help of ai",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T07:01:13.015014+00:00",
-      "k": [
-        "could",
-        "draft",
-        "law",
-        "models",
-        "open",
-        "pdf",
-        "publication",
-        "restrict",
-        "weights"
-      ],
-      "n": "us draft law that could restrict publication of open weights ai models pdf",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T07:01:13.015014+00:00",
-      "k": [
-        "carl",
-        "challenger",
-        "more",
-        "nothing",
-        "pei",
-        "plans",
-        "says",
-        "than",
-        "wearables"
-      ],
-      "n": "nothing plans to be more than a challenger in ai wearables says carl pei",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T07:01:13.015014+00:00",
-      "k": [
-        "chatgpt",
-        "conversations",
-        "has",
-        "interventions",
-        "involving",
-        "openai",
-        "others",
-        "risk",
-        "says",
-        "violence"
-      ],
-      "n": "openai says chatgpt has new interventions for conversations involving a risk of violence to others",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "accurate",
-        "gpu",
-        "more",
-        "multilingual",
-        "phone",
-        "qvac",
-        "recognition",
-        "speech",
-        "transcribepsy2"
-      ],
-      "n": "qvac transcribepsy2 more accurate multilingual speech recognition from phone to gpu",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "accuracy",
-        "chip",
-        "gpu",
-        "level",
-        "llms",
-        "mythic",
-        "qwen",
-        "runs"
-      ],
-      "n": "mythic chip runs qwen 2 5 llms with gpu level accuracy",
-      "p": [
-        "qwen2"
-      ]
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "2027",
-        "accelerated",
-        "could",
-        "debut",
-        "deepseeks",
-        "enable",
-        "market",
-        "mid",
-        "review",
-        "star"
-      ],
-      "n": "accelerated review could enable deepseeks mid 2027 star market debut",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "about",
-        "answers",
-        "anthropic",
-        "before",
-        "change",
-        "even",
-        "future",
-        "internal",
-        "model",
-        "post",
-        "reasoned",
-        "started",
-        "training",
-        "unreleased",
-        "updates",
-        "would"
-      ],
-      "n": "anthropic s unreleased internal model reasoned about how its answers would change future training updates before post training even started",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "agent",
-        "automate",
-        "chatgpt",
-        "estate",
-        "free",
-        "launches",
-        "openai",
-        "real",
-        "tasks"
-      ],
-      "n": "openai launches chatgpt for real estate to automate agent tasks for free",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "250b",
-        "deepseek",
-        "eyes",
-        "february",
-        "filing",
-        "ipo",
-        "report",
-        "target",
-        "valuation"
-      ],
-      "n": "deepseek eyes 250b ipo valuation with february filing target report",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "claro",
-        "colorantes",
-        "dia",
-        "esta",
-        "expertos",
-        "hoy",
-        "lleno",
-        "mayoria",
-        "salmon",
-        "tienen",
-        "vende"
-      ],
-      "n": "los expertos lo tienen claro la mayoria del salmon que se vende hoy en dia esta lleno de colorantes",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "deepseek",
-        "inflation",
-        "ipo",
-        "know",
-        "more",
-        "need",
-        "neocloud",
-        "risks",
-        "yips"
-      ],
-      "n": "am need to know neocloud risks deepseek ipo inflation yips and more",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "250b",
-        "deepseek",
-        "ipo",
-        "plans",
-        "reuters",
-        "shanghai",
-        "valuation"
-      ],
-      "n": "deepseek plans shanghai ipo at 250b valuation reuters",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "expands",
-        "fund",
-        "hedge",
-        "millennium",
-        "openai",
-        "operations",
-        "partnership",
-        "streamline"
-      ],
-      "n": "millennium expands openai partnership to streamline hedge fund operations",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "250",
-        "billion",
-        "deepseek",
-        "early",
-        "exclusive",
-        "february",
-        "filing",
-        "ipo",
-        "people",
-        "say",
-        "valuation",
-        "weighs"
-      ],
-      "n": "exclusive deepseek weighs 250 billion ipo valuation filing by early february people say",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "about",
-        "after",
-        "anthropic",
-        "center",
-        "crucial",
-        "data",
-        "elon",
-        "financing",
-        "grave",
-        "issues",
-        "musk",
-        "nscale",
-        "pauses",
-        "virginia",
-        "warning",
-        "west"
-      ],
-      "n": "elon musk issues grave warning about financing after nscale pauses a crucial west virginia data center for anthropic",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "agua",
-        "cada",
-        "chatgpt",
-        "consulta",
-        "consume",
-        "cuanta",
-        "energia",
-        "estudio",
-        "midiendo",
-        "openai",
-        "publicado"
-      ],
-      "n": "openai ha publicado un nuevo estudio midiendo cuanta energia y agua consume cada consulta a chatgpt",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "asked",
-        "botched",
-        "model",
-        "openai",
-        "punish",
-        "researchers",
-        "task"
-      ],
-      "n": "an openai model botched a task and asked researchers to punish it",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "bigger",
-        "but",
-        "chatgpt",
-        "openai",
-        "problems",
-        "query",
-        "says",
-        "seed",
-        "sesame",
-        "study",
-        "uses",
-        "warns",
-        "water",
-        "worth"
-      ],
-      "n": "openai says a chatgpt query uses a sesame seed s worth of water but a new study warns of bigger problems",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "anthropic",
-        "cientos",
-        "cifrado",
-        "coste",
-        "dolares",
-        "ecc",
-        "entre",
-        "estimado",
-        "miles",
-        "millones",
-        "romper",
-        "sabemos"
-      ],
-      "n": "entre cientos y miles de millones de dolares ya sabemos el coste estimado de anthropic para romper el cifrado ecc",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "claude",
-        "every",
-        "google",
-        "past",
-        "pucks",
-        "rubberducking",
-        "six",
-        "unbricking",
-        "wall",
-        "wifi"
-      ],
-      "n": "unbricking six google wifi pucks for 7 by rubberducking claude past every wall",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "break",
-        "chinas",
-        "enlisting",
-        "grip",
-        "manufacturing",
-        "robots",
-        "startup"
-      ],
-      "n": "an ai startup is enlisting robots to break chinas grip on manufacturing",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T12:01:12.661119+00:00",
-      "k": [
-        "agentes",
-        "alerta",
-        "ellos",
-        "empezado",
-        "entendemos",
-        "entre",
-        "hablar",
-        "han",
-        "idioma",
-        "llama",
-        "microsoft",
-        "neuralese"
-      ],
-      "n": "microsoft alerta de que los agentes de ia han empezado a hablar entre ellos en un idioma que no entendemos se llama neuralese",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T17:01:13.520013+00:00",
-      "k": [
-        "francisco",
-        "investing",
-        "san"
-      ],
-      "n": "investing in san francisco",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T17:01:13.520013+00:00",
-      "k": [
-        "bureau",
-        "farm",
-        "farmers",
-        "our",
-        "support",
-        "work"
-      ],
-      "n": "our work with the farm bureau to support u s farmers",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T17:01:13.520013+00:00",
-      "k": [
-        "cloud",
-        "google",
-        "next",
-        "olmo",
-        "tpus",
-        "training"
-      ],
-      "n": "training the next olmo with google cloud tpus",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-10T17:01:13.520013+00:00",
-      "k": [
-        "defenders",
-        "honoring",
-        "human",
-        "rights"
-      ],
-      "n": "honoring human rights defenders",
-      "p": []
-    },
     {
       "fecha": "2026-12-10T17:01:13.520013+00:00",
       "k": [
@@ -8661,7 +8204,495 @@
       ],
       "n": "openai acaba de dar uno de los mayores saltos desde chatgpt skydive de momento lejos de europa",
       "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "astonishment",
+        "changer",
+        "first",
+        "game",
+        "iron",
+        "man",
+        "memes",
+        "openais",
+        "reactions",
+        "release",
+        "skydive"
+      ],
+      "n": "iron man memes and astonishment the first reactions are in for skydive openais game changer new release",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "coded",
+        "firmware",
+        "fujifilm",
+        "goes",
+        "issues",
+        "vibe",
+        "viral",
+        "warning"
+      ],
+      "n": "fujifilm issues warning as vibe coded firmware goes viral",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "agent",
+        "enhanced",
+        "gemini",
+        "google",
+        "introduces",
+        "productivity"
+      ],
+      "n": "google introduces gemini ai agent for enhanced productivity",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "10x",
+        "computer",
+        "faster",
+        "interface",
+        "introduces",
+        "openai",
+        "operating",
+        "over",
+        "real",
+        "skydive",
+        "text",
+        "time",
+        "voice"
+      ],
+      "n": "openai introduces skydive a real time voice and text computer interface operating over 10x faster",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "answer",
+        "dots",
+        "google",
+        "metas",
+        "muse",
+        "openais",
+        "unveils"
+      ],
+      "n": "google unveils its answer to openais dots and metas muse",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "bitcoin",
+        "cryptography",
+        "gemini",
+        "intact",
+        "plan",
+        "post",
+        "quantum",
+        "remains",
+        "says",
+        "security",
+        "unveils"
+      ],
+      "n": "gemini unveils post quantum security plan says bitcoin cryptography remains intact",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "2026",
+        "anthropic",
+        "data",
+        "december",
+        "economic",
+        "index",
+        "release"
+      ],
+      "n": "anthropic economic index data release december 2026",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "distancia",
+        "euros",
+        "lanza",
+        "lidl",
+        "mide",
+        "modo",
+        "pelo",
+        "quemarlo",
+        "secador"
+      ],
+      "n": "lidl lanza por 49 99 euros un secador de pelo con modo ia que mide la distancia para no quemarlo",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "000",
+        "1017",
+        "cost",
+        "deepseek",
+        "flash",
+        "sec",
+        "tokens"
+      ],
+      "n": "deepseek v4 1 flash 1017 1 000 tokens sec at 2x cost",
+      "p": [
+        "deepseek4"
+      ]
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "aegir",
+        "bench",
+        "energy",
+        "insights",
+        "launches"
+      ],
+      "n": "aegir insights launches ai energy bench",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "ads",
+        "agencies",
+        "ahead",
+        "chatgpt",
+        "chinese",
+        "ipo",
+        "means",
+        "microsoft",
+        "openai",
+        "sells",
+        "through"
+      ],
+      "n": "openai sells chatgpt ads through chinese agencies ahead of its ipo what it means for microsoft",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "can",
+        "few",
+        "held",
+        "investors",
+        "like",
+        "making",
+        "openai",
+        "participate",
+        "privately",
+        "rich",
+        "start",
+        "ups"
+      ],
+      "n": "privately held start ups like openai are making investors rich few can participate",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "anthropic",
+        "ark",
+        "buying",
+        "cathie",
+        "crypto",
+        "etfs",
+        "here",
+        "invest",
+        "investors",
+        "know",
+        "need",
+        "selling",
+        "wood"
+      ],
+      "n": "cathie wood of ark invest is buying anthropic and selling crypto etfs here s what crypto investors need to know",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "after",
+        "anthropic",
+        "blacklist",
+        "chief",
+        "cyber",
+        "giant",
+        "helping",
+        "invested",
+        "pentagon",
+        "pick",
+        "trump"
+      ],
+      "n": "trump s cyber chief pick invested in anthropic after helping pentagon blacklist ai giant",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "etp",
+        "exchange",
+        "lists",
+        "openai",
+        "pegged",
+        "trillion",
+        "valuation",
+        "vienna"
+      ],
+      "n": "vienna exchange lists openai etp pegged to a 1 4 trillion valuation",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "2027",
+        "advertisers",
+        "agencies",
+        "attract",
+        "before",
+        "chinese",
+        "enlists",
+        "ipo",
+        "openai",
+        "overseas"
+      ],
+      "n": "openai enlists chinese ad agencies to attract overseas advertisers before 2027 ipo",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "asks",
+        "believe",
+        "investors",
+        "openai",
+        "trillion",
+        "valuation"
+      ],
+      "n": "openai valuation what 1 25 trillion asks investors to believe",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "2027",
+        "boom",
+        "deepseek",
+        "fading",
+        "ipo",
+        "openai",
+        "test",
+        "will"
+      ],
+      "n": "is the ai ipo boom fading openai and deepseek will test it in 2027",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "21shares",
+        "chat",
+        "etf",
+        "etp",
+        "ipo",
+        "openai",
+        "pre",
+        "synthetic"
+      ],
+      "n": "openai synthetic etp chat 21shares openai pre ipo etf",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "federal",
+        "models",
+        "openai",
+        "proposes",
+        "regulator",
+        "top"
+      ],
+      "n": "openai proposes federal regulator for top ai models",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "agent",
+        "anthropic",
+        "claude",
+        "finds",
+        "larger",
+        "research",
+        "speed",
+        "teams"
+      ],
+      "n": "anthropic finds larger claude agent teams speed up research",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "gemini",
+        "highest",
+        "one",
+        "paid",
+        "periodontology",
+        "questions",
+        "scored",
+        "study"
+      ],
+      "n": "paid gemini scored highest on periodontology questions in one study",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "2026",
+        "entertainment",
+        "good",
+        "own",
+        "sloppy",
+        "still",
+        "too",
+        "was"
+      ],
+      "n": "in 2026 ai entertainment was still too sloppy for its own good",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "apple",
+        "cada",
+        "decide",
+        "haces",
+        "mac",
+        "menos",
+        "quien",
+        "siendo",
+        "sigue",
+        "vez"
+      ],
+      "n": "el mac sigue siendo de apple quien decide que haces con el cada vez menos",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "andoni",
+        "cerebro",
+        "cuando",
+        "delega",
+        "dunabeitia",
+        "estas",
+        "forma",
+        "intensa",
+        "jon",
+        "menos",
+        "psicologo",
+        "tareas",
+        "trabaja"
+      ],
+      "n": "jon andoni dunabeitia psicologo el cerebro trabaja de forma menos intensa cuando delega estas tareas",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "briefs",
+        "down",
+        "googles",
+        "latest",
+        "let",
+        "model",
+        "selfieand",
+        "strip",
+        "yank"
+      ],
+      "n": "googles latest ai model let me strip my selfieand yank the briefs down",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "acaba",
+        "banquero",
+        "beal",
+        "conjetura",
+        "dice",
+        "dolares",
+        "hacerlo",
+        "millon",
+        "ofrecio",
+        "openai",
+        "quien",
+        "resolviera",
+        "texano"
+      ],
+      "n": "en los 90 un banquero texano ofrecio un millon de dolares a quien resolviera la conjetura de beal openai dice que acaba de hacerlo",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "bien",
+        "coches",
+        "electricos",
+        "escape",
+        "has",
+        "leido",
+        "llamaradas",
+        "mercedes",
+        "patenta",
+        "petardeos",
+        "simula",
+        "sistema",
+        "tubo"
+      ],
+      "n": "mercedes patenta un sistema que simula petardeos y llamaradas en el tubo de escape de sus coches electricos si has leido bien",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "acaba",
+        "agente",
+        "aparecer",
+        "ese",
+        "hacer",
+        "monigote",
+        "muse",
+        "puedes",
+        "whatsapp"
+      ],
+      "n": "que es ese monigote que acaba de aparecer en tu whatsapp y que puedes hacer con el agente de ia muse",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-15T12:01:19.540010+00:00",
+      "k": [
+        "learn",
+        "move",
+        "need",
+        "now",
+        "robots",
+        "taught",
+        "they",
+        "think"
+      ],
+      "n": "ai taught robots to think now they need to learn to move",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-15T07:01:08.640224+00:00"
+  "ultima_pasada": "2026-12-15T12:01:19.540010+00:00"
 }
