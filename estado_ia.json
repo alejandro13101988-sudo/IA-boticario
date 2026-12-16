@@ -2411,7 +2411,52 @@
     "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
     "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
     "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
-    "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence"
+    "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVAxYThnT1BDVkREaEEtdkVpUzd2Y01kb1Zla2k2Nm12ckNETXVFd2VTQ1hRYmNTc2pkUG95TlQ5UGJXeVY3WWYySmpDelJaMk43bDQzbzdzSl9kZUVWcU9aTVBHS3VGLTdKVXRhQmtxWmE2SWtTVTBmSkw4VmJ5Z21OR3VnbFhRTk83WkVsWHBXNGdTSklYX0otTkJlTEh6dFl6TmxFWmt6dzg?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaS1fOWJCLUFNU1BfQUZmQ0JYU0VRMnhjZEc1all3RGM3VElKLWZISm5PUlZVS2JTb0hVRlV6ZlMtN2haT2h2alJOZW5GSW9ZQlVxazRCYU1IYmFjblJOaEJNM3pMQUI1MHlFQ2l5RXJtYUE2NWZBZVdHeWxOY21rVXhySzA3bUZqeVF4VGZ5aVdGeXVnQVE2VVJ6aUQ5eGpWYW9MQ2RMVHVpTmp1NVJUdXBpcXJBMHlQbGRYZ3ZIX0JEX2hERnNCRkk5STF1RnUyc1J5Ug?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jSTl6d1plUl9ialZVeDBicVQ3bnJrLVE5R3Y3dm1uWFFDNFlUVkVEaUd5S0RCSnI5U1JyYTBjZEwyVXAtdkp4TnF0dHVCMEF1U1FvUjQwbkoxNEZURTUtaGRIckl5T3dzYUsw?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWlRMzdJNGpnVVhXdHVhNUZhNkdQNjhHNG40T3U3ZC1HRWlHRlY1dTZkVWhTN0lENkRhTDdmQUtGajBUcG0yQTh5cjRYYzJhdmZrUzZjdlpvalNOZms5NE55MTl5elllMjI1M3N5eE1zc3ozMnEzTjJfNTVEVVB6clBFaWVUR09pSVdxQ1lmTmxZbTdZc2dDWA?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeVVpRHhDRW9VS2szTjVwLUxzOEl4Y1BrcnM4Q2FyX2JSMlhFRk9xMG5wRDliNFVzc2lNaWhUS3p3cEpLVl85LU5GQndOck5xTW4tSTlwUkFJWGg5VkxsLVhEVjVYUnNiejMzX1BYUlVEV2Y5RksycDI1SVBWdUM5WkdHWkFyWHhyUUZ5amFyLVlPdw?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeGZMcXFDTlJ5djRoaEpzdHJac1g1N2N6aGZ5LUJoTklHNm1WOTA4UENUTFp1aXMtRWRVMlVOSzJqQXVxOFFYclZtNHd0cTNZQVd1QnlzaF9fVWIwU2puZUdxVjdaS2RRcUExQjdHVGh1ZUpMZllJR3RCUUtsYVB2ZDRKVUVQRlpobFRoZUFWN09pd010cGg3bzFyS0VaSl94amdIZjB2TXV2cWlzZ2RzcG11SEdVZDNDemFlRkVRLVo4ZTV4ZTV1Rlp1c3pnMWw1c05BVjI3cmE?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTZCNkpRV2RlWHBoYV9tTWlpNi1QOTJENS1kc3d1MVU4RmNzRkhqR21wYkM0Q09CckxVMDN4RFFRUzZ0ak9qUEVEN3hDT2l0N1NhOTlFTllqY1EzM1Q2VVcxT2p0eFFsMUlob2h1Tk5hTHQyX2dCNzJyNnk4VXpnUl9iVGhwdk1hVW11a18taGxXeml2UjBaT093UE5yclR2SnVtTXE1VmxZZw?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPamRiTkotS3V1aEJraDFjRzN0clh2X1RieEFNUFdoQjhBU2NvY2tzcXFYNTRkcE9sbkZvMFpOS1MwaV9WUkpKd2NLYVZ5Nm5jWEFYNlZENWVKZVlHUVQ1cWxZTENwdms3amFnSHdldUlmQ0N3YXE3bTdOZGNZZ1NvQkFneHAxc2lUNTdQRE5TaHRtaEtYNi1NYVlrR2I2VjZyMnF4RQ?oc=5",
+    "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSDI3ZHRrSWdoeC1mTC1WTDkxUHFmQzVfdFI5REJQVEJkTHQ5SGdRV0taMXRScGl0RmN4TF9xdHJWX2h6MW1DWDNfVS1CZ2RhQ0IySEJxM2M5SHlOTUQ3Q1ZzV3BvSnVlYUUyMDBFY2hiX0tWRTN1VmhpaE1nUlM5Q2p0NjV5SkQtOGx1MmQ5cnJCX2FQNTFINzZ3?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNblU0UzA2VDF5N2JQTTRkOTJ1eFAzNS1vVk0wdjQ1aUxKcU9tdlBzTTRraTM2WTBrc0pZVDBrMjAySTU0SHp6NEVkWnZhaGt4THVYTC1pdlNzNmd1ODREdmNUOHp4QUdmN2RDNF9sQ1djV2wtckNfMjFRcS0tb3BpVHBzSjNEWlBCOXUyZHBGTTg3MTJT?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ2VhUXh5eEZ5QlV1dEphNFBaUTA3RElkR1hHM3JqaUlpVnZZUjNVa2Y5Y04yM1pEcTlJRTdOZkVtd2pyeVZmZlJBVUtDUUtkOS15VnpDRThPdG1YOGlBZzhvX1lDc2dPMTFfUVdJclFUYThSRHNYSnVwdFZUWVY0dThn?oc=5",
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnlIRFFXMm0xZ0hwcDVzS1lUOC1fU2NBSFN5MGJtdHdNTE4wNHNBZlYyU08tWm1vR3RoeHc2ZXk4WnlCX3gzcE8yR2ZFWEZxMW9qSERNamRfM2VtS1Q0VEZ5dVJCeHI1LXNQeW9ZYWZlRTA3R3pGek05aEpOamxhSTZ0RUtjcFhoRVlwek1uX3hTQm1UTFQ0dXBaUk5fc0Z3Zkp1d05Vdw?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDNPNG1fcW1ZUkV0ZmNiSlp0TWFOZDNuaWRhOVhUXzhtOTRUZHVBaEEzOW9IWjZXMWE2T1BoMnJVMW84SDZXLWI5U2pSbnViSnp3TDlieHExTjZaTVFSSldySWpnclg2aXpmbkJGTEFqUnkzeTVMUTNoUFhjZVFSa3Z5VU9xck8wOHlpUGtBYmM?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1a2lTR2g4YTAwTnQybkRxeHJNSlpzMTI2YVRhWllRNjBKTHBIeW5QXzBuclF6R1hMcWhVNkd4ZFhwbmVVUEttQmFyeERfYzQ3S3pFOXduZTNHd2R3TVExNEtqMmQ4UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHJiLWJuZ0VvMjg2WG92ZDg2T2lONE5LX0dsYlNwSzZMSG1ORkhfWTlSOFZYR2I1cXJTaHhHR1o2SlUzWV82MDc0SzhpdVF0MERvakJMZlludjVFRWZwdmJmaG5lQkM4NUtEWVh0VDZYeWkxNFg2dzhKNkk2NWc0RTlKcFJBU3lrd1F1MTFUeHMtaU5nYTF1UWRDbUFnb19ETDl1eFdFTHY4U3RnLWNFMEpwOTFQd1czdXc?oc=5",
+    "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZVBDQy1RbWZUSG41dlhaNFQ3QnRJMTBhOWYyRVRoWGZsX1l2dW5rT0pyc2FOM1pONXNMaVpzVWl6SWxoZ2c5cnNkLWx1S1ZFY2k2N2EzUmZIanRra3dLSXpIR2ZMWHh5cnRPMUlIbGJQVmVMNDhwU0lGZFQ3YlA1d3RJQ0o0RW5TeThRMV9vNjZGTWFOWV9EaUlIeloyYzlET2hGc2o4ZWNYX0FVT0E?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWIzYzhSYzM1Z0NTQzEwU0dUSXNDQUJqY0JmYWlER2J1TGpybUl0bW11Y2ZaSjMzZzRRd3ctLXNadFlpenotYkwxWGxIMXB3cjZfOUlSamxrWWIxV0hEU3RINXl0dHk2ZEtvQXFwNTFGMHdnenBXMjg0MXhBblZrRzNZLUlKNmoyX2w1emx3Ry1uMDlaaS13RndQeFhENk8yVWtHaXFTOA?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0x2MTVIVUZJTTdJQ3RZT1c1LS04OUI3OXdyN2UzaTV5Y2loYVQwX0twVG10dnBLbW9IcmR4aTVkWFJ6QUFwLWF1QUNrNjEyTUZsbGl0eS1EOEphelVzMXdrNkN2d0Q2MFV6LWtXR1hhYXpielh3d21Zc1d5RXlsMXNuX1YzTlNBYlRrLVhsQmxKb0thc3J6ZWNibw?oc=5",
+    "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQejhaX3FNaWQ3Nm5WWS1NMU9xczRuSWo5TG4tdXk3U2FBSkdqV00ycF9qQkxLNWRHUDZuaHE0MlVLeDNETXhTUmFTb3F5UFdjbkc3aVhhcVhuWmkxVVJ2UC0tMUxlSlFYSG1vdnVlSGMybFdWNUx2aGNMWTY1QTVJRlRhOEt2MU9sczlTREhpSkI2YktXNVlyVnpNdzJ0MDE3?oc=5",
+    "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+    "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjJlRTVOclVzUnZESXpPbDhodk5kUEFEcDJRWHFCUmRKODBVdmhKN055T25jU3M5NXdfNE5MalJveDNGeHJlRXVEWURnMC05cS1Od3dmeWFuN1FsS3JVZk1TUTVrMU1mei11MnB4S0lFc2JUSFh4ZERWXzZNcWl3S0ZKb2RhU2NVMjgtaWhfREV5VEdJQVlBOWVOcVA0NlIxYzdBZEpUd1VsZ19ybXhOSF9nZlJQZTQ?oc=5",
+    "https://www.xataka.com/televisores/ia-no-solo-ha-acelerado-ciberataques-tambien-ha-ayudado-a-saltarse-proteccion-anticopia-hdmi",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGF0eTRqdlVJeExneXRRbVdVVm9GX0NUQTZtaEhRQmtDSlhiY25sd0wyTXJpRjhzNmt2b3FUS2RPdjBaZWN1SGMzZGVVNWdSMktlSFVMYW5uLTlYTHV2NzZNOTNDTmxiY3hpTjgzc2Y5d3J2dkMtdnpzQm16RVVCZ0VudllyOEV3WjBTVDZBREFzTnfSAZMBQVVfeXFMT2d2VjVJNTZ1OGwyUkdmTUloVDZXeW44Nm15dy1ETmFwTmdJY1dTMlBFaFo5dmlueXREM1R5dzYzMkNyd2tkLVA1bGdQN01JcDJpNlJjZmJCWXNFc3RqUHY4WUtja0hGUWg3cTE2eG5pbWI3NmFVRVhmVWl1NUNKSzItV3RZb3lHYlpxUGp3d2pkTDRz?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTE9NQkJ1X0pmU2ZRNXhZTXBlZF9jLW82UHBJMzY0ZEUzcUk2RDc0Vjg4a0p0UE1IX0t2LUp1SFNHX2NSVEpackF4VHVBQ0dRbFdSNWZNVFA0XzdnUGJZaWVpUXRyVlRHUlNCNGJwOTlKTk1CUkJEUmN5LVRiNEN6XzBFNldzLTY5RU45blZKNDI3dHo4cmp5eWd1cU5pRFM3MUhfck9LaHNHcEd6MXVjQjZHTQ?oc=5",
+    "https://www.xataka.com/robotica-e-ia/algunos-modelos-ia-no-han-llegado-al-publico-demanda-alerta-que-eluden-controles-coordinan-ciberataques",
+    "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVUZMd2xsaFhFQnpzVVlfSURWQzFZeGthOTJIWjYwSElTc2hhLU0zeG1tVWdHbFVWa19CTmRfNVAtcW16QzRUajY5MnZsazdxck5PbWFUSmxOeEoxMjNSVGg5akh6MDA4YzhFZDNIZ083MGk2aDVqUGppRzdVWHc1elNrd1JwN0ZUazl1M0o1N2g2clBlT3FHMjRDRUs5dHRjeVdJ0gGoAUFVX3lxTE1VRHZJZEpMMTI4X1FLdkJyMlpqZENNT1VnQU5yVGF2MFJ6OHRlUFVpOVF3NXhiMjNTRkprYXBsTTRZdXpNX0xxZ1hLOV9LeWNLa3l2U1l2TlhyZVBfaHNtRVZjRlJ1RjZMcHNJRmdLbnRBSjRZSDJzVkU4Ni1qbVR2X3U4bU1ud1Zrc1RSVml0OXQ5TEliSkJoSzMyZGFUYW82bGJkb2pUdg?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxORm8yMEFmNm5aVlNleW1MVUdjZEFKTEI2c2hoLXVnMWtUYzNJMFptTlg3R09aUGJqOUIyYjd2ZU9nSDVONDZBTVoxUzVPcXpXMU1ETlFIWlh1V0cwSld5MGdQRThDaTFHdmhjUHFSUlpBYmtZWHFZai1iUnZ6Z3l2UE92UzlFMl9HdGtlMA?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQW5vaWJwOHJzN1pGbnhXbE9DcUpqLXFEUUtHR2luZXNYQjlicUdTM05JdTRVa3BxM1UzY2xiTVAwT0YzRnBEYUpOa1dLN0FCWXRJWThHR2JHVWNleTBHcTA0RzFMMExYdjJFajZITGxXLXFqWk5HZ3VGX3hlb3hCZHBLTG1LdE5mU3pqS3NTR1JVRkNFbHYtb0ZSTlYwS1h0bXc?oc=5",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVVdUQnlpWG9wbFBITHpEejU1LW9SOE1qQnl0WXMtOXFkZXhsUzRBNE96TXNkYWtIb2FXZFB5c1pjSGN2UEZOYTZQRFVXVTlCcUhTdnpTQTRDZzdwd01pQmJEVXpwUmxBWmlzd3FaclJJOHlIaW9Da2ZKYUZUTnN3WnNRNV9VcFczYS1CVHZ4bFpDVW54dzhTdnhTTGFEc3ZGZkQxTzJTMWg2M0xjODFPVEtUY1lxelhOVGY3VGl5bzR1Y0R6VVZWUWxGYm9wRWpDdXo1XzNVUGFuN0FWM2MteGIyNmJrcjg?oc=5",
+    "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+    "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help",
+    "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+    "https://www.xataka.com/opinion/conduccion-autonoma-tesla-europa-brindis-al-sol",
+    "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbU5KR3UyS1hYV0E1ZDQ0bndTUXM0QU9BdlhZMjZGTE5jX004RlExcVQwZDgzbnpTaHQ4U0lGMXJXSFhUUmRXd3RJZ29jZmxwT01CMmNGdVBqLURGNGtFQXRoWGZmbGdnc1Fka2h6ZFgzMVh1aWNlY0ZUS0dIWmRtc1I3TDFEX0tLY0RvUnhoTTU1dDhsRjlLWXZ4RjJfdF9jcGJjdWFyUUtJT09PSWlMLWxONWFQT0VUeWtGMUExMGVYREFkLUc5cDFoOC1Iby1Z?oc=5",
+    "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -2421,548 +2466,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-12T07:01:03.624910+00:00",
-      "k": [
-        "200m",
-        "anthropic",
-        "area",
-        "bay",
-        "housing",
-        "invest",
-        "openai"
-      ],
-      "n": "anthropic openai invest 200m in bay area housing",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T07:01:03.624910+00:00",
-      "k": [
-        "anthropic",
-        "assessment",
-        "brown",
-        "catastrophic",
-        "company",
-        "daily",
-        "digest",
-        "donates",
-        "founder",
-        "raises",
-        "risk",
-        "stock",
-        "tom"
-      ],
-      "n": "daily digest anthropic co founder tom brown donates stock as company raises catastrophic ai risk assessment",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T07:01:03.624910+00:00",
-      "k": [
-        "add",
-        "chatgpt",
-        "copyright",
-        "doesnt",
-        "fight",
-        "math",
-        "news",
-        "openai",
-        "publishers",
-        "says"
-      ],
-      "n": "openai says news publishers math doesnt add up in chatgpt copyright fight",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T07:01:03.624910+00:00",
-      "k": [
-        "delivery",
-        "founders",
-        "newest",
-        "project",
-        "robot",
-        "shape",
-        "shifting",
-        "zoox"
-      ],
-      "n": "zoox co founders newest project is a shape shifting delivery robot",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T07:01:03.624910+00:00",
-      "k": [
-        "anthropic",
-        "claudes",
-        "companys",
-        "former",
-        "hit",
-        "researcher",
-        "says",
-        "share"
-      ],
-      "n": "former anthropic researcher says claudes share of the companys ai r d hit 26",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T07:01:03.624910+00:00",
-      "k": [
-        "1700",
-        "artificial",
-        "era",
-        "intelligence",
-        "open",
-        "show",
-        "since",
-        "timeline"
-      ],
-      "n": "show hn ai era an open timeline of artificial intelligence since 1700",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T07:01:03.624910+00:00",
-      "k": [
-        "c2pa",
-        "checking",
-        "detector",
-        "googles",
-        "metadata",
-        "now",
-        "synthid"
-      ],
-      "n": "googles synthid detector is checking for c2pa metadata now",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T12:01:05.433983+00:00",
-      "k": [
-        "alert",
-        "heres",
-        "launching",
-        "scam",
-        "tool",
-        "whatsapp",
-        "works"
-      ],
-      "n": "whatsapp is launching a scam alert tool heres how it works",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T12:01:05.433983+00:00",
-      "k": [
-        "crack",
-        "elite",
-        "hackers",
-        "models",
-        "rely",
-        "share",
-        "software",
-        "they",
-        "unreleased",
-        "use",
-        "you"
-      ],
-      "n": "elite hackers share how they use unreleased ai models to crack the software you rely on",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T12:01:05.433983+00:00",
-      "k": [
-        "2027",
-        "amid",
-        "battles",
-        "delays",
-        "device",
-        "first",
-        "launch",
-        "legal",
-        "openai"
-      ],
-      "n": "openai delays first device launch to 2027 amid legal battles",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T12:01:05.433983+00:00",
-      "k": [
-        "astra",
-        "gpt",
-        "launches",
-        "mode",
-        "openai",
-        "persistent"
-      ],
-      "n": "openai launches gpt 6 3 astra with persistent mode",
-      "p": [
-        "gpt6"
-      ]
-    },
-    {
-      "fecha": "2026-12-12T12:01:05.433983+00:00",
-      "k": [
-        "amid",
-        "calls",
-        "growing",
-        "launches",
-        "model",
-        "openai",
-        "race",
-        "slow"
-      ],
-      "n": "openai launches new model amid growing calls to slow ai race",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T12:01:05.433983+00:00",
-      "k": [
-        "2027",
-        "all",
-        "eyeing",
-        "ipo",
-        "misses",
-        "nearly",
-        "november",
-        "openai",
-        "reportedly",
-        "still",
-        "targets",
-        "while"
-      ],
-      "n": "openai reportedly misses nearly all november targets while still eyeing a 2027 ipo",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T12:01:05.433983+00:00",
-      "k": [
-        "anthropics",
-        "first",
-        "investor",
-        "just",
-        "labs",
-        "major",
-        "need",
-        "over",
-        "profits",
-        "putting",
-        "reportedly",
-        "safety",
-        "stop",
-        "warns"
-      ],
-      "n": "anthropics first major investor reportedly warns ai labs are putting profits over safety we just need to stop",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T12:01:05.433983+00:00",
-      "k": [
-        "amodei",
-        "anthropic",
-        "billionand",
-        "china",
-        "chips",
-        "daniela",
-        "fighting",
-        "huang",
-        "jensen",
-        "nvidia",
-        "over",
-        "still",
-        "took"
-      ],
-      "n": "anthropic s daniela amodei took nvidia s 10 billionand is still fighting jensen huang over chips for china",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T12:01:05.433983+00:00",
-      "k": [
-        "250",
-        "about",
-        "alibaba",
-        "alibabas",
-        "billion",
-        "cap",
-        "deepseek",
-        "does",
-        "entire",
-        "ipo",
-        "leave",
-        "market",
-        "more",
-        "plans",
-        "than",
-        "where"
-      ],
-      "n": "deepseek plans an ipo at about 250 billion more than alibabas entire market cap so where does that leave alibaba",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T12:01:05.433983+00:00",
-      "k": [
-        "amid",
-        "amodei",
-        "anthropic",
-        "ceo",
-        "china",
-        "chip",
-        "controversy",
-        "daniela",
-        "issue",
-        "nvidia",
-        "real",
-        "sales",
-        "says"
-      ],
-      "n": "anthropic s daniela amodei says china chip sales are the real issue amid nvidia ceo controversy",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T12:01:05.433983+00:00",
-      "k": [
-        "achieved",
-        "amodei",
-        "anthropics",
-        "capture",
-        "czar",
-        "dario",
-        "david",
-        "former",
-        "has",
-        "regulatory",
-        "sacks",
-        "trumps",
-        "warns",
-        "washington"
-      ],
-      "n": "anthropics dario amodei has achieved regulatory capture of washington warns trumps former ai czar david sacks",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T12:01:05.433983+00:00",
-      "k": [
-        "benchmark",
-        "creation",
-        "fifteen",
-        "game",
-        "minute",
-        "one",
-        "shot"
-      ],
-      "n": "one shot fifteen minute game creation as an ai benchmark",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T12:01:05.433983+00:00",
-      "k": [
-        "budget",
-        "charm",
-        "fan",
-        "films",
-        "have",
-        "human",
-        "low",
-        "none",
-        "predecessors",
-        "their"
-      ],
-      "n": "ai fan films have none of their low budget predecessors human charm",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T12:01:05.433983+00:00",
-      "k": [
-        "abandonada",
-        "ahora",
-        "aldea",
-        "anos",
-        "argentina",
-        "asturiana",
-        "casa",
-        "emigro",
-        "esta",
-        "horreo",
-        "nacio",
-        "palmira"
-      ],
-      "n": "palmira 89 anos nacio en un horreo de una aldea asturiana emigro a argentina y ahora su casa esta abandonada",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T17:01:09.282999+00:00",
-      "k": [
-        "anthropic",
-        "apple",
-        "break",
-        "elite",
-        "hackers",
-        "help",
-        "java",
-        "models",
-        "now",
-        "openai",
-        "say",
-        "software",
-        "them",
-        "unreleased"
-      ],
-      "n": "elite hackers say unreleased openai and anthropic models now help them break apple and java software",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T17:01:09.282999+00:00",
-      "k": [
-        "asked",
-        "boy",
-        "build",
-        "carbon",
-        "emulator",
-        "game",
-        "gemini",
-        "scratch",
-        "working"
-      ],
-      "n": "i asked gemini 4 carbon to build a working game boy emulator from scratch",
-      "p": [
-        "gemini4"
-      ]
-    },
-    {
-      "fecha": "2026-12-12T17:01:09.282999+00:00",
-      "k": [
-        "250b",
-        "deepseek",
-        "ipo",
-        "market",
-        "star",
-        "targets"
-      ],
-      "n": "deepseek targets 250b ipo on star market",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T17:01:09.282999+00:00",
-      "k": [
-        "anthropics",
-        "billion",
-        "brown",
-        "children",
-        "million",
-        "nearly",
-        "pledges",
-        "shares",
-        "tom"
-      ],
-      "n": "anthropics tom brown pledges 2 4 billion in shares for nearly 20 million children",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T17:01:09.282999+00:00",
-      "k": [
-        "2027",
-        "anthropic",
-        "biggest",
-        "could",
-        "here",
-        "ipo",
-        "ipos",
-        "openai",
-        "spacex",
-        "taught"
-      ],
-      "n": "openai could be the biggest ipo of 2027 here s what the anthropic and spacex ipos taught me",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T17:01:09.282999+00:00",
-      "k": [
-        "anthropics",
-        "calls",
-        "first",
-        "investor",
-        "major",
-        "models",
-        "pause",
-        "training"
-      ],
-      "n": "anthropics first major investor calls for pause on training new ai models ft",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T17:01:09.282999+00:00",
-      "k": [
-        "brin",
-        "cafes",
-        "chatgpt",
-        "done",
-        "gem",
-        "google",
-        "physics",
-        "planned",
-        "sergey",
-        "study",
-        "thought",
-        "until",
-        "was"
-      ],
-      "n": "sergey brin planned to study physics in cafes and thought he was done with google until the chatgpt gem",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T17:01:09.282999+00:00",
-      "k": [
-        "anthropic",
-        "data",
-        "finds",
-        "google",
-        "group",
-        "openai",
-        "rely",
-        "same",
-        "small",
-        "study",
-        "suppliers"
-      ],
-      "n": "openai google and anthropic rely on the same small group of data suppliers study finds",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T17:01:09.282999+00:00",
-      "k": [
-        "claude",
-        "descubierto",
-        "enano",
-        "estudiante",
-        "planeta",
-        "potencial",
-        "sistema",
-        "solar"
-      ],
-      "n": "un estudiante ha descubierto un potencial planeta enano del sistema solar con claude",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T17:01:09.282999+00:00",
-      "k": [
-        "closing",
-        "created",
-        "have",
-        "peril",
-        "risks",
-        "security",
-        "window"
-      ],
-      "n": "ai security risks have created a closing window of peril",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-12T22:01:03.122156+00:00",
-      "k": [
-        "bunch",
-        "just",
-        "math",
-        "openai",
-        "released",
-        "solutions"
-      ],
-      "n": "openai just released a bunch of new math solutions",
-      "p": []
-    },
     {
       "fecha": "2026-12-12T22:01:03.122156+00:00",
       "k": [
@@ -8856,7 +8359,508 @@
       ],
       "n": "chatgpt helped a man fight airbnb but his use of ai could cost him",
       "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "conversations",
+        "duplex",
+        "frontier",
+        "gemini",
+        "live",
+        "natural",
+        "pushing"
+      ],
+      "n": "pushing the frontier of natural conversations with gemini live 1 and gemini live duplex 1",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "february",
+        "filing",
+        "ipo",
+        "launch",
+        "openai",
+        "spring",
+        "weighs"
+      ],
+      "n": "openai weighs february filing to launch spring ipo",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "audio",
+        "gemini",
+        "google",
+        "immersive",
+        "notebook",
+        "out",
+        "overviews",
+        "rolling"
+      ],
+      "n": "google is rolling out immersive audio overviews for gemini notebook",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "after",
+        "audio",
+        "days",
+        "gemini",
+        "google",
+        "just",
+        "last",
+        "launches",
+        "live",
+        "model",
+        "upgraded"
+      ],
+      "n": "google launches upgraded gemini live 1 just 14 days after its last audio model",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "big",
+        "finally",
+        "giving",
+        "glasses",
+        "meta",
+        "muse",
+        "out",
+        "rolling",
+        "upgrade"
+      ],
+      "n": "muse is finally rolling out to meta ai glasses and its giving meta ai a big upgrade",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "can",
+        "glasses",
+        "metas",
+        "muse",
+        "now",
+        "smart",
+        "talk",
+        "you"
+      ],
+      "n": "you can talk to muse on metas ai smart glasses now",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "cyber",
+        "cybersecurity",
+        "gemini",
+        "google",
+        "model",
+        "out",
+        "partners",
+        "rolls",
+        "select"
+      ],
+      "n": "google rolls out new gemini cybersecurity model to select cyber partners",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "agrees",
+        "anthropic",
+        "billion",
+        "chip",
+        "daily",
+        "digest",
+        "google",
+        "settlement",
+        "talks"
+      ],
+      "n": "daily digest google agrees to 1 billion settlement anthropic in 17 billion chip talks",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "anthropic",
+        "bet",
+        "investors",
+        "latest",
+        "openais",
+        "remains",
+        "round",
+        "safer",
+        "see",
+        "unfilled"
+      ],
+      "n": "openais latest round remains unfilled as investors see anthropic as a safer bet",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "agent",
+        "cybersecurity",
+        "cyera",
+        "focused",
+        "raises",
+        "safety",
+        "startup"
+      ],
+      "n": "cyera a cybersecurity startup focused on agent safety raises 1b",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "date",
+        "ipo",
+        "openai",
+        "report",
+        "spring",
+        "targeting"
+      ],
+      "n": "openai targeting spring ipo date report",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "acquires",
+        "acquisition",
+        "cognition",
+        "cyber",
+        "many",
+        "months",
+        "second",
+        "zellic"
+      ],
+      "n": "cognition acquires zellic its second cyber acquisition in as many months",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "billion",
+        "cost",
+        "googles",
+        "hard",
+        "just",
+        "schools",
+        "search",
+        "stance"
+      ],
+      "n": "googles hard stance on ai search in schools just cost it 1 billion",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "anthropic",
+        "billion",
+        "buy",
+        "chips",
+        "nvidia",
+        "talks"
+      ],
+      "n": "anthropic in talks to buy 17 billion in nvidia chips",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "acelerando",
+        "anticopia",
+        "ayudado",
+        "ciberataques",
+        "estan",
+        "hdmi",
+        "proteccion",
+        "saltarse",
+        "solo",
+        "tambien"
+      ],
+      "n": "con la ia no solo se estan acelerando los ciberataques tambien ha ayudado a saltarse la proteccion anticopia del hdmi",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "against",
+        "chatgpt",
+        "county",
+        "floridas",
+        "judge",
+        "lawsuit",
+        "moves",
+        "openai",
+        "out",
+        "rural",
+        "small"
+      ],
+      "n": "judge moves floridas lawsuit against openai chatgpt out of small rural county",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "175",
+        "2027",
+        "anthropic",
+        "gives",
+        "morgan",
+        "pick",
+        "price",
+        "stanley",
+        "stock",
+        "target",
+        "top"
+      ],
+      "n": "morgan stanley gives 175 price target for anthropic as top ai stock pick for 2027",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "alerta",
+        "algunos",
+        "ciberataques",
+        "controles",
+        "coordinan",
+        "demanda",
+        "eluden",
+        "han",
+        "llegado",
+        "modelos",
+        "publico"
+      ],
+      "n": "algunos modelos de ia no han llegado al publico una demanda alerta de que eluden controles y coordinan ciberataques",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "fight",
+        "foreigners",
+        "lured",
+        "russia",
+        "silicon",
+        "tools",
+        "ukraine",
+        "using",
+        "valley"
+      ],
+      "n": "russia lured foreigners to fight in ukraine using silicon valley s ai tools",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "cap",
+        "computing",
+        "four",
+        "google",
+        "meta",
+        "openai",
+        "power",
+        "spacex",
+        "states",
+        "sue"
+      ],
+      "n": "four states sue openai google meta and spacex to cap ai computing power",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "attack",
+        "bitcoin",
+        "chinese",
+        "cryptographyshould",
+        "holders",
+        "openai",
+        "researcher",
+        "uses",
+        "worried"
+      ],
+      "n": "chinese researcher uses openai to attack bitcoin s cryptographyshould holders be worried",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "age",
+        "anthropic",
+        "can",
+        "everywhere",
+        "except",
+        "famous",
+        "money",
+        "more",
+        "paradox",
+        "pocket",
+        "research",
+        "reverses",
+        "see",
+        "solow",
+        "you",
+        "your"
+      ],
+      "n": "you can see the ai age everywhere except more money in your pocket how anthropic research reverses the famous solow s paradox",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "assistants",
+        "auto",
+        "benchmark",
+        "finds",
+        "foresee",
+        "get",
+        "insurance",
+        "just",
+        "labs",
+        "market",
+        "prices",
+        "shopping",
+        "sonata"
+      ],
+      "n": "ai assistants shopping for auto insurance get prices from just 14 of the market foresee and sonata labs benchmark finds",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "ags",
+        "dont",
+        "frontier",
+        "laws",
+        "need",
+        "rein",
+        "say",
+        "state",
+        "they"
+      ],
+      "n": "state ags say they dont need new laws to rein in frontier ai",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "agents",
+        "anticipate",
+        "needs",
+        "scared",
+        "starting"
+      ],
+      "n": "my ai agents are starting to anticipate my needs and im scared",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "huang",
+        "jensen",
+        "scandal",
+        "timeline",
+        "unfolding"
+      ],
+      "n": "the unfolding jensen huang scandal a timeline",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "duplex",
+        "gemini",
+        "live"
+      ],
+      "n": "gemini live 1 and gemini live duplex 1",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "autonoma",
+        "brindis",
+        "conduccion",
+        "europa",
+        "sol",
+        "tesla"
+      ],
+      "n": "la conduccion autonoma de tesla en europa es un brindis al sol",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "alpogeanonclaude",
+        "beyond",
+        "dropped",
+        "further",
+        "theorems"
+      ],
+      "n": "further theorems beyond the 41 dropped by alpogeanonclaude",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "adds",
+        "agents",
+        "backend",
+        "bringing",
+        "browser",
+        "frontend",
+        "into",
+        "logfire",
+        "observability",
+        "one",
+        "pydantic",
+        "trace"
+      ],
+      "n": "pydantic logfire adds frontend observability bringing the browser backend and ai agents into one trace",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "allow",
+        "force",
+        "google",
+        "plan",
+        "schools",
+        "scraps",
+        "search",
+        "summaries",
+        "use"
+      ],
+      "n": "google scraps plan to force schools to allow ai summaries to use search",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-16T22:01:08.465061+00:00",
+      "k": [
+        "after",
+        "ftc",
+        "google",
+        "let",
+        "off",
+        "schools",
+        "search",
+        "settlement",
+        "switch",
+        "will"
+      ],
+      "n": "google will let schools switch off ai in search after 1b ftc settlement",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-16T17:01:20.421754+00:00"
+  "ultima_pasada": "2026-12-16T22:01:08.465061+00:00"
 }
