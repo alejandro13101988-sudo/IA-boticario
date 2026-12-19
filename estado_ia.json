@@ -2773,7 +2773,21 @@
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEo4RWVjNXRGUTFMVk1QN0tKb2Rsd2FhaDZpZ2FkTWRsMUQ1alVJcmJpV0FJdVpLMWxGRXZpTVZhTHFtdzdrUDdGdmlnTmN5WDljMEdQT0JPdFlnQjJ1RWpjWXkyNjNtRm9mc3lmVVd4bTVmVzRDUUpMcDdrZS1qYVpXWnRoX0tXOFFRSmg5UmV3NlhB?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXEyN09kTXpwNFB0VjR1clpjV2prUTZBQTFNcWZTTHUwdWNObnJjb1dKYUNtUkdYYkJfXy1YYXlRSUotMmNZaTdqYjdQVnRJTXQxVEpsQ0VGbVczZ3pfdm5qTVdBLTZtMTVHSlNEdERBTTRScjU1aUtFV1JRM2dqOTZCeFdtNkRscnUyMjBCMjBJakdoc0lQcmxHUQ?oc=5",
     "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "https://modulovalue.com/blog/bugs-in-a-verified-parser"
+    "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEQzMU00d19TS2Q3V2RkVThpRkFzVU9IRURwdEJIdG5uRnBaV0RnUUhyRklHM3ViSlJsbXlvaVcwbXk0MmJZdmY1dlZfcGxOWGRLQWRQLWxmaWtCYzJPcUNRRWlFcXN2XzRveHRNSjJXdU1tYW10eklaZl80Qmd4S0N5eTVQZlQzaFFMdk92NG9Ua2NtU0N1bjctYWxSOWVyeGl5MTF1SXE5aTRDcFVsTjd3?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnlWcEdncm9xWUVhd3BhOHZEdEg0bm8zOEFlQWVXLVBoX25Eb3BtLXoyT0o2ZTJtRXAtMHc1OUVsdnJ0THhDeDVYVjl5d1prRDA1RkttQkFvNTlNUGJGMUN0dnB4eG9vRHJodGZNUnowamJ5WW9SZElteE4yelhtbndjd21id3hBWFZ6OHYzTDRPQWdhT3dqOE1Ed3d3ZVFxakE?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2dQeFlKNkY5SndZaHNxV2pQUml2MFRKVjV5ZFlyVGJaQmpMS2dRQS1QbHV0cEpheC1rdE85MHYxNEkySlEzT3hQOFA0Z0gwMFE1cTF2UDJnRzAtVU1Ca3JIbDBrTjEteXVMMzJSR2pxbjY1cmFFek9WdTlYUFRFSHJkekJsQXliWm1jc2JITVNmeGVDUGF4NVAxRWxhcDF6NWlkb05HT1FMajFvNTE0WHJwU1F5WHPSAbYBQVVfeXFMTVRFRDllei1lTGpUUVJqVktCX3dmU09QV054U01UQmxocjBVZEFhY1ZiQ3k2RTVGUDd0VmtZeG1fWjNiTTMyZWUyNGpFVHlKaEJyQlFJb09XTmxjUFFHZU5Ja1EtcjM2RGNiTmJ1Y0hwanRraGdnTmJxaEVhVWZyMnc1UW5MTHpXRFZ4OGZVaVdaSmt3Z081dVBpSUYwbExIZktXYWhfeE5ZQkNncTBoSTVVZDJWb1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd2RPRzRybWxVMV9zVDltc3ZDMHJHTEFhM1h0WWpvb20zenltRGhmcE1ORXNtenJFaENwdW9ZVHRLMDNKTUxuSzJ4ZHpzbXh2dnBFeEJiM1NLQ2wtZUJGcVF6aEw0SzV0ZnZiSFBjWHI3bzI2UXRZcHhoWk1aVFo2Yy13QTd6dmNMNEwxbmo0MHlUX0RESnktVzZLWm5teFhZR2fSAacBQVVfeXFMTmhNSi01azc1SlhVazRGS3lqQUxtVERGMVRwellneWdOdGxzNk4teXRZRDJ1Nzd5Rk8yclNOS0h6VTNDU3hkblQ0cHJsV1JfWVdYT3otLVo5djRmaFpMS3phcHp1ZDNNbkx6bGJXQ2Rpa0lHaWZBUnFYS1FHZ0tCVER0WWJVNDhKT1ByN083YlVwZ3lfWVh0YUtBcmJjdDRDWndyTlJDTkU?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVJROXNRM29RT2k2S2tyZGtBRS1GUE9Bb0VhZG1CY1ZWS1pJRWdSMExsbW16cXZ1amRjS0FLUXdKT01scGJpVndrZldKSU5GclRtalZHclV2Mzl3WXpESERIakJCX0VreEUwdzg2bGNZc0p3UUl1VTRpZnhyRXExOFU2cGprTjhMWDRlZF9aek9BdDhjaGhtOXcyWmJCbURXQk1hdFlLOA?oc=5",
+    "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
+    "https://www.wired.com/story/dune-ai-weapons-warfare",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVN0SnVhR201M01qeVpibUlaWnhpWkpmaG1HRTRqdzdRM3dNblcwN2x6RnF6SWtiS1J0WW9xRjlVT1JrcVNjd3c3ZktPb1R6eW5UWHMxOVB4TDU4MkxYOGtYZGlYWjA2VWdobmVhSnBReHNlVDZoMGg2d1N0ODR2Q1NremRwTWdaRzNnUVFXR3NFbFdnVlgtdmJ1TEFRQ3RvU2lZSFhKVzhEMTFIVXlpSW5VNXhxbkNIbmZSYmZiQkg0SXdlRDJqMUlMNHJvZDFqb1N4ZnNn?oc=5",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBiWllwQi1hb3htdnd1UFlvcEtiT1E1TDEyaTBDNDV4N2pZZ1FXTDRUU2hnWEFvdmp5UGdF?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQUtKb3dLNEJHT1IybUxJd1d2RElhRnQ4LW4wVFJVRm9sX2I5aHdyUTVXZVZFTi1MWTYyNzRYV1ZDRUg3ajZOQmY2NWphZ08yRkVMSHd2SldvWjc1NW11ZmVCSVRDNkM3ejV1WUFPMUZnVm5nZFJhZm1mNWU2VGlac2lvVFpvdTdKRFFTUXkyT0k4dnQyWUQ5Vzd3bzhBVFF5NGUwVXFQSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdjBvVlVsaXdlXzJ3dnpkR0RvQ3BQTXFGaU9iYU5lNHRuNkpsZzdKVUIxX2htbTdqQThlb3FPUzVzWld6dy00NHdtQUZXaFdKdnp4NDJWZHJhQmd0SWE1S2ktTUg5ZG9FQ0N5LTNrNUdwUTlUdUtJelE0UEpHMkFpOVkyZVFfempzeTczbmhCMm9UUjZrYlNublpFZHN6OVNGaTY4elpoaHFNX2tvZFpUZ1YyYXBScHU1emVZ?oc=5",
+    "https://www.genbeta.com/hogar/joan-fontanero-18-anos-experiencia-diga-que-diga-normativa-no-te-voy-a-forrar-tuberias-reforma",
+    "https://www.xataka.com/robotica-e-ia/ia-anthropic-han-descubierto-utilidad-algo-que-jack-dorsey-creia-innecesario-cargos-intermedios-burocracia",
+    "https://mlnews.fyi/"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -2783,216 +2797,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-15T17:01:08.096744+00:00",
-      "k": [
-        "analyst",
-        "anthropic",
-        "consumer",
-        "device",
-        "ipo",
-        "looks",
-        "openai",
-        "separate"
-      ],
-      "n": "openai s consumer device looks to separate it from anthropic s ipo analyst",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T17:01:08.096744+00:00",
-      "k": [
-        "200",
-        "agent",
-        "anthropic",
-        "breaches",
-        "linked",
-        "million",
-        "openai",
-        "raises",
-        "rogue",
-        "startup",
-        "testing"
-      ],
-      "n": "ai testing startup linked to openai anthropic rogue agent breaches raises 200 million",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T17:01:08.096744+00:00",
-      "k": [
-        "anthropic",
-        "banks",
-        "buy",
-        "coverage",
-        "ipo",
-        "ratings",
-        "start",
-        "underwrote"
-      ],
-      "n": "banks that underwrote anthropic ipo start coverage with buy ratings",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T17:01:08.096744+00:00",
-      "k": [
-        "after",
-        "agents",
-        "allow",
-        "blocked",
-        "cma",
-        "instinct",
-        "orders",
-        "other",
-        "uks",
-        "whatsapp"
-      ],
-      "n": "uks cma orders whatsapp to allow other ai agents after it blocked instinct",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T17:01:08.096744+00:00",
-      "k": [
-        "2026",
-        "anthropic",
-        "but",
-        "down",
-        "ipo",
-        "mixed",
-        "newcomers",
-        "now",
-        "other",
-        "posted",
-        "results",
-        "spacex",
-        "they",
-        "where",
-        "winds"
-      ],
-      "n": "where are they now spacex and anthropic up as 2026 winds down but other ipo newcomers posted mixed results",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T17:01:08.096744+00:00",
-      "k": [
-        "advanced",
-        "agency",
-        "artificial",
-        "calls",
-        "federal",
-        "intelligence",
-        "openai",
-        "regulate"
-      ],
-      "n": "openai calls for new us federal agency to regulate advanced artificial intelligence",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T17:01:08.096744+00:00",
-      "k": [
-        "agency",
-        "federal",
-        "leaders",
-        "openais",
-        "pushing",
-        "regulate",
-        "tech"
-      ],
-      "n": "openais leaders are pushing for a new federal agency to regulate ai tech",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T17:01:08.096744+00:00",
-      "k": [
-        "checks",
-        "congress",
-        "deepseek",
-        "download",
-        "flash",
-        "model",
-        "upgrades",
-        "weighs"
-      ],
-      "n": "deepseek upgrades v4 1 flash as congress weighs model download checks",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T17:01:08.096744+00:00",
-      "k": [
-        "altman",
-        "brockman",
-        "openai",
-        "push",
-        "regulation",
-        "shape",
-        "try"
-      ],
-      "n": "openai s altman brockman try to shape dc s ai regulation push",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T17:01:08.096744+00:00",
-      "k": [
-        "bot",
-        "costs",
-        "hardware",
-        "have",
-        "helping",
-        "isnt",
-        "says",
-        "traffic",
-        "tripled",
-        "wikimedia"
-      ],
-      "n": "wikimedia says its hardware costs have tripled and ai bot traffic isnt helping",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T17:01:08.096744+00:00",
-      "k": [
-        "about",
-        "ceo",
-        "get",
-        "glp",
-        "good",
-        "her",
-        "kaling",
-        "mindy",
-        "paid",
-        "ros",
-        "says",
-        "should",
-        "talk"
-      ],
-      "n": "good for her ros ceo says mindy kaling should get paid to talk about glp 1s",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T17:01:08.096744+00:00",
-      "k": [
-        "app",
-        "back",
-        "belfiore",
-        "exec",
-        "former",
-        "joe",
-        "microsoft"
-      ],
-      "n": "former microsoft exec joe belfiore is back with a new ai app",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T17:01:08.096744+00:00",
-      "k": [
-        "context",
-        "engineering",
-        "evolving",
-        "harnesskg",
-        "hypergraph",
-        "llm",
-        "memory"
-      ],
-      "n": "harnesskg evolving hypergraph memory for llm context engineering",
-      "p": []
-    },
     {
       "fecha": "2026-12-15T17:01:08.096744+00:00",
       "k": [
@@ -9085,7 +8889,221 @@
       ],
       "n": "three bugs in anthropic s verified rattle parser",
       "p": []
+    },
+    {
+      "fecha": "2026-12-19T12:01:12.785634+00:00",
+      "k": [
+        "anthropic",
+        "biopharmas",
+        "claude",
+        "conjectures",
+        "launches",
+        "losers",
+        "more",
+        "winners"
+      ],
+      "n": "anthropic launches claude conjectures biopharmas winners and losers and more",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-19T12:01:12.785634+00:00",
+      "k": [
+        "cheaper",
+        "com",
+        "faster",
+        "gemini",
+        "google",
+        "gsmarena",
+        "heavy",
+        "helium",
+        "introduces",
+        "model",
+        "news",
+        "workloads"
+      ],
+      "n": "google introduces gemini helium a faster and cheaper model for heavy workloads gsmarena com news",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-19T12:01:12.785634+00:00",
+      "k": [
+        "gemini",
+        "google",
+        "helium",
+        "high",
+        "launches",
+        "volume",
+        "workflows"
+      ],
+      "n": "google launches gemini helium for high volume ai workflows",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-19T12:01:12.785634+00:00",
+      "k": [
+        "anthropic",
+        "arm",
+        "below",
+        "but",
+        "far",
+        "high",
+        "jumps",
+        "june",
+        "partnership",
+        "sits",
+        "stock"
+      ],
+      "n": "arm stock jumps 11 on anthropic partnership but sits far below its june high",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-19T12:01:12.785634+00:00",
+      "k": [
+        "advierte",
+        "caja",
+        "chernobil",
+        "cientifico",
+        "dimite",
+        "gemini",
+        "google",
+        "investigaba",
+        "nanda",
+        "neel",
+        "negra"
+      ],
+      "n": "neel nanda el cientifico de google que investigaba la caja negra de gemini dimite y advierte de un chernobil de la ia",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-19T12:01:12.785634+00:00",
+      "k": [
+        "all",
+        "dune",
+        "hates",
+        "should",
+        "universe",
+        "weapons"
+      ],
+      "n": "the dune universe hates ai weapons we all should",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-19T12:01:12.785634+00:00",
+      "k": [
+        "anthropic",
+        "case",
+        "four",
+        "halt",
+        "heres",
+        "high",
+        "legal",
+        "openai",
+        "others",
+        "risk",
+        "states",
+        "sue"
+      ],
+      "n": "four states sue anthropic openai and others to halt high risk ai heres the legal case",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-19T12:01:12.785634+00:00",
+      "k": [
+        "advanced",
+        "anthropic",
+        "assisting",
+        "claude",
+        "mobile",
+        "news",
+        "research",
+        "restrict"
+      ],
+      "n": "anthropic to restrict claude from assisting with advanced ai research news mobile",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-19T12:01:12.785634+00:00",
+      "k": [
+        "anthropic",
+        "needs",
+        "not",
+        "now",
+        "preview",
+        "rattle",
+        "replace",
+        "research",
+        "rust",
+        "still",
+        "unmaintained",
+        "will"
+      ],
+      "n": "will anthropic s rattle replace rust not now it s an unmaintained research preview that still needs rust",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-19T12:01:12.785634+00:00",
+      "k": [
+        "anthropic",
+        "driving",
+        "exodus",
+        "google",
+        "leaving",
+        "openai",
+        "researchers"
+      ],
+      "n": "ai researchers are leaving google openai and anthropic what s driving the exodus",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-19T12:01:12.785634+00:00",
+      "k": [
+        "anos",
+        "diga",
+        "experiencia",
+        "fontanero",
+        "forrar",
+        "joan",
+        "normativa",
+        "reforma",
+        "tuberias",
+        "voy"
+      ],
+      "n": "joan fontanero con 18 anos de experiencia diga lo que diga la normativa no te voy a forrar las tuberias en una reforma",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-19T12:01:12.785634+00:00",
+      "k": [
+        "algo",
+        "anthropic",
+        "burocracia",
+        "cargos",
+        "creia",
+        "descubierto",
+        "dorsey",
+        "han",
+        "innecesario",
+        "intermedios",
+        "jack",
+        "utilidad"
+      ],
+      "n": "la ia de anthropic han descubierto la utilidad de algo que jack dorsey creia innecesario los cargos intermedios y la burocracia",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-19T12:01:12.785634+00:00",
+      "k": [
+        "content",
+        "hacker",
+        "learning",
+        "machine",
+        "news",
+        "related",
+        "show"
+      ],
+      "n": "show hn ml news hacker news for machine learning related content",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-19T07:01:06.575028+00:00"
+  "ultima_pasada": "2026-12-19T12:01:12.785634+00:00"
 }
