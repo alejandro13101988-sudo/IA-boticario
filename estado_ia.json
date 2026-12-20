@@ -2832,251 +2832,38 @@
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemZ4ZEdqVDFRWEdGZHQ1N01BTlFROFZlVzFIcHZIQjY2SFFUczZtRzZQdXMyYkNHdDRBdFBpbWN5WFdrZWs4SnYtU2plWklQeURCbzZvdjJhaUcyeTNyRzlyUE00R09oRWFzdHFkeDBkaXVxN19SVTZyU1hiT1BuVVFQSFBxc2RxcnhJNVN4Yl9WRkJVczV6TUJQNGN0V2s?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOajl4SGdtNTRUUWo5ZGxSVUpxTzkxbXU2UnhsMHlWaUZSdkt6RHZOd2paTmlRc3J3d2NWTW9uUEVaU1ZvRzRSbjRsU1d4WE40ZXZWV0hRRHh1V3pqMk1xTk9QOUgtVHZuTWdQZy1CeXluVDlRa1NXQl9tR2JLS2x0OVJLZFhWSi1reHdscm1ZYw?oc=5",
-    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
+    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSk9BRWwtVVNsNE9yYk1TSjVTQ0dnTGpHOExJMkJDVDY3dVBiTW0wZkZVVmdiVEhWQ0pGMnoxenQ4blg0UTUyQUo1azZVX01Nd0s4VF95aEFrbjRVOTBmSVlDY3B6SGtmaF9TaXA1bHVyRk9YajRiMjVqTDV5dUd0VXJBVEMtZFlYQ0J5bmk5cw?oc=5",
+    "https://compute.cheap/models/deepseek-v4-1-flash",
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMjVKdkxRZGFHUzRvQ01zMWRFZkpPbkVsZWFaeHRGYXpZb05mSkNpcUVNTXhPS1JkeklFT3JUenNlRzN5RmFnNGNqVWVBVnloNXRFTXdJSkFGSWU4ZXdSTkVMUHF4OVpXLUdDTUpkM3hBSm1LQ1JmRDZWdmFEYlVNZTh2Zlk1SmdleXhmWXB3N2p1RGFaY2tQVC1NYWU1SnhFTno5NXR4WWowTFZtWHZ4RFVmVkxPeFpJTnZ2Z0hDUW5tYmQxb0psRjlHSGNOVVotTVI4dWtZRHlwZjVHNXI2cnlhVzI0UHVISFZXT3JvQU9HWVHSAfgBQVVfeXFMTVlQWkxnRXNFSHRodVZDRHFQM0FJY1AyenNmYlUyMEhDd1ppRk1CUi1vT0xuSVZUb0dzdmdhRkNGYVZGREpJeDk4NG1BNVIyRTdmNTJ0bXpXUmNXbHBkOG5rc0xaaWtJY1VOcF93alp4dWh4cGwyQm0teXY4blI0RWtMc0NqREw3eG1QRHcyVHlLa2RTTXB6SThFZmVrZkJTeUMxS1JqdHh2WXZIVHBmUGNkOXQ5Ml90NTg1QlRJQkV0VFJrbHRKZk9VZGhMa09OQXhoaGZrMTU5cjduYkthSV9GSVRnQmhST08ydWRsdXR6a1ZnbTYwaUU?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWXFheXVsSDZ5S3I0empqZFc0aTNoMzBBdXVsNm83MzJIZ0tRand0Nm9IR2x1NGhiVk1MSzlPMk1nYWFGQkpMSjdhOTV4RWhzNnFJVWZhcVJmTF9IZTI0Tlpzbl9oTTVIZHB1YnpoY2xrNEJ4YnpRMEdPamQta2F5dWNia0tnSG8?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMzNNbUxPTHpoOGpDdjFESktMYjlTeG9PaGUzUVowYmp2ODU0djRjcjEwQzk4d0labDY1czU4RjR3Q3AzQTUzNVozcnh0OUpBNHZYR0pwSV9qRDA3VHpIcFUtMWJON0hrUzFkWk04OHdpZkdVZ1piQm56WVZkU1o0WUxXV01mQ2o1UVJr?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0pCU3A0bDF1THpBMUxDa0ZENUcxb2VsQWo2cWZ2cjV0ZWRjcHVvb2pFM1puNmdKaFhzeDlqelUtZnFXdlV1b003eFdUekptYnZIcXBiWnlndTdkNFhROUwwQnI0dEhUNG51TnEzZ3ZOUEtzQzJ2c2VVc2RtSFRZalp2YVBHcVNNYmdkNkFxM2cyM2wxb2J1X3BzQWp4a09ySkRmWWdKNA?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2x6V01YR05SMlcycFhKSTZPRzRadVgzMl9aX1RPZWV4aVYtMkpoN0NsU1VvYVQ4LW5mVWh1Q2VYdVJUcXZESXlqWGxFVFgycVEtYzhvS2t6b25RaVRfUEQ1MjE4NkdqZFJSM0J1SmlIWEhoek4yUUc2RTRscjFvLUtvSWJfWV8zSFVGUDB6RQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVNaUXNNMHBCbS0zRUhMMnpodmdXQ1Y5Qm1zTDFQZUJFekh1NF9jcndJNnNNUE8wX09mTDVqRndMQmIyWlp5aUEtTEQwZWdMV0FwMHhyV2FjcHFmVmp5S2xrUmVQUnd3OWFGMmxrZ3hIeDZqT25PZWtmaFF6TGZDZHFPZmhVVkxBV2c?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNmVWSGZLQlVtaUFKczZDSndCalhFR0NQTDBNYjFoMG52VmExNDVIcEg0NzdVWTlxUHpyYmZBZXBIV2xzeDMzbmJjV1pKOS1LMWpOSktyUl93RnpMcVR2U0hjWEhFbC1Db3o2d3ZVa0ZOYnVfNWZYTl9BbE03aWptNzFHZHdVYXRDXzc1amNNUEtWenZs?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd0lvRjlPOXNXV0ljbjc0RVZkOEk1WURKTl9SNUZDd2w3S3h2dzhNdW5heUcyVldsY3owUkNkWThRZ1BNbGVSbnJydWhaelBwelE2bndKc2FUTV9ncjdPVlRVdHQ2azN5c1dSX1F2OE5YLW5mOWtRN2NKVW1tU21aN3FQOGRrS01jMVh5Ym40LVFBZGMzaUZNU1JpZ3lWcVpUOTVERHZDTGpDcThuMUE1Zzl1UUVSeTRJMHc?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWYzNWNJaE1OUmlNVXVGQVZSUnRvMWNhQnBTUmtSWGUtQWV2eDhEWktNMDFRYWQtMHFERFhHQVhvWjVJdi13VDduM0ltcHdobVpUYVk3WnFLRDE4RTBqOXpZNWJLbmRjWC1Idmw2LVhWRl9YTlJBbjZTcENaVUc4aUZZMkp4dm1YT1BuZmNLajBnQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXBRQ0FpLW0zZWVLOEFtMDdKV3BfQW0wWkEySkllUWw5ek8yYVh4Ri10cE5BUkpMWjFKRzhfQXlDQVp3NU54bWhtLTdwUlNjM3BURW9vanZyQWZiQ3VuMi1pUTdaT3diUXNVd1pXNU1JazE5XzZ3V0xGbHpkSHYzUnNRXzhyLTdLaUc5U3YtMUlHN3d6NXIzNGZsc09QTlRqSDc4dEhn?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGl6V0ctOWx1QnRKb3dDVVVDT2lzR2dRRWswWmR4aVo2QjV5eW1hRTh5VU1rRVdzal9MeEZpeVRRV3FfSGJIOWxZZU1xYXF4RDN1R21vSVRLSkhtclU5b2dMMGxNRVB0VWU0eXhJaVl6enViQXh0Sjg4a0ZwSWF1UkxHOGdXMUlSckt0dkdOVjljbUl2cmh5MUVhN3UwUWRtei1SUDZfdjFhTzdqaVk3WGxHa19IOGRlU0wxdURFVWFsZTgwM1HSAcsBQVVfeXFMTXdfdnJ0dkJxSEt6bE1iU1B3dGtYbF9SZmo1NkU3SkQxaFlIdTgzdmtWT3BvWjFYOVJqTDZ4Sm9LeTF5SkZuMUtJNFNfWWpWd1dac0lHVUZGUXo0UVRQTnBoNjNremlRR01NeHE1Q3FMeDBvb1Fnc2hheDZza2JFRnFISS0weWUxbDM2ZV9RVVZaZ3kyY25MTWg1a1hTTWdCSmdkLVI5cUs0MTVZVEN6c0pIY095WmhvSGQxTWU3X05PdU1VcFYyZ2Q3cEE?oc=5",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSkxqSTVFcDI1VVpiTUtRdHZqRU1mbE5lYjRiN2RCTHI1eDNFd1hSM0NnZzJxNlR2MzVQSmZKODFmNDRNdUZRUGQzcW5HMWZsVHNhZlBTdTlXXzJ5LTJ2S0F6WXJfTWRhTlB0Z3B2ZUo4ZkpUSE9YNnlJc21KQjF4bzRkaUFfYkhPWUlNS0VjLWE5dDBlNHh5YjczaWpWSlFzenNrZXpRVDY2djZyUmJZU3RRaDZ2aF9IbG52UGxPRTA5R2hMaXRTMFQ1dVdoaTVMelFQb0I0RWJKQndBQlE?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVHEyODMzY3JFQ3R4NjNNQTV0d2ZoUldVby04N2JhaWNIWWs5QWUtWWJpOEdPOUdYcU5jZUhhMHJrUGMzMXFRMFFBU1QtZXVGT3VjY25kNmhWeWt6UzJBdEFSQ0p1RGtaNnhCbUtPSHp4UDNPa29aT3hEdTFWRnhlVV9VWXhmaHVr?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOGRVTGZJbmd6MXc4dm05cmNScU5LN19hb0xrUUVXN19pVFR3dWU2c3dWenNuT1B2eGZJYmxvZHBlbDFfVm5SU1NLWkFaZUR3amJZaTVnaGFKVlR1NjNIeXE0UFJVTUNJY0FjU0RyN0Ztb1dodGN6YW80WDk3T2p0VE5KOUJnVXpFUlJhWkpxV1EyOFcydE1Dd2pNVHNEcllGSTNjUmZrYXk?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHQ3VXROQ1AyMnoxWGFzbmZIeDFEY3N5Z0NRQUJoV0c1T2IwbE9mdkZ3M1Yyc3pIWE9hTXlyM1hNN2JjQ3RLd1VFN0otLUdualNSQVVSa3AwaGtkdm9IQS1SQW0wQkJGaF82SFZvSmhhZFRyV3NNS2pBaEtQay1LV0JLMEhzUGw3U0l1RGpLUW0yR2RaX2dkVWM1YW1UenktVFJMM1BaQkhteEtaVzVxejZfQlo?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UFQ1LU00Y25BbzJ4THhlMjJIRTlkVDh1ck1JOGMwakF4V01hUkNmakJLOVh4QU9zZ21TM2hXTmhrNUtTdDFnRVRFaEhZdkxrMndXUEpuYUhJQ3p2MDFUMUMxd2dXcUxqb3c?oc=5",
+    "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy",
+    "https://www.daniellitt.com/research-preview",
+    "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
   ],
   "fallos": {
-    "Google Noticias · Español": 2
+    "Google Noticias · Español": 2,
+    "Microsoft IA": 1
   },
   "fallos_avisados": [
     "Google Noticias · Español"
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-15T22:01:18.813357+00:00",
-      "k": [
-        "about",
-        "agent",
-        "decision",
-        "decisions",
-        "enough",
-        "fifth",
-        "hand",
-        "nemotron",
-        "nvidia",
-        "open",
-        "says",
-        "simple"
-      ],
-      "n": "nvidia says about a fifth of ai agent decisions are simple enough to hand to its open nemotron 3 5 decision",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T22:01:18.813357+00:00",
-      "k": [
-        "challenge",
-        "decision",
-        "first",
-        "jev",
-        "latest",
-        "model",
-        "nvidia",
-        "open",
-        "weight"
-      ],
-      "n": "nvidia is latest to challenge jev with its first open weight decision model",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T22:01:18.813357+00:00",
-      "k": [
-        "alcanzar",
-        "diez",
-        "dispositivo",
-        "kuo",
-        "millones",
-        "mostrado",
-        "objetivo",
-        "openai",
-        "primer",
-        "segun",
-        "todavia",
-        "unidades"
-      ],
-      "n": "openai todavia no ha mostrado su primer dispositivo su objetivo segun kuo alcanzar los diez millones de unidades",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T22:01:18.813357+00:00",
-      "k": [
-        "agents",
-        "coding",
-        "cyberattack",
-        "kind",
-        "targeting"
-      ],
-      "n": "a new kind of cyberattack is targeting coding agents",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T22:01:18.813357+00:00",
-      "k": [
-        "ads",
-        "app",
-        "based",
-        "cvs",
-        "health",
-        "info",
-        "mandatory",
-        "prescription",
-        "sells",
-        "trains",
-        "your"
-      ],
-      "n": "cvs s mandatory prescription app trains ai sells ads based on your health info",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T22:01:18.813357+00:00",
-      "k": [
-        "cuter",
-        "faster",
-        "get",
-        "homes",
-        "into",
-        "physical",
-        "robot",
-        "will"
-      ],
-      "n": "will a cuter robot get physical ai into homes faster",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T22:01:18.813357+00:00",
-      "k": [
-        "agents",
-        "busywork",
-        "into",
-        "problem",
-        "running"
-      ],
-      "n": "ai agents are running into a busywork problem",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T22:01:18.813357+00:00",
-      "k": [
-        "costs",
-        "demand",
-        "hardware",
-        "scraping",
-        "servers",
-        "strains",
-        "triples",
-        "while",
-        "wikipedias",
-        "woes"
-      ],
-      "n": "wikipedias ai woes hardware demand triples costs while scraping strains servers",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-15T22:01:18.813357+00:00",
-      "k": [
-        "before",
-        "generating",
-        "googles",
-        "lays",
-        "lyria",
-        "out",
-        "songs",
-        "structure"
-      ],
-      "n": "googles lyria 4 lays out a songs structure before generating it",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-16T07:01:10.091556+00:00",
-      "k": [
-        "hoping",
-        "iphone",
-        "moment",
-        "openai",
-        "tool",
-        "unveils",
-        "voice"
-      ],
-      "n": "openai unveils voice tool hoping for its iphone moment",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-16T07:01:10.091556+00:00",
-      "k": [
-        "after",
-        "brings",
-        "forcing",
-        "india",
-        "instinct",
-        "meta",
-        "muse",
-        "off",
-        "whatsapp"
-      ],
-      "n": "meta brings muse to india after forcing instinct off whatsapp",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-16T07:01:10.091556+00:00",
-      "k": [
-        "200m",
-        "auditors",
-        "goodfire",
-        "one",
-        "openais",
-        "raises",
-        "safety",
-        "valuation"
-      ],
-      "n": "goodfire one of openais safety auditors raises 200m at 2 1b valuation",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-16T07:01:10.091556+00:00",
-      "k": [
-        "900",
-        "anthropic",
-        "billion",
-        "catch",
-        "goldman",
-        "sachs",
-        "sees",
-        "stock"
-      ],
-      "n": "goldman sachs sees 900 billion catch in anthropic stock",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-16T07:01:10.091556+00:00",
-      "k": [
-        "absorb",
-        "after",
-        "anthropics",
-        "billion",
-        "can",
-        "earnings",
-        "first",
-        "market",
-        "report",
-        "shares"
-      ],
-      "n": "can anthropics market absorb 1 7 billion shares after its first earnings report",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-16T07:01:10.091556+00:00",
-      "k": [
-        "direxion",
-        "etf",
-        "files",
-        "futures",
-        "ipo",
-        "openai",
-        "pre",
-        "using"
-      ],
-      "n": "direxion files for a pre ipo openai etf using futures",
-      "p": []
-    },
     {
       "fecha": "2026-12-16T07:01:10.091556+00:00",
       "k": [
@@ -9204,7 +8991,266 @@
       ],
       "n": "faa whistleblower says ai rollout is leaving air traffic controllers confused and frustrated",
       "p": []
+    },
+    {
+      "fecha": "2026-12-20T07:01:12.861668+00:00",
+      "k": [
+        "35b",
+        "a3b",
+        "agents",
+        "coding",
+        "fine",
+        "lora",
+        "model",
+        "qwen",
+        "qwen4",
+        "tuned"
+      ],
+      "n": "qwen4 35b a3b pi lora a qwen model fine tuned for coding agents",
+      "p": [
+        "qwen4"
+      ]
+    },
+    {
+      "fecha": "2026-12-20T07:01:12.861668+00:00",
+      "k": [
+        "bsd",
+        "conjecture",
+        "generated",
+        "model",
+        "openai",
+        "proof",
+        "rank",
+        "releases"
+      ],
+      "n": "openai releases model generated proof of bsd rank conjecture",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T07:01:12.861668+00:00",
+      "k": [
+        "1965",
+        "aboard",
+        "about",
+        "astronauts",
+        "bells",
+        "control",
+        "december",
+        "gemini",
+        "ground",
+        "had",
+        "harmonica",
+        "heard",
+        "houston",
+        "jingle",
+        "mission",
+        "object",
+        "orbit",
+        "played",
+        "polar",
+        "radioed",
+        "sleigh",
+        "taken",
+        "telling",
+        "then",
+        "they",
+        "two",
+        "watchers",
+        "without"
+      ],
+      "n": "two gemini 6 astronauts radioed houston about an object in polar orbit in december 1965 then mission control heard jingle bells played on a harmonica and sleigh bells they had taken aboard without telling the ground the watchers",
+      "p": [
+        "gemini6"
+      ]
+    },
+    {
+      "fecha": "2026-12-20T07:01:12.861668+00:00",
+      "k": [
+        "but",
+        "choose",
+        "claude",
+        "comes",
+        "free",
+        "geek",
+        "gemini",
+        "google",
+        "homelab",
+        "neon",
+        "run",
+        "still",
+        "storage"
+      ],
+      "n": "gemini 4 neon comes free with my google storage but i still choose claude to run my homelab how to geek",
+      "p": [
+        "gemini4"
+      ]
+    },
+    {
+      "fecha": "2026-12-20T07:01:12.861668+00:00",
+      "k": [
+        "100m",
+        "anthropic",
+        "claude",
+        "conjectures",
+        "grants",
+        "lab",
+        "pledges",
+        "unveils"
+      ],
+      "n": "anthropic unveils claude conjectures pledges up to 100m in lab grants",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T07:01:12.861668+00:00",
+      "k": [
+        "again",
+        "attempt",
+        "brainwash",
+        "gemini",
+        "google",
+        "mom",
+        "over",
+        "sues",
+        "teen",
+        "trouble"
+      ],
+      "n": "ai in trouble again as mom sues google over gemini s attempt to brainwash teen",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T07:01:12.861668+00:00",
+      "k": [
+        "anthropic",
+        "claude",
+        "concentrated",
+        "openai",
+        "power",
+        "researcher",
+        "respect",
+        "restrictions",
+        "says",
+        "them",
+        "wants"
+      ],
+      "n": "i respect it anthropic wants power to be concentrated with them says openai researcher on claude restrictions",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T07:01:12.861668+00:00",
+      "k": [
+        "another",
+        "breakthrough",
+        "claims",
+        "have",
+        "math",
+        "millennium",
+        "million",
+        "mystery",
+        "openai",
+        "problem",
+        "solved"
+      ],
+      "n": "openai claims to have solved another millennium problem with breakthrough in 1 million math mystery",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T07:01:12.861668+00:00",
+      "k": [
+        "270",
+        "anthropic",
+        "challenges",
+        "generated",
+        "hypotheses",
+        "scientists"
+      ],
+      "n": "anthropic challenges scientists with 270 ai generated hypotheses",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T07:01:12.861668+00:00",
+      "k": [
+        "anthropic",
+        "back",
+        "developers",
+        "fight",
+        "hoards",
+        "licence",
+        "power",
+        "research",
+        "while"
+      ],
+      "n": "anthropic hoards ai research power while developers fight back with a licence",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T07:01:12.861668+00:00",
+      "k": [
+        "anthropic",
+        "day",
+        "ending",
+        "former",
+        "hospitalized",
+        "hunger",
+        "researcher",
+        "safety",
+        "strike"
+      ],
+      "n": "former ai safety researcher hospitalized ending 26 day hunger strike at anthropic hq",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T07:01:12.861668+00:00",
+      "k": [
+        "270",
+        "claude",
+        "hypotheses",
+        "made",
+        "redundant",
+        "research",
+        "scientific",
+        "shake",
+        "world",
+        "years"
+      ],
+      "n": "claude s 270 hypotheses shake the scientific world years of research made redundant",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T07:01:12.861668+00:00",
+      "k": [
+        "anthropic",
+        "friday",
+        "move",
+        "night",
+        "was"
+      ],
+      "n": "what if friday night was anthropic s move 37",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T07:01:12.861668+00:00",
+      "k": [
+        "chatbot",
+        "claudnt",
+        "every",
+        "refuses",
+        "request"
+      ],
+      "n": "claudnt a chatbot that refuses every request",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T07:01:12.861668+00:00",
+      "k": [
+        "api",
+        "claude",
+        "don",
+        "pay",
+        "rates"
+      ],
+      "n": "don t pay claude api rates",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-19T22:01:04.813825+00:00"
+  "ultima_pasada": "2026-12-20T07:01:12.861668+00:00"
 }
