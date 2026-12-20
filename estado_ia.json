@@ -2853,115 +2853,26 @@
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UFQ1LU00Y25BbzJ4THhlMjJIRTlkVDh1ck1JOGMwakF4V01hUkNmakJLOVh4QU9zZ21TM2hXTmhrNUtTdDFnRVRFaEhZdkxrMndXUEpuYUhJQ3p2MDFUMUMxd2dXcUxqb3c?oc=5",
     "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy",
     "https://www.daniellitt.com/research-preview",
-    "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+    "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "https://www.xataka.com/movilidad/primer-gran-temporal-hub-coches-chinos-gijon-deja-incendio-320-vehiculos-danados",
+    "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que",
+    "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+    "https://www.xataka.com/robotica-e-ia/adobe-vivia-dificil-que-era-usar-photoshop-su-problema-que-ahora-ia-se-pone-facil-a-todo-mundo",
+    "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+    "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado"
   ],
   "fallos": {
     "Google Noticias · Español": 2,
-    "Microsoft IA": 1
+    "Google Noticias · Laboratorios": 1,
+    "Microsoft IA": 2
   },
   "fallos_avisados": [
-    "Google Noticias · Español"
+    "Google Noticias · Español",
+    "Microsoft IA"
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-16T07:01:10.091556+00:00",
-      "k": [
-        "admits",
-        "allstate",
-        "caused",
-        "cyberattacks",
-        "driven",
-        "finally",
-        "massive",
-        "outage",
-        "tech",
-        "was"
-      ],
-      "n": "allstate finally admits massive tech outage was caused by ai driven cyberattacks",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-16T07:01:10.091556+00:00",
-      "k": [
-        "billion",
-        "both",
-        "google",
-        "hack",
-        "hit",
-        "mercor",
-        "openai",
-        "startup"
-      ],
-      "n": "a hack at 20 billion ai startup mercor hit both openai and google",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-16T07:01:10.091556+00:00",
-      "k": [
-        "about",
-        "chinese",
-        "companies",
-        "congress",
-        "helping",
-        "openai",
-        "something",
-        "startups",
-        "tech",
-        "train",
-        "wants"
-      ],
-      "n": "openai wants congress to do something about the us startups helping train chinese tech companies ai",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-16T07:01:10.091556+00:00",
-      "k": [
-        "agency",
-        "companion",
-        "federal",
-        "international",
-        "openai",
-        "proposes",
-        "regulatory"
-      ],
-      "n": "openai proposes federal ai regulatory agency with international companion",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-16T07:01:10.091556+00:00",
-      "k": [
-        "agency",
-        "door",
-        "federal",
-        "openai",
-        "opens",
-        "president",
-        "pushes",
-        "regulation",
-        "trump"
-      ],
-      "n": "president trump opens door to ai regulation as openai pushes for new federal agency",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-16T07:01:10.091556+00:00",
-      "k": [
-        "can",
-        "creatively",
-        "fake",
-        "fed",
-        "find",
-        "models",
-        "out",
-        "scientists",
-        "them",
-        "think",
-        "universes"
-      ],
-      "n": "can ai models think creatively scientists fed them fake universes to find out",
-      "p": []
-    },
     {
       "fecha": "2026-12-16T07:01:10.091556+00:00",
       "k": [
@@ -9250,7 +9161,107 @@
       ],
       "n": "don t pay claude api rates",
       "p": []
+    },
+    {
+      "fecha": "2026-12-20T12:01:14.508056+00:00",
+      "k": [
+        "320",
+        "chinos",
+        "coches",
+        "danados",
+        "deja",
+        "gijon",
+        "gran",
+        "hub",
+        "incendio",
+        "primer",
+        "puerto",
+        "temporal",
+        "vehiculos"
+      ],
+      "n": "el primer gran temporal en el hub de coches chinos del puerto de gijon deja un incendio y 320 vehiculos danados",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T12:01:14.508056+00:00",
+      "k": [
+        "cuanto",
+        "dispuesta",
+        "esta",
+        "europa",
+        "fabricas",
+        "marcha",
+        "pagar",
+        "sabe",
+        "software",
+        "tiene"
+      ],
+      "n": "europa tiene 19 fabricas de ia en marcha y ya sabe cuanto esta dispuesta a pagar por el software que las una",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T12:01:14.508056+00:00",
+      "k": [
+        "barely",
+        "could",
+        "iphoneand",
+        "keep",
+        "let",
+        "loose",
+        "openais",
+        "skydive"
+      ],
+      "n": "i let openais skydive loose on my iphoneand i could barely keep up",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T12:01:14.508056+00:00",
+      "k": [
+        "adobe",
+        "ahora",
+        "dificil",
+        "era",
+        "facil",
+        "mundo",
+        "photoshop",
+        "pone",
+        "problema",
+        "todo",
+        "usar",
+        "vivia"
+      ],
+      "n": "adobe vivia de lo dificil que era usar photoshop su problema es que ahora la ia se lo pone facil a todo el mundo",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T12:01:14.508056+00:00",
+      "k": [
+        "age",
+        "archives",
+        "can",
+        "open",
+        "remain"
+      ],
+      "n": "can archives remain open in the age of ai",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-20T12:01:14.508056+00:00",
+      "k": [
+        "acceso",
+        "administracion",
+        "autorizado",
+        "ciberataques",
+        "confirma",
+        "dominios",
+        "espanola",
+        "gestiona",
+        "red",
+        "siguen"
+      ],
+      "n": "siguen los ciberataques a la administracion espanola red es que gestiona los dominios es confirma un acceso no autorizado",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-20T07:01:12.861668+00:00"
+  "ultima_pasada": "2026-12-20T12:01:14.508056+00:00"
 }
