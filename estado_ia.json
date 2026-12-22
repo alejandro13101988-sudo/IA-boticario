@@ -1,29 +1,5 @@
 {
   "alertados": [
-    "https://www.xataka.com/espacio/spacex-tiene-luz-verde-para-desplegar-millon-satelites-centros-datos-no-ia-energia",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWdodFNyY0JqWEdzaHowQlNrVXZMb1B5SUh4Z0ZpZVFzNG9weVFXUTVOZUZMVE1YaURlVC0xQU03ejZZclZmYjdNdXpka3lHMWpyTnhuWG9Pdzhwb2VNSUlUZkJyZjZDTHhrRDZNVEJWTzRpdTdfZ0EyZ2hOR19MYlVVejBpNUtZYUt1SEFBbmo5YlkxRW1mVXdNMGhOb2R2VG81U2xFWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNkVpb05PVHpGbUViaXo4cUFrZjVkQVg2eld2X3ZKN2tDeVlEYXJuNUNFTWxnOHR0aWVJS3F4RlU2UThMXzVGbnNScVJkRzU3b2dGVklGazQzeTZkMXpYWVE2R2xYUEQ1OG83Y3FLUm90SVNIRGdreWVwUHozSU1BU1RsQXBzU0tXV1VHd1NnbkVqUXYtRmlWXzdfcFpGVWFwb1BJSnJIdUVFaFJmeVNBcHNianpuZnVsQXdNMFgtaGJUeWt1NjZDM09NcEtubTNrcFB3d3pZeUNMblhUd3Y1TWNic1pRZ9IB6wFBVV95cUxQMXM1ZXk4VnpPczZTcHh1WTNzbzktVFdCLWt3eEtlcVJlbU52ZzhRNnNNdnV1Vzk3ajhIc1hjN3JSYlJxQmJNb0NxLWlRbm9rSllvVlk3a2VscXdqVGV0ZUc4RDM2SU43NXRuMlBsak9GcEJaN0d6Q3JSS2hEZndsMzlTLUtZVlhfdTdiNUVQWV9VdXhBRVVhRHRZTXBtZy1tMWpheVg3a1YzUmNndWs5ajljMVRpYUdRQ2Q0WFpCTWlJQVl5YUdOU25oNVppdFN6OURVZ051c1BYeVZHNHZqQ1ZxajZmYURaVGF3?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQnBhVnJmQVg4dHExZjlGRWdZWDJTTDdUY002bU9CaWJYYzVzZ2d2RnlhZnpJMkdvUmdlMnhoVGo5dlNHUWlPT0syNFVYcEEwNFpSZjloMXdhVkV0ZnNNNUtxZUFEd0p2WXlacS1JR05LRXJ0Um02WE5IVjFVSDRFTG9UdjJ0VkVBdlVkejI1UkVGd1lselhXTVVqWWxJU0xWbHZKUWtjWFVoYlk4eC00U0pkMjNBQ00?oc=5",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOGNSVnJNenYtZFFWVUhNbVdMaEJIY0RTUXcwQ3YyRVd1Q3VSd3IwaTQ2Z0F1SC0yajFSRlY0b29YWmNqN0dqdVhUTUtlaU1hcG5Eb0xvb1YtVGFwUnFuVnFEUXU2RnJBRHk2YjRYZ3BwR21OWklZQjhKUy1xS3Zjck1fajdGVUFDSlhYWlpKdmZsbThtVnIxeEFobzZCdFhOM3hVZ2g2dHBONnBDdXVBUWg0d1JXZUZJNkE?oc=5",
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxObXJySnhNclRrY3NSLVhZVHItVi1DRDhpeHBkUGJjUnBwbFZ5NkY2NHZjUVJOamN1eUl6akx2MzBnb3BsSmhBVmx2emJVT1dSSGtveXNhVndFbjNtUExHYkRYcGxPSXA3OHZwcjZ1Zzl4eXVKN200NHR5ejhOcHBUTFRIRjFhWXZxUjV0UV9INTBUNW9nTHU2bTF3UzNfX0l1TlVxU2lnczlRdDNsWFh0M29GRElucGZmTkQtVGJZZ1BLclBNWjN0RVA3Qnl3WW8?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE43OGI0dnA4bzhJLXB6dXYzS0lMZ3U0RjJHNjlQNWRpV3BGQlNMTjN4S2xiSUF3YmZxRDNDYm9rRVhoYlNfWHdVQTBJdFdfVGtzUEE5XzN0eXhYTlRNM0RiXzU5YTlrY1pVZUVqYlZNOXBjOVp5SUE?oc=5",
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMkVmUTRZVDd5OExwd0NHZUtpMWxOWl9ENS1fOE9OSmZ0QzRqaDJZMVkwMUJLX0dqQUozVkVUNjJKRFdnalpXNFAyXzU2NW4tZGQ3LVlfNFBiaVpDOVdzVVVlVGxBeDF6WDZ3aFVIcWk0VHVuWGp6Y1h6eWJGeHJYU1BjempZUkRCN1BpMjB2WHVHczB0OGlUNm5ka2txRFJXdXZXWlBJTGU2Rl9YX2d3VThFa0FLSFFZRmhWQzVkcHloNFVkd1NVRU5fTTJEanZHX25oYlotR0o1aUlB?oc=5",
-    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV1B5ZTl1b194R1g2b1ZmaFYwc3BFMWIxZTI3d2lFbTFfNWZhTEV1T25nU2RjOFhsc0VNa1FwT3BFVXU1ajNPMURxV1lRUmhsUXBFVGVEQmZHRTBhQkgxdTFJZ1NOeEk3MEk3TGtsdzQtUmVwcThDMDZvOWg4LTVuN1ZZRS1VYXBnR3BDdkFyWFRPRkZwVngtNjI5cEF6UDVJQWhCMHRqdzZHN1NfZXY1OFJFYlVldGFQSXhRTDloc2hkNnZoNXRHVmtTUnowcXFGbVpRUTBKZVp4bElvUy1XWHRjVXdHeTd6bVBXemtCeVN0endURGVNdA?oc=5",
-    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUUwyd281N3B2ZmJLemZuMEoyc3dLSDF1NVlOaDl2NTRRejVvMG9meFpYS2xmLTBQNFpNRlo5UkVKZ3V5YzZYVVJWZl9NeWkwQ281X1pzdXE2UjVzVThQNnBlN0FUOW14OGl6ckRkNy16QWFUS3JIbm9uR0tvWVJWb0Q0UW5yV3dPbjlZWmEtdS0wNEg3Zkh5djJ3eURqeWZnV3lzMkJUQkhkcGlXS2tHMkJabGRaU0o4RDJvT205a1ppaGMwV2tGWjE3WkFGUm50MXgxUXhNczJxSnhZelhZRWlXOTZ1b1JNUlRtejAyRlUtSjNFdUFqQnQ5a3hodw?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbThLVXlsbWk1SUhzWEkzc1plaHNDSnVjU1l5SkREQ3NlVTlHN1dtTmtZS2lVajBvQ3gxV3hoeWY5UVJWMUs0TzVWWUVhdkF0clhJOFVodkFyWUNyOUk5VktKSDJTdkUtYS1TNjJmaG5oQnlWOGh3Z3JXaWx5OG44S2xTT0RNckY5ZWVwcVhZWlVubUd1ajB3NGFEY19VUTNEa0lZT2FwOEM3U19XbzEwLXpFdGZyTlJyVTB5ZXZvQUh6b2tuT2c?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00d28tUHpMUzFUMUV6SWhXQXgyUHFHcXNSMGtOa0V0LU9mV2ZHSUxWYWo0X1JBbnJnOU04RWZNckJkclFoQzVUY2xjSGpGZlQ5dVRVWFpyeG85RDA?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWGg3QTRDNzJFaXUyWDJPZmF3d1NEblViWHZDRkU5RUstSTM2cURWTXl0MFh4VUtoU1JRc3VBMm5UZGNXVHkwcnRSbDR6eEplZml3ZlQyaW84Y0o0aG83NDJWeGxPSG1nalJvSmFRN082dF9JajdFZ00wa0F6UjlUZg?oc=5",
-    "https://topcitedscientists.com/figures/ai-at-four-us-companies",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMTgzMkp4NUtlcUFQYmlwRXlQWmZYYzZEdnM2WjVzbVdaRXdsbDdETTdfaHE2ejlMdkQ0eDdLMmxCeURTVHFVdU8yMEFaUm9NNnRBa1N6UHdlQ1JGTU9nanllUS01NWdzTEg5S1FIM2VKbUtIVDhhenNTTXRGOTZ4NFlLdzNlTzRaZTBVVEhCZC1PREFZemdPTVowZVBLUnhfdHZjZHBDZmpHUlhNZmFDay1VVm13QS1DVW1PRHFtNnpPODNoRTlpN3RMZVA?oc=5",
-    "https://www.xataka.com/seguridad/tenemos-que-prepararnos-para-proximos-meses-presidente-microsoft-alerta-riesgo-caidas-ligado-a-ia",
-    "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb09uM053RlUycW10aHhQZkZybE00MGdxemwwendwX003ekp6YmJOcTZnUHVTWEF3SUxaU2ZnRVdYbm5PYzZLby1QMzZxTmR3SEg1djFzVFYyX3RfbjJYMmxmM25aR1dXTldvNjd1X3dNMk4yWmtKelRvSXdUOEVUY2xtWXVZeWlUdGhLdE12OHNVTzJQMVJaTDA1MnRUbU4zOGg4N1ZydEg?oc=5",
-    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYWZlVk5TUmdOTmdxNUFqN1d0UW1MamRwbmJuTlRWVEdTc2wyUGpvZzdFdUhGSVF2MW1JS1lBZ0VacU4teXVJc1IwS3NkTGd1S3d6MzgyTEhuSUlOWTBGb3Q4X1R6LUdYbVB5dS0tM2txMFdvellIUnJjYUtFSk5VWjZ2XzByX1ZYNHZlWU93Y0g0dmhkNXFBVjVWWDlSSWg2TzNzMmwtanJrbTQtZG9nUHhPd195b0xmWmFJdEY5TEVtY0QyUWZ6VTVkTDF5SmNRbGJGX1lOUTVEcnBXbXBhYWFocGxFbWxVZ2ZaNHRB?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOFdVM3hWeWxMX1JJQ3lQSGUyUDZ1eS1XcmNyTW1xdndsTURvdHJDdi1kYVVLSExKSmpPQ09wSTJHOEJRZkJCRUFwS0V1bVJQUERlZk1Oc05aWmRDSVFwSjlsd2s1ZUVWbGRMS1hSQnlKM2RfNFgwQzdJRGRtTENCMlpvMGkzaHdaYUNaN1lITko?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUdJQnh3YWdwSlhUalhNT3RVdVJmamprVFRUdFVKQXFxSEpjU0JVNEYtSDFNQXREcUVsRE4xUWVOQ2h1RFhXaWVOdlU0amtCa1k0MkVmZXdmajlpdFBjWElKZjRqLVlucF94NWVHV0NkSmRrWFYtcjlLVFFNZHpQc3lGWUdydUVXT0JBWl9MRFNGR0Fnd2h0d2hiSWwyUkRRbEVLVWd4VHFDMFk?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbWhia1h2RHBkRGR3WXdXZWhkV3luZFdnTy1fb3VvWkdCSVJLUmJOTzVJR0dJbHZ2dHQtcmNSQks5Y2h5cXIzZXYzTHp5M3RoWnB6MEVfa1MtS2hKWXBmRFppQVF0Q3JxbWdJcDBzMGRSSHlleGZZQ2lqeVd1OVJMcE9QUnQxeFRKVTdXTnBIejE1LVg2NGdIYmRubVJaWXRxenBHWkJCZjZkelg1eGhVTDhR?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzek92NzAzcGI2MFVSRHVBZEM0UHhJZGUxVnFtWHAzVVpaY0JSbDk1QTg0UGZxLTFXVktJY0QtdGM0VFNFM1FvcGdpdzR2MzYwSTY0RkFVMUtJUm9iVWZFQUI3dk03dExSM185ag?oc=5",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2RFTnV4S3FLVFVGdVQ4NHgzRmNDOVIxaXE5WjZXM0pWWU4xMDRHU014VUhaR1U0Z2dDMTAzbU5Gc2xpSDZNNTUzSDdNelBOcHN1dkg2Rl9RUUI2SFQ3U2M3YUpTQVp5SVU4eXpENTVxQlRnMG80a000d0tkY0Z4M2NyOHJyNGJWV3Y3V0pTWnRlVlZlbzlqam02eVZmbl9rUGtzRmpWejJwOHRsVjl0Z2tqdzc4TEFNRmfSAb8BQVVfeXFMTlltaVpkdm5IOWtRcjVXLW82YnVLRFpwc0JQNmdRUzBiRnVEZWlaalVjUmtMVFV6aFhuZndnUFNaam5mc2kybjNfZjlVY1ZsbmtkU2NTSVlyZ2EtSEszajVjVXBHdXlMWWJUbXJhc1hmOUY3VVpWRklvNEZ0aXN2SGRFVzl4X1lIZ0FwYnlGeUg3bFIwYWlSTmVOV3pSMWx2ck9hZUlxWW5xVXdtVjJJeTk2cG52VTlyVlJnbmNSVjA?oc=5",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWXFnZ2FtamVWWXdjLTFxZHdJZWpqeXVoMnhSaTFqTHVHcmZLUy1LUC1CdUxMZG1pbldxajU1Y21hNEJhWmFvcUFtWDFHNWZZZWszRDYyeGpabXAwMnpvaldfOVJ5ZEpSU3hkSkEzc3NrUlNfclREZnl6eVZvTzNyR283UlhRQ3c?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSGEwUTFGcmpud1JJUzUyeDFwR2VmcTdkTWMzdFB4T3FkTUpHcVpvQ19ZcEFOM3FqaTJwdDM2NHlIZmIyakR6Wk9WLVdFMG5JUktIYk1jMVNrMXNKNkh0QWd3b1U5R0VWaUU4bkdOem16SlF5d1hoVnJsTU1Ed2Jwc2xpMTV4ZTd2UTFLbnI5WWpDcWEyb2ZIa1B4U0RKTHFSeXo2M1BLVVQ?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc2dkX2xHMGxqZDZjb0hyMmN3SW9fWm1HWFRXTkhtQndHWS0yeWk2TzQzREJQWHNrX0JoWXpSand6RW93czkza1ZzMHJ3TWdnSW85MXkyeFNVSzhEa3NCdWZfbVV0TWZCUkFLU2pBdGEtdHlWSkQzWTFJcGxQYnRLX09HZDR2RE9LZlBIQjd3Z1FzT3lWTThGdWZoQVJVd1I5NUF3QnRoYkpjekZiTWc5SjY0SQ?oc=5",
@@ -2999,11 +2975,35 @@
     "https://iacr.org/policy/ai_statement.html",
     "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "https://github.com/day50-dev/unrefuse",
-    "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia"
+    "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE4wazBwRjVSeDI5UzVqdkpkWW5uSVA3Ykd5WUNKd1ZJV3ZjcjJuY3F4LXlnRXFXQ1Y3cnJsSWFYT3Nob1VoNHhtUURTV1BwTzFDN3Y3Q2piT1VEMWRoNVhzSDJiU2h0VVJmdXBnbm1pLUlaUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWEU5bFNkNEppZDRfelEtaml4OEdHTWc4RmhFWm85bjR4d0F6OXh4SVNONV82Y2std0hGRjNvYmlJTm5GQXZQS1NZOUZoWldGY1F2bHp2UjFUY0V1Qk1vMmNZQXNSZHFra1JZNGVMWWw1eVJ4SHlZb0Y1dmREQ0s0VGxOWjdiMXVPZ1RuZGRhN1lZWWVZaGh3eWgyU04xUEJBdmpFYkRzbjZRMUFKbTYzQzI0dWVjUjBrcmVXanhPTVVpT1BveWR4Y3VHdVlETk53TXFfRG9tYWQ3NXFJRkhITHNsc0FOQVFDdjA4aUhEZkljZVBRT3RIREEtMUNzY2V6MXktSXc4MWNFdw?oc=5",
+    "https://www.xataka.com/seguridad/perder-clave-bitlocker-windows-puede-costarte-todos-tus-archivos-usuario-afirma-haberlo-evitado-ayuda-gpt-6-3-astra",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pYndTOEtkRTI4VkVnVG92R0Fna0VIbHY1R3FNell5aXMxSHhrWThNN1d6X1gxNUtSUjlsSExLdWgzamxLRE0xUVkzdk43b2Y2RldtalVnWTJQM01oenFQRnFFT2FWZ0UwNkxuTl9QQnhCVDRMMURFZHhn?oc=5",
+    "https://www.xataka.com/robotica-e-ia/agentes-ia-iban-a-buscarnos-mejor-compra-primero-que-entra-amazon-va-a-dejar-que-elija-amazon",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVHdqaTNSSnBIUzdGVG9CWHZrWFdkTEdPVi1DbkVhcmdYTk13TXl0SHNPWENtVTZEY1VpZjZydWwxU3ZoUXd4WEVrRXNudkNHSllBelRwa213UHg5MTBPVHRQZ1ZJb1lWWDY5T2tKSV9NTXJ2OXQ4Y1gyYUFsYUs4UE5B?oc=5",
+    "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQndrMTVocGI2R3hRcnhOT1o5SkgxVi1WYzJGVXM0SUgyRXZtaWp6bXpYcC1KWld6ZC1ZcFlNZ2RnNnloWk1IN2ZOVVB6ZkhLYmV5QzJYOEZZN2xqRU04X2stOF9vVi1NLTZRRWZnalRHMEZldkNOcjFTWnRFSGc2aFV3ZHp1UE9MaVpSYjFEQTRpWG5HNlRqRFlR?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmkxcHZ0VWtzYzF6RVFlYmxxMlpPcm1EMXdERDVkazREdk5MMXM5cUlxMXdpYmx1YzlHTXF0OGJXNnVjOWxnMmNLdnJyS09kS2J1bWFIOVdpZTBOalNyaE9DNXR5MUFpc3hGV0pVX2ZKelRVSG9KSGlzUGVNeU0yTDBaeUM5d3NEZXhia1ZfNUM4X0k4OU1BQnc1aw?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTZySWhXRmswWnI3VFpIcGNOZ0RNeEEzVndxV1hWNE5aYXZPc0I0VDBwczdfOGhQd2laclpPdTNVS3VfOWRXSWZxdmFHWFc1MFJSR0lTSDE2STl1bk5PYU1UenVwdFlSeUtqSWJjMFIyNWk1dmZncW9Ka3F0UC1na2pUQXNySERvMXBpaEFoY1dhdEpmMzdlSktidFZVeVIwWHZ1V3E3ZFNEWkE1M1NWTGVHRmJnU09Xdl9UZg?oc=5",
+    "https://www.xataka.com/robotica-e-ia/anthropic-ha-lanzado-opus-5-6-sonnet-5-6-uno-quiere-ser-listo-otro-conquistar-trabajo-diario",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CaFlpOXF6cGNfeFZSb1dxa29iREZ2b1prMWVBd0dQTXpxNFB6VFFILU5DMWtzRUJFQmM3bU13ZEtFUU9WS05qZXo0c0tCbkhhaS0yNk1nOExlVkN0OWFraXdwaWcxNDQtS2JPSkNLTFFtRldTb3lVcG5jNkwwZw?oc=5",
+    "https://www.xataka.com/robotica-e-ia/mejores-modelos-ia-empiezan-a-no-salir-a-venta-para-usarlos-hay-que-recibir-invitacion",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTVZIRTBVTDRRNlQwLURiTFNtT1lVYnRrbWVvNWVQYmYwNV9lTHAyNVdBQ3BIWng5bjFsTE5MaW51cjdrT1RiRUZUc3h4RFlRVGgxVDJ0YXc0SDN4anhZWDRVODdza3c2WmhjVFFjMzBtQnp1Y2pVclY2MzFPbW5ocEd0Q3pISVBUdjcyZHoxNmpWU3hoTVpRMkFiZ0E5bmtIVVdyN0t4N3l0b0d4bGVGLWctQXo?oc=5",
+    "https://www.xataka.com/robotica-e-ia/bbva-quiere-dejar-cosas-claras-principio-tu-agente-ia-se-equivoca-tu-responsabilidad",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbzE1MEZwSUkzMGIxSExPRjNEXzZfakxVS01WTnpKaldtMkNHVjg5QWJJNXV5N09UX2JKbmJ5M05yRFpLN2phek5rcXVLRHVYQ09jb2QxU3QzQ2FIaDRRZlRoMnliQ1p3WFktWWgxRUJhajFyRkhuVG9XMXVzVHhYVGdIdVpHMjh6aE9r?oc=5",
+    "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM29FckV6ODYyVnVzQkpaaUgtT1lZTTN5aVlHbW1zaDJKZXpUNVphcXpteE9NcFlvbmhpdkJ3N3dPREJFTE1SeDdhR19jRU9FS0JmUURjMkRXTXpuMktZQVMxN3lyZmxndjA1ME5xZk9XbDFxczJBR1k4bFpBZGRVMmRLc2FGZUEzOXhuVWFyUXhIcTVhc1JNdjBqWUMyS25OUlZ5ckg0b2FVaGlaR09YQUlFcFA?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJiMnowbFgwV2czVEJkYXUwenlXaS04bnBCMklRSXRlQkFnTjFrTlltQ0RrTGMxdGRncTVTZnFSU0FKY2prZk5Fd01OMEpOS1poaEZwTVJRU3QtMXRBb0dFMlZqWkp0aUxjdGNNUkk2NWxBZ1RIWC12NDlXMC0yMngtV3c4MGlBUmV2SjJObWk3Vm1JR1R1cW9lU2ZUTVp5M0VyUVNVMnBBMmNxbV8zX1RtQmRJU2xs?oc=5",
+    "https://www.wired.com/story/expired-tired-wired-hollywood-ai",
+    "https://www.xataka.com/robotica-e-ia/meta-ahora-permite-que-conectes-tu-muse-tu-familia-amigos-companeros-se-coordinen-ellos",
+    "https://news.ycombinator.com/item?id=51004044",
+    "https://news.ycombinator.com/item?id=51002983",
+    "https://news.ycombinator.com/item?id=51002896"
   ],
   "fallos": {
     "Google Noticias · Español": 2,
-    "Microsoft IA": 9
+    "Microsoft IA": 10
   },
   "fallos_avisados": [
     "Google Noticias · Español",
@@ -3011,299 +3011,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-17T17:01:14.624852+00:00",
-      "k": [
-        "250",
-        "against",
-        "copyright",
-        "fight",
-        "join",
-        "microsoft",
-        "more",
-        "openai",
-        "publications",
-        "than"
-      ],
-      "n": "more than 250 publications join copyright fight against openai and microsoft",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T17:01:14.624852+00:00",
-      "k": [
-        "anthropic",
-        "dont",
-        "even",
-        "four",
-        "money",
-        "states",
-        "sue",
-        "they",
-        "want"
-      ],
-      "n": "four states sue anthropic and they dont even want its money",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T17:01:14.624852+00:00",
-      "k": [
-        "ask",
-        "delay",
-        "knew",
-        "lutnick",
-        "megaspeed",
-        "senators",
-        "testifies",
-        "when",
-        "who"
-      ],
-      "n": "lutnick testifies on megaspeed delay as senators ask who knew what and when",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T17:01:14.624852+00:00",
-      "k": [
-        "arent",
-        "chatbots",
-        "frontier",
-        "labs",
-        "opening",
-        "safety",
-        "testing",
-        "user"
-      ],
-      "n": "frontier labs arent opening up ai chatbots for user safety testing",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T17:01:14.624852+00:00",
-      "k": [
-        "microsoft",
-        "nvidia",
-        "redefining",
-        "runs",
-        "where"
-      ],
-      "n": "microsoft and nvidia are redefining where ai runs",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T17:01:14.624852+00:00",
-      "k": [
-        "flash",
-        "mistral",
-        "nano"
-      ],
-      "n": "mistral 5 flash and nano",
-      "p": [
-        "mistral5"
-      ]
-    },
-    {
-      "fecha": "2026-12-17T17:01:14.624852+00:00",
-      "k": [
-        "agentes",
-        "asi",
-        "cara",
-        "dots",
-        "hacer",
-        "instinct",
-        "muse",
-        "quieren",
-        "recados",
-        "son"
-      ],
-      "n": "instinct dots y muse cara a cara asi son los agentes de ia que quieren hacer los recados por ti",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T17:01:14.624852+00:00",
-      "k": [
-        "cache",
-        "capacity",
-        "gpu",
-        "may",
-        "problem",
-        "your"
-      ],
-      "n": "your gpu capacity problem may be a cache problem",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T17:01:14.624852+00:00",
-      "k": [
-        "mistral",
-        "model"
-      ],
-      "n": "new mistral model",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T17:01:14.624852+00:00",
-      "k": [
-        "could",
-        "end",
-        "meredith",
-        "messaging",
-        "private",
-        "signals",
-        "two",
-        "warns",
-        "whittaker",
-        "within",
-        "years"
-      ],
-      "n": "signals meredith whittaker warns ai could end private messaging within two years",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T17:01:14.624852+00:00",
-      "k": [
-        "advance",
-        "age",
-        "assurance",
-        "compliance",
-        "digital",
-        "era",
-        "experian",
-        "forces",
-        "join",
-        "mitek",
-        "systems"
-      ],
-      "n": "experian and mitek systems join forces to advance age assurance for a new era of digital compliance",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T17:01:14.624852+00:00",
-      "k": [
-        "agent",
-        "does",
-        "money",
-        "ones",
-        "responsible",
-        "sure",
-        "whos",
-        "your"
-      ],
-      "n": "whos responsible for what an ai agent does with your money no ones sure",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T17:01:14.624852+00:00",
-      "k": [
-        "android",
-        "asi",
-        "cinco",
-        "claude",
-        "creado",
-        "existia",
-        "gustara",
-        "iphone",
-        "minutos",
-        "nativo",
-        "ningun",
-        "tiempo",
-        "widget"
-      ],
-      "n": "no existia ningun widget del tiempo nativo que me gustara asi que lo he creado con claude en cinco minutos para mi android y mi iphone",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T17:01:14.624852+00:00",
-      "k": [
-        "170",
-        "anos",
-        "artificial",
-        "inteligencia",
-        "matematico",
-        "problema",
-        "resolvio"
-      ],
-      "n": "la inteligencia artificial resolvio un problema matematico de 170 anos",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T22:01:07.337931+00:00",
-      "k": [
-        "biomedicine",
-        "embeddinggemma",
-        "introducing"
-      ],
-      "n": "introducing embeddinggemma for biomedicine",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T22:01:07.337931+00:00",
-      "k": [
-        "adding",
-        "free",
-        "molmo",
-        "pointing",
-        "segmentation",
-        "text",
-        "vllm"
-      ],
-      "n": "adding segmentation and text free pointing to vllm for molmo 3",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T22:01:07.337931+00:00",
-      "k": [
-        "augmenting",
-        "frontier",
-        "granite",
-        "models",
-        "switch"
-      ],
-      "n": "granite switch 4 1 2 augmenting frontier models with granite switch",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T22:01:07.337931+00:00",
-      "k": [
-        "election",
-        "global",
-        "post",
-        "report"
-      ],
-      "n": "global post election report",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T22:01:07.337931+00:00",
-      "k": [
-        "app",
-        "data",
-        "finance",
-        "google",
-        "insights",
-        "instant",
-        "ios",
-        "market",
-        "real",
-        "time",
-        "try"
-      ],
-      "n": "try the new google finance app on ios for real time market data and instant insights",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-17T22:01:07.337931+00:00",
-      "k": [
-        "business",
-        "delays",
-        "mulls",
-        "openai",
-        "potential",
-        "reportedly",
-        "smart",
-        "speaker",
-        "use"
-      ],
-      "n": "openai reportedly delays smart speaker as it mulls potential business use",
-      "p": []
-    },
     {
       "fecha": "2026-12-17T22:01:07.337931+00:00",
       "k": [
@@ -9414,7 +9121,315 @@
       ],
       "n": "borrar una conversacion en chatgpt claude o gemini no siempre borra lo que han aprendido de ti como hacer limpieza real de memoria en tus ia",
       "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "agentes",
+        "amazon",
+        "buscarnos",
+        "compra",
+        "dejar",
+        "elija",
+        "entra",
+        "iban",
+        "mejor",
+        "primero"
+      ],
+      "n": "los agentes de ia iban a buscarnos la mejor compra el primero que entra en amazon va a dejar que elija amazon",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "ada",
+        "early",
+        "give",
+        "gpt",
+        "launches",
+        "openai",
+        "partners",
+        "voyager"
+      ],
+      "n": "openai launches voyager to give partners gpt ada early",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "can",
+        "each",
+        "meta",
+        "muses",
+        "now",
+        "other",
+        "talk"
+      ],
+      "n": "meta muses can now talk to each other",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "ada",
+        "behind",
+        "gpt",
+        "guest",
+        "launches",
+        "list",
+        "openai"
+      ],
+      "n": "openai gpt ada launches behind a guest list",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "challenge",
+        "cost",
+        "deepseek",
+        "launches",
+        "low",
+        "model",
+        "moonshot"
+      ],
+      "n": "moonshot ai launches low cost model in challenge to deepseek",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "build",
+        "custom",
+        "enterprises",
+        "invite",
+        "launches",
+        "only",
+        "openai",
+        "program",
+        "voyager"
+      ],
+      "n": "openai launches invite only voyager program to build custom ai with enterprises",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "anthropic",
+        "conquistar",
+        "diario",
+        "lanza",
+        "listo",
+        "opus",
+        "otro",
+        "quiere",
+        "ser",
+        "sonnet",
+        "trabajo",
+        "uno"
+      ],
+      "n": "anthropic lanza opus 5 6 y sonnet 5 6 uno quiere ser el mas listo y el otro conquistar el trabajo diario",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "anthropic",
+        "cant",
+        "hold",
+        "makes",
+        "sense",
+        "stock",
+        "total",
+        "trillion",
+        "valuationand"
+      ],
+      "n": "anthropic stock cant hold its 2 trillion valuationand that makes total sense",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "empiezan",
+        "hay",
+        "invitacion",
+        "mejores",
+        "modelos",
+        "recibir",
+        "salir",
+        "usarlos",
+        "venta"
+      ],
+      "n": "los mejores modelos de ia empiezan a no salir a la venta para usarlos hay que recibir una invitacion",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "anthropics",
+        "anymore",
+        "customer",
+        "doesnt",
+        "ipo",
+        "matter",
+        "prove",
+        "valuation"
+      ],
+      "n": "anthropics ipo and 2t valuation prove the customer doesnt matter anymore",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "agente",
+        "bbva",
+        "claras",
+        "cosas",
+        "dejar",
+        "desde",
+        "equivoca",
+        "principio",
+        "quiere",
+        "responsabilidad"
+      ],
+      "n": "bbva quiere dejar las cosas claras desde el principio si tu agente de ia se equivoca es tu responsabilidad",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "anthropics",
+        "barath",
+        "biology",
+        "bruce",
+        "fund",
+        "humans",
+        "into",
+        "offer",
+        "raghavan",
+        "research",
+        "schneier",
+        "tools",
+        "turns"
+      ],
+      "n": "anthropics offer to fund biology research turns humans into tools of ai bruce schneier and barath raghavan",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "answered",
+        "existential",
+        "questions",
+        "science"
+      ],
+      "n": "ai in science 5 existential questions answered",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "discusses",
+        "down",
+        "models",
+        "one",
+        "openai",
+        "researcher",
+        "safety",
+        "shutting"
+      ],
+      "n": "ai safety researcher discusses openai shutting down one of its models",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "agents",
+        "can",
+        "cpq",
+        "depends",
+        "draft",
+        "enterprise",
+        "holds",
+        "quote",
+        "seconds",
+        "whether"
+      ],
+      "n": "ai agents can draft a quote in seconds whether it holds up depends on enterprise cpq",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "audiences",
+        "dont",
+        "hollywood",
+        "listen",
+        "should",
+        "them",
+        "want"
+      ],
+      "n": "audiences dont want ai hollywood should listen to them",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "ahora",
+        "amigos",
+        "companeros",
+        "conectes",
+        "coordinen",
+        "ellos",
+        "entre",
+        "familia",
+        "meta",
+        "muse",
+        "permite"
+      ],
+      "n": "meta ahora permite que conectes tu muse con el de tu familia amigos o companeros para que se coordinen entre ellos",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "additional",
+        "any",
+        "ask",
+        "could",
+        "frontpage",
+        "have",
+        "non",
+        "way"
+      ],
+      "n": "ask hn any way we could have an additional non ai frontpage",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "anthropic",
+        "canceling",
+        "max",
+        "subscription"
+      ],
+      "n": "i m canceling my anthropic max subscription",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-22T12:01:14.572365+00:00",
+      "k": [
+        "ask",
+        "claude",
+        "code",
+        "did",
+        "move",
+        "where",
+        "you"
+      ],
+      "n": "ask hn where did you move to from claude code",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-22T07:01:10.077298+00:00"
+  "ultima_pasada": "2026-12-22T12:01:14.572365+00:00"
 }
