@@ -1,27 +1,5 @@
 {
   "alertados": [
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUHBwZEx3VzhDZUZJVGZSdW5VN1BQRm4tc2dKVWUxYS1JMzZZR0RCQzFpSjNJX2w1S1F4TFV1NTdGanFCcUh0cm9xTHFoY1NSSHVpZkVvMnA0eEszTkpCeWZwcFUyN2FMY04zLUlvRDVnZEtDVDlOaC1tZWhGek5XNkJ3?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLeXNHUU5HeUJXcUNuOUl0UnlmSXg1ekJUbGF4TzA1SHN4RjY4eExtY1VKNk90VlJ4Vnd1UFNIN0k5Y0tNbGlrTzNiVENYM3FIWjUtejl1YlRFay1HWGZHMzBfZDAybWVlekpTVUs3UllkNHhzOVZz?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnb0VQMVExTG1kQXpnaTVKVVZfM1hJVnVlUl9vSUdQTkQxVkt2VS0zSl9oUDVtRy1rdld6bVI5QTJ2Z0JBWkNVRldjS0xfdFB5anA4cTZ6R2QzdVd0NGtvS1RFOTdqZ25mczhiakNoNHVBeUc3RXZCZEstZEQ?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkJUSVU3b1RFcEs1NWpNdThtRVg0NEN4Q19mVnB5RlVENUVubUJkcy1jcTRyUXVZUlh6cW91LTROUkd5RHZhazBWMGZGSkpXTkNZT09UT3FYZ3lPY3o0VFo4d0lYWU9mbmVtaDAtR0ozcnFFbE1vaHVnMVlQLTQ2ZUdHY2lHbklnLVFQZkEzTU5vZjlUeF9WcnZrZEVVVmZLUG5jckttRjFzc0xzUXdNSEZ3?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LUFFNWGVVMkNGRnBZQmtJaEtBaktBV0xoR2hIX0haRnJnaHNoLUZCeE42VTgxVXlZamRUVEdGbW05d0ZmdF9aMkRBSERELU5VU3hnVGlnZGdvMkw0MTl4dUEyLWxxSzZxa1hYZlhGb0N5MDBody1la2hB?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZlVNWW1JVEhWaDNQWVAzb2hvVVoyX1MtNUw4eW5YNG13SGRoSnB4Zi16SGlVMklZT2tlNDVVV3pQeFR3bTk2S0NFSmJlWkNvOFB6Y09BejJFaVVXTUwyRFpxM3pISVEycGhNM21tUFU4WjZqSGc1czY3X1YwZS1KdUZ5NnpWNmFueENieFljY05la28xMFppUjUzRXEyWUdEbTYzNVpteGVWRHU0QmJjcWRlWDgwZ3Y4aFpSdTdRa9IBxAFBVV95cUxNY0xXdC13NHQwajdGNm1Id0tVaGVFellEdkxvOFVXR2NZVndJS29oTjAxOWw5XzllSVNxdDFlY0VxbEcyaENZUy1FZE5YUUZfYWdqTFVhMlBPSW1ZRWxqTlcwMVNMcEZVMHhxMC1iNzk3YVQwUUdoTVRkNk9lUmZPa1RwaGw0WEluUE5WM0JWdjdFRHIwbkJMMl9lYlFOX1dPRHUtZlB1eGFDa2xNZ29ISWROYzlQSE1xYUhLVmRxUmt0Rk0t?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0sxWGxEeWV0b2puaHpXX0JrR09yVU1JRWtDcjlLQktfZm9XeUtOOVN4VXVYNnhFZ1hKTWxjRm5hSGFEN3RISmdXQVVMdW9Mc19lM1ViNFZabE9SLUczYjE4Q3c1X1VvOFg5MTVMdlVHWnhKR1N5OHZod3g5RXBzU0o4Xzg3NVpZUUc3b01NMGxpbFZWQ1RtWE1tdlFENXliTWdfbXhqZzI?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMUpWSk9UaVVwcFZuVlBxeU1FOGhTS2habDB3Z0hKT3VZcm5telFxTlkySHhQZVpNQlprT1U5eWhDZkplcFNEMDVnb3pMbGxoLWlNek1sLTVhYTVlb2NzQUVBenZQOUpOcXFkdUFwUHluZkp2N2hEbTZkOUVyaldFNHdMYmVYUW5hSDljYUloaDlwLXdTQTl1amZUUmE5aFFfSlVMNFljdGpDUzFDWmUwb0JPalZjQlR1THRMVnNSRkZLQUk?oc=5",
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU2NLdlBCUUZXeGFYVldLMXhjUkp0Y2QxUGJ2VGxGTG1GS1NsMFVLRHFYX2FFcHByXzgxLUMxZVd6NE11dnFCUmpXZG9GVG4tek5TUU5RemJYdldkc0R1WXR4aWM3ZmhlNU5VbFJqa0JELWdQWm81cDZneUdSSU9kVVh0SXNMQldXa1NuYmRYQ1FFSk9zTHZpOW9acU1WNDVUQUg3SXlxSWJTT2RKR3YyV01tVl8ycllQbEViNFZmU1pjTUduQUNtcUFHcFhVa2cybUZ0ZThDS3JnQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWVBUmY3TmFFX2ZQdVoyNVRFYkFLcm4xdG84cVBtZ0ZKUDMxWTIxX0tYTmt3Ujlub0lJNWJuVHp5S3ZCOEYyTGFtVjYwRVlqZ1NJZ1VxZmN0QURkYmRwUnpoS2EzMVg1LU8taEw1NmhxV1B0MW8tT283WWRVTEFxam1JUnF4RzBkMjlDSHNWRWkxeDVZcjNDOA?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzdEVLeUIwZjFnOV8zU0hEOXBNT3l0N3g1eUdyZXgwSng3WXIyT1FVQTRpcU9wQ3Ewd0lIWFo2WUM1aFpIM1luZEU1ck9qTWdiMGxJZ3BuS0xXSFNsLThUcUo5OTFJRDQ2eHJjenRvekF0c21aT1E?oc=5",
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN0RtRDU5dF9KNnVValVYdXZ5V3JTX0JVLVpYZ2hhRkROZDJCQW1nZVA1WjFJeWY4U1JrN0lkV3ZDTE1sZEQzbHNVRGJRaFh5d0lvMlNQRHBzTFN0cXJjT3NoRmFmQ1pCNDBJWnRQbjMtak5wSHFkLWVhbU1VeU02bUpad1Npd0xRRWloeFNIU3VBb29rVmlGSjF2SXN2QkJXQTBSSFJxLXlmU0twb2RjQi00Y3Z3QXhleDN6bmZMZFpPZ1RRVjVDNlp1cjQtWUF0TDRtU0ZhYnNLZVla?oc=5",
-    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYk81clVFcWgyQ2E3eVZGbGsyN3hKRzFRVHFxc0EtRUppRDBaLThTampEWVd2TndoWFUxOVBKUHVDV28xdWZzOEFnbGFMY3V1R3lNOGhfcjJrZWJHUGZ2c2owRFdURUR5STlmQkI5WkEzX01lX0FPWjM0RGVVWEM5dDhtVmRkYjV5bFlBMDIyWmJmOUZod1pPTU1ZTHBoWEtsTW4xMHIweHhFRFQ3eERJM1dQcmVRQVBkVXFFVnhlaWt3WlVSTXdrM2hnWUdEaVM0dEhLZk54ekt5NjFjUlNyZVRXYUYtZEh6a3RuSnd1WEpkUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUmFXY1lIMXhWNFRzSFJwYnozNmlJcUdVOUVmSElKRDA1bTNtRUUyZDhKNnM5dzdjRllNeTFaLXpEVlQyd3RkbXBVTlpqNmtWbkl2X2Vmd3BodlVaQzgyTXFubXhwMkprNFZnVWRIMjBUZjFqVTl6cmxNaUlfaE5Lb0doRUpYY1N0YnNwRXhqLTF3MDRlNjNGc0VqNG1SQzY3NVVnNERLN2NYLTdrQm8zNnIzV2ltcF9NQlhsZl9ZNGtrRy1nemFEYWtpSGwxQzJ4MVdZZnA3N0psTkQ1R291Y0hqUHNpS0E?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WdkxGN1hmWWg5MmllcDRnUmtVaGtFdWRIdzJXMjc1RzBicDBFVmZzX0NuaXZDNGVYeGgtaF9SY010UDhnMGVKUF9aN3daamVVS080?oc=5",
-    "https://news.google.com/rss/articles/CBMikgJBVV95cUxQMi13NXpmSDRrZVpRS3JBLWptNmJ3VUZ3eGdiZXVfcHBsTkFLVm5WazI1M3lTX2Q5RGZCU0cyUGxjMHpYUWxFanR6VldUb2w3c19hc1V2V3J1MUpkN21vWVl3bzM5Q0VWZjZVZjRmQVJGWDlDeVhYOWpyQ0MzeGdfb2RFV3laSDczUzE3bmFMUmFfSlQ4elVUbllMbGw4aERkeVFub2JYdjIxU3plVGw2WHd3aVRIQVpJYUJfelJzNDR1bGJSZFhVSTNNanpBMmstajZVVnpLUVMyS3prdVQ4TGtiRUlwZ2F4SnZ6WkZia2RRNENoOTJka3FyMGozZ3p4a2JXbHNtR2hfenZmdmJDRUNB?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTVJXSUdwTUlhc3VrWDlxUWUxQldaUW12TGFaR2Q0SmlDVjlBa3ZuLXVsZk9ZR0NFa0NDNlRFbkNST0RSTk0tUF9YeVBEaU1SbmRVMk9oVXpyNkN6cnQzajl5MkdYNktkeElLQUhpSFNqR2VUaXotdDBzLXcxSUQtR2lrLTR6MG52eUlsTThyTHRUTURkWmhuTEx5X2FOZkot?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYk5KRjBZRF9rLVd5S3BvSXhGOUdFWmFtUkU1bWRUdUdOcmVfV2xxTW5MeVc3d0NXV3JnOXdyZXJ1WDd1ei1fWmVPaVBKUEVrNUxmUDZQM1BJUXEyVXB3T0NrWlVFbXNHczlwa3l6QlNZZUFCSHYzam8wSk95RmF6UlhqcGxMMlpFZ1pfUEhGaF9fb3pCRGpaNzVXXzlpZVd5SlV1SG9MeVVHYnpjc0VYYkNSVy1jcE9yZ2tZelRFcw?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iU3p3Mk05N1pQQWl6OUl3RXFGbjliS1oteW9SX3JOYzV2cGJwVEQtd19QSGZxeTItS1Bfeml0WFl3LWxOdWVxRllhbDlPOUJGbU0w?oc=5",
-    "https://news.google.com/rss/articles/CBMigAJBVV95cUxNOXhkMFY5NWFMeXBVaEl6eDJWSzdFaTQyZ2hIckZ6VXRRbEZCZ0pwUVVZS3pxVk56NnIxbWZSXzZGWXV5aWNpNHRqMGh4NVBJck1QZ24xbzRUZVd4bTVOVHNwaUNXWm1SNUhKOGdoTGlWU0xLMDJGNnY1YnhfZTRzMUlhWkxfYV96cFFJRVEwS2NndzNQTExrSkxvQU1nSnk0UEY1Mm93MFdtTWFkUWg4U2hwV09xemEzLXdzdEg0aE55ZWFQWWZaa25WMTZ1U0l4amxBOGFORWJHY092Q3BKSTdMY3BiVmZYckI1emRkNWJYUC1Sc09WeVl0d0NQSURx0gGGAkFVX3lxTE9GZzVacG5Gb2ZRSjY4X0VwU2g0b2ZkSWVubS1DTjllckVicUlhaGMxZk5RS2JLT3drQTAyY2VITTYxMkFLa0JuSXVJS0F2XzBwZjJDb2NUNTJwRG5ySW15UEhVTFNlbzZrQ1Zxa2cyeldfZGpadnA3YU1zdXVLc1gtb3pzMEs1Q2NLREoyMEhNamxJXzJlT2h0c1NjNElTRlB4bDhPSFBZQUdzTzllNS1VMURPRW9LdElWSWsxc050a3ZPVTB5M3JoWjhVNl94TmkzdGRmZjJ3dXhYVk5pRmZIMG1Ua3lsNlZhcVFmX0ZpbTRLQXpZRU9PTVprX19wNTlkUVlneHc?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zZVdvUm8tTG14SHVwS1VOanFOdWVWTlppM19XZ2NCWGZENWRxSl9rTTI4QTA5WFMzeU5ESXhiel9zN2xBM0hrVFNwTWlENFczQ1J3?oc=5",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZlZyOUk0T0xGNEc0Y01HLXV1anM5UXRKdjRfT3hiYkpGRjBVa0drc2VDNFhmYXJLaE1QVFVTREF2dVNhN0tRbDNxNHdESm1ETHhSeHlNUG5RS1lna21iMVNkVjhINWtCajdjRVZpanNCakdka2hxdlRkMlZ4c2liclR5b1NCZXJvZGl6SmxrRk1PZVU4MTEwYXd1ZHlSaG80UTBZY2FMYlVFdDhGcjBrVExWakxEaXNKdjdodTZUMU56RzlQTEpYQjNn?oc=5",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EMGZwU3ZPZXgyR283eWRkeHVyeGZnM1FqaThTYUpEamp4cUliWGVIRGtYY2tBYmd4Um1vNzNUMW1Sdm9pdzFKWXFtUXBHcEhwNkNXcQ?oc=5",
     "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
     "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios",
@@ -2999,7 +2977,29 @@
     "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
     "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content",
     "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock"
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcHVCalBLcWVkNGtHeUdoQVpoTlAyQy0xUUhaSEx6bkFiZUE2QnVaa21lWW1tWXBncW1maWVhTmFJVGhQUzgwYkVBeEhzaWN1ZThITHpFNEJoNHQ1Sk1zeUREU0VKM21KOXhxTkRIX05OUGZ6T1VBZ1FlVHZtNzZueXRDSVdlMllZaDM3WDlsUElOUEdHU25pME9WZjdJVmZOT1BWcS1ReGE2WEZFemFmZk4wS2pCc05HamFPZTdpZGc?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSE1vY0lNMldvVWNJN00xQmNmVnN2Wnd1bF9zNkNSeExBaGQyTUp2MFk3cVhRbFFCUzhXbFNwdDZ5eVFNblRScEhWa1NITzk2RGNDSUIxNnVwV1FyUHByRVEwaEdIUTJUMzJvdWFMcVJOTC1mOEt2ZmpCN1Q2YUgwbnJVX0Nuc2UtRFc3WDlqT0dvWUJHOWZ0RjJuUll6Zi15dWNhQzFR?oc=5",
+    "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOWRucnNRS2VmeFBBN1ROeUNYRmVjTlJsLTc2QVRvQmtiRlc2WUduVFdHN1VYc0pXZHVpem9BUnZKeTB3aUhzbFhJU285Zk1CS0xGUkRJT1BYRXFyZGlsZmJLTklKWWU0cEMxTmxYdktCajlUN2E1T2owRXl4NEotVTY2VWFFNzlYNTBTcDZvWXBDYmsyMEFkMktlY1dhVng0THVhXw?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbnV2WFd0MjZNY25SVHFwOGtuTS1JekVnVUFJcW5ROGg5VWRINFZFaG90a1Q5Z2ItMmc4eFJWcWdRTzFiTkJ4U0puZlZYTkVtc2pzX28zckRqWlNqYU5rVldtOGtkSW1vU2h0dWVKVGkwZmR3eFE2TnNaYXZlUFNPXzNyeC1Pc1pKTUE?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNE9ieWlIS3FQXzBZRFRwX1Q2ZHZycENlY0NiR2dlNndiQVdwenVKaDRNY1NINk14dURDc0FUWmdZRHhtdlc1SGFOQ2RZV1BGd1RzYXR1bHdnSGtPZllfWVE4NTdOZ2czWWQzMEhLdnh5NXdzLTM1dU9CLU1hbTMwT01pdXJsY1JCOEdCTmRQVWs3NDNKV19Cd0MwWk9ZQVpSaWVJVl9xUGttQW9ieWwwVUZKVFpJUnVieGc1cUhjWi03elE?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWhmeXhlQUo3TmJQQm5QbEZTZXhDM3c1Vm9ONEtSSGc1VUdjWGg0SlNYWlNSd1RvUnRhVWxYOS1nbXMtQlM0LWVxOElJRW9VcDNsazhGeXczRmVvdnFlNmtrQlRnaXZwSUFyeDVNTG5EX2J0RllvOTlPMGFHY2JHWndfV0NLT1BadUtaUWFZaDZFcGhBLVpOTkZfXzc2cXJwekxManRGa2Jfdw?oc=5",
+    "https://news.google.com/rss/articles/CBMigAJBVV95cUxQelRyNjZ2SDk1SXhSRFJnUXBPM3dKR0FYS3RteGpvOC16NzZQV3E5cmpRcG5WalBCdWhTbkhtcTZQcURBTnY5ZHNTa2JlRDU1NXE2OEdnTnY1SV9tbGJmVFV0aXlILWVCZno2Vk90QVVQM3h0N29kdUpCVWdBaVl0dmdOYnZjQkdjSmJQNVh6N3RMTEZXOER1ZEtXbzRXVkhBdVlpT010SjJDSnRRMm9vU3hlTWtQTkRBZWRFbFZvUHBZV25xZUZDTDBxaTZvVFpCancybGRVOGNQazJSa2xiZDc1d1ZNWVJLeDc4ZE5saFpCT0pZRlZFTFhIZ09QMjd3?oc=5",
+    "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEFpODktdGpKMEdIbDdTcjhxb3YxOTFlZTMtUEZNY1BPaVZONUxZeEtGZ2x6XzJJeXJTX1dUWTdZaVFsSlNhU0hjalZfcUFPWTdncEJ1RnBtdVEzaHNQbjU2QjhkdkRPZy0zTmlnZkM3VUJla2lXSDhkWXlITVp0Mm9WQkMwX2F0cGFZUURDdzRvNVlxYlc4WFl2aW0tazE3VWhjY09GYm5JTzRHZEFIcmt3TnBiQlYzeldsOVdvTk90OG9tTG5PQXhEOV9fT3ZXS3ctUWZKcnVFN25VaDF6eDRmazRkOUNiVFprdGMwT2pHMnFMM1QyRmFOZE01M3RCcE5RczB3?oc=5",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRkJsY2RzcTZpVHFWaUJsQ0RQQmZZT1ZiakM4OVlIR0d0STBZRVQ2elZrczdDYjlRV0Z5aldOU3NaclVMejhlYTBFVnBxV0VaNDVZZ2ZMXzRncXRsOVc1YURMTTczOHI0SlczRk9DTDRtY3RRZDVqR2NfNk56aGNaUjJkQ1Jkd2JrTXlvMU84VHFJcUV0ZjI4bEp0SVBSdUgtcWV0a2pOc2ZQemVNMkVSOUtXS1lHSUl0TnFsWGJOUkNXYngtZ1RBVUxGWWl2cmpaSFRzQk15OUt2VFFXelhUZFR3cW0wZXJFMkE?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUlRWnNMb1JpdUhFNWwydkpsSDFVQktiTHRmd1JBX2xfSjVXczdNUE1JMXZCNnpxTHI3UkFpNG4wOXRsaXgta2hzTFNOX2NaT1VpS3pIcHhRQVRQYzlleHVjTnZtSDhSTEdKYnhrV2lwVHlnVDBkLS1pTVZ5eEpham9KTUNIZTFfMmRXSGQxSkpJZnE3bGZOUEZYYzFyR3pXbGpSaUxpRF93aXJNWEhXQUFVOFI1WDBMVDhHcW9PNE5NMkFWRlZR?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMlE2MV9QLW40YmJ6dTRkMXNxMUgwdHp1ZWJmV0FkSUlDMGRNNmNLMUJ2aUYway1pc1dvX2Nfdmk3RFhCZVdoWEs5SVFDOWxzYUdYZnhoaTFyQ3licnRBdE1mLU5OMXlNSHk5MEVvajJubWpxcS1rV1oxejB2RXNjaW5yTGNxTEN0NDdFTlB3YmZjNkh6UzJVaG5OZTRrbWJUMkxZ?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa01RV2VHMzd6Q19wRDFuOVU2UnVHZlR4bEpfNVh1bXM0azliLVRTMGhRcjY4cGh2VldEblh1cmo0dDczMUVkT0dfNUVlbWZPaDNvUFBIMWc5VTZidWM0Tm1HUEpKLXAybFUyVzNyRW95QUUxQnVTbGRZOHo1QzVuaUJJaDhNZmVBY05iS1JXXzNuVVVFN0JwWlhHZjhnRnFVRmFtaWh3?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZmZ0VkZ1N09pWng3cXJ6WUZoaVZhS1Z3TnU4TVNuQWQ0aWZ4dDh6cXVNN1dRMW1Oa1BNMW96WVMwYktzcGY5Vi1scXZ3bm4wSFhFTU9iLXJUaFV1NDJ4NExzWk9sNEI5NEZ2Y041cGlkTDJHX25pNWlueGp3ZkVuSFVpLThNcHBiVXRBZ2kzdkYtZldzbUZ5T09ZMDZDZ1ZIcTFF?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTUFMcXBscEJzRnFIWFZEbXhkQzdaaEtTRWJyZUFnU1NMS3ZGYk4wczFTQ2JpTFRLbXBjenBEWDdtLWhJZUFpMDVUVWlRampqQllfMGx3eHZONjJfQjlSbUx3T3FabGNVZjA2b01BNS1FYWhLeUpxLWlTUlpvUUNNcWhhYkE1cHdMbGhGWW5MaUtYSEV3QkJJZ1FKSF9WUXdPWmxWbHV1b1ZXdGozajNZQnhwT1IzcGo1YWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmtSRFFueXgwejY1UGNYNEFQUjdkUWFrd1kwLWU5bVdSdzJUVHMwY3RCazA0aHVjVnZXd3BndjFIWTktRVN2SjhWQmhvLUM2SzJ5Z0tVU1J3VkZXOGdsUjcxOVBjUDF5WG1qTTFoa0FGaFRUa1h5eHhLTXdHbldSajRXMV9uMy1jM2d6NWQtRzhUQ3hEUUdyT1J3cnRYU2JKemc?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQk9fRUJzbldHV3RsVnczb1NqdXR1ek5TMHFoNjdVRC1zaVBqNkJMNGhWeFgza0FCOE1BeVFEaDBNSWw2dDh3blI5NnJhQklELXpNS0ZfaDIwdVhxSThsYXYxU1BtWlRBd0w3cHEtM1hKWjVoZWNPNVVGaktNTXBMaQ?oc=5",
+    "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaERWeUd6VFR1OTJVbHduM0ZMY210Vlk3RkJSYkozS1RkaDNZSk9FQ3lST0k1ZGRoSXlqSk5IbTh4RHBJSUJ0VHpsc3JUaWEyeUlQanQ3by1yVlhYZnJjR0oxYnE1WXdnWVBRcF9EVUZ1MjUxSklSVDg0bm5UNE9VVWZXS3FsVHFYTUpDb1g0Y3BRZ3dRUUFkUnhXbGM2U2Y2c2NaRG5jV2RySzRobHNicEhLMHk5SGFqeWtKc2JmNEQ5TEFod3cxZQ?oc=5",
+    "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+    "https://news.ycombinator.com/item?id=51039208",
+    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -3009,226 +3009,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-19T12:01:12.785634+00:00",
-      "k": [
-        "content",
-        "hacker",
-        "learning",
-        "machine",
-        "news",
-        "related",
-        "show"
-      ],
-      "n": "show hn ml news hacker news for machine learning related content",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T17:01:10.020443+00:00",
-      "k": [
-        "before",
-        "better",
-        "decision",
-        "gemini",
-        "google",
-        "here",
-        "released",
-        "than"
-      ],
-      "n": "google released gemini decision 2 here s what s new and better than before",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T17:01:10.020443+00:00",
-      "k": [
-        "cant",
-        "course",
-        "gta",
-        "make"
-      ],
-      "n": "of course ai cant make gta vi",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T17:01:10.020443+00:00",
-      "k": [
-        "alibabas",
-        "class",
-        "dethrones",
-        "gaming",
-        "glimmer",
-        "gpu",
-        "intelligent",
-        "metas",
-        "model",
-        "most",
-        "muse",
-        "open",
-        "qwen",
-        "runs",
-        "single",
-        "weight"
-      ],
-      "n": "metas new muse glimmer 1 5 dethrones alibabas qwen 4 as the most intelligent open weight ai model in its class runs on a single gaming gpu",
-      "p": [
-        "qwen4"
-      ]
-    },
-    {
-      "fecha": "2026-12-19T17:01:10.020443+00:00",
-      "k": [
-        "announced",
-        "anthropic",
-        "apparent",
-        "attempt",
-        "dangerous",
-        "development",
-        "expanded",
-        "model",
-        "next",
-        "opus",
-        "safeguards",
-        "slow"
-      ],
-      "n": "anthropic announced expanded safeguards on its next opus model in apparent attempt to slow dangerous ai development",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T17:01:10.020443+00:00",
-      "k": [
-        "anthropic",
-        "away",
-        "billion",
-        "dethroning",
-        "edge",
-        "elon",
-        "has",
-        "here",
-        "just",
-        "market",
-        "musk",
-        "spacex",
-        "stock",
-        "surpassed",
-        "trillion",
-        "value",
-        "which"
-      ],
-      "n": "anthropic just surpassed 2 trillion in market value and is 19 billion away from dethroning elon musk s spacex here s which stock has the edge",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T17:01:10.020443+00:00",
-      "k": [
-        "about",
-        "anthropic",
-        "buzzing",
-        "couldn",
-        "investors",
-        "micron",
-        "more",
-        "oracle",
-        "stocks",
-        "stop",
-        "tec",
-        "week"
-      ],
-      "n": "anthropic micron oracle and more 5 stocks investors couldn t stop buzzing about this week micron tec",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T17:01:10.020443+00:00",
-      "k": [
-        "500",
-        "according",
-        "anthropic",
-        "could",
-        "here",
-        "investment",
-        "months",
-        "next",
-        "over",
-        "stock",
-        "street",
-        "wall",
-        "worth"
-      ],
-      "n": "here s what a 6 500 investment in anthropic stock could be worth over the next 18 months according to wall street",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T17:01:10.020443+00:00",
-      "k": [
-        "arent",
-        "border",
-        "celebrities",
-        "control",
-        "data",
-        "exposures",
-        "part",
-        "worst"
-      ],
-      "n": "celebrities arent the worst part of the border control data exposures",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T17:01:10.020443+00:00",
-      "k": [
-        "anthropic",
-        "boosting",
-        "claude",
-        "research",
-        "safeguards",
-        "using"
-      ],
-      "n": "anthropic boosting safeguards for using claude in ai research",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T17:01:10.020443+00:00",
-      "k": [
-        "agents",
-        "decisions",
-        "made",
-        "openai",
-        "researchers",
-        "says",
-        "struggle",
-        "understand"
-      ],
-      "n": "openai says its researchers struggle to understand decisions made by ai agents",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T17:01:10.020443+00:00",
-      "k": [
-        "anthropic",
-        "block",
-        "claude",
-        "exempting",
-        "labs",
-        "own",
-        "pretraining",
-        "research",
-        "users",
-        "while"
-      ],
-      "n": "anthropic to block claude users from ai pretraining research while exempting its own labs",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T17:01:10.020443+00:00",
-      "k": [
-        "anthropic",
-        "everyone",
-        "except",
-        "license",
-        "mit",
-        "mitnc"
-      ],
-      "n": "mitnc mit for everyone except anthropic license",
-      "p": []
-    },
     {
       "fecha": "2026-12-19T17:01:10.020443+00:00",
       "k": [
@@ -9452,7 +9232,225 @@
       ],
       "n": "ai is giving people an extreme case of future shock",
       "p": []
+    },
+    {
+      "fecha": "2026-12-24T17:01:26.234130+00:00",
+      "k": [
+        "approaches",
+        "hardware",
+        "hint",
+        "job",
+        "launch",
+        "openai",
+        "physical",
+        "postings",
+        "retail",
+        "stores"
+      ],
+      "n": "openai job postings hint at physical retail stores as ai hardware launch approaches",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T17:01:26.234130+00:00",
+      "k": [
+        "actually",
+        "anthropic",
+        "claude",
+        "here",
+        "just",
+        "one",
+        "released",
+        "should",
+        "use",
+        "versions",
+        "which",
+        "you"
+      ],
+      "n": "anthropic just released 2 new versions of claude here s which one you should actually use",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T17:01:26.234130+00:00",
+      "k": [
+        "anthropic",
+        "asked",
+        "complied",
+        "did",
+        "filing",
+        "intelligence",
+        "ipo",
+        "make",
+        "say",
+        "sec",
+        "staff",
+        "super"
+      ],
+      "n": "did the sec make anthropic say super intelligence in its ipo filing staff asked and it complied",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T17:01:26.234130+00:00",
+      "k": [
+        "ant",
+        "anthropic",
+        "billion",
+        "christmas",
+        "faces",
+        "nasdaq",
+        "quarter",
+        "race",
+        "revenue",
+        "slump"
+      ],
+      "n": "anthropic faces christmas slump in race to 22 billion revenue quarter anthropic nasdaq ant",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T17:01:26.234130+00:00",
+      "k": [
+        "alert",
+        "anthropic",
+        "company",
+        "cost",
+        "could",
+        "customers",
+        "filings",
+        "gurley",
+        "life",
+        "patent",
+        "paying",
+        "per",
+        "red",
+        "science",
+        "youre"
+      ],
+      "n": "if youre a life science company paying anthropic its a red alert per gurley its patent filings could cost it customers",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T17:01:26.234130+00:00",
+      "k": [
+        "chatbot",
+        "collecting",
+        "data",
+        "gemini",
+        "google",
+        "over",
+        "parent",
+        "student",
+        "sues"
+      ],
+      "n": "wa parent sues google over gemini ai chatbot collecting student data",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T17:01:26.234130+00:00",
+      "k": [
+        "anthropic",
+        "building",
+        "house",
+        "quasi",
+        "regulator",
+        "rivals",
+        "safety",
+        "white"
+      ],
+      "n": "how anthropic and rivals are building a quasi safety regulator with the white house",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T17:01:26.234130+00:00",
+      "k": [
+        "already",
+        "banned",
+        "country",
+        "glasses",
+        "lowest",
+        "lying",
+        "meta",
+        "world"
+      ],
+      "n": "meta s ai glasses are already banned in the world s lowest lying country",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T17:01:26.234130+00:00",
+      "k": [
+        "answers",
+        "away",
+        "drive",
+        "employees",
+        "knew",
+        "meta",
+        "might",
+        "publishers",
+        "traffic"
+      ],
+      "n": "meta employees knew ai answers might drive traffic away from publishers",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T17:01:26.234130+00:00",
+      "k": [
+        "353",
+        "508",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "grows",
+        "jumps",
+        "loses",
+        "market",
+        "share",
+        "study",
+        "traffic",
+        "web"
+      ],
+      "n": "claude s web traffic jumps 508 gemini grows 353 as chatgpt loses market share study",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T17:01:26.234130+00:00",
+      "k": [
+        "feel",
+        "insane",
+        "made",
+        "tech",
+        "year"
+      ],
+      "n": "why tech made us feel insane this year",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T17:01:26.234130+00:00",
+      "k": [
+        "256gb",
+        "apple",
+        "ask",
+        "best",
+        "leasing",
+        "ram",
+        "studio",
+        "subscription",
+        "ultra"
+      ],
+      "n": "ask hn is leasing apple studio m5 ultra 256gb ram the best ai subscription",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T17:01:26.234130+00:00",
+      "k": [
+        "app",
+        "chatgpt",
+        "claude",
+        "now",
+        "popular",
+        "things",
+        "works"
+      ],
+      "n": "popular to do app things now works with chatgpt and claude",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-24T12:01:11.280249+00:00"
+  "ultima_pasada": "2026-12-24T17:01:26.234130+00:00"
 }
