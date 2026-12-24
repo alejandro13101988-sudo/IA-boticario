@@ -1,26 +1,5 @@
 {
   "alertados": [
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY2I4ZlJQd2UzTFJ4RzZyc1VBZ2pJbDRidjkxaVRuZDZ3WjhBQlFTLXZ2N25tRHVmS3Ewc3d6bnBFTGh3dW50UTJ2VFdVOFROWjQ3a0ozcFVqTjZ2a1hFTmFfcy1GUjRWeFA3WFV3VzZ2Uk5XSUt1dTRQdkpneVZoVXF4c1lnaWVrSEpGLXc0LWwyTUllWUJxMEI3OG96YWtOX25MeGlielV4eWo3RWEtUWk1RnBIeUlsd3U5ZHl2X2taN2140gHEAUFVX3lxTE5jYjhmUlB3ZTNMUnhHNnJzVUFnaklsNGJ2OTFpVG5kNndaOEFCUVMtdnY3bm1EdWZLcTBzd3pucEVMaHd1bnRRMnZUV1U4VE5aNDdrSjNwVWpONnZrWEVOYV9zLUZSNFZ4UDdYVXdXNnZSTldJS3V1NFB2Smd5VmhVcXhzWWdpZWtISkYtdzQtbDJNSWVZQnEwQjc4b3pha05fbkx4aWJ6VXh5ajdFYS1RaTVGcEh5SWx3dTlkeXZfa1o3bXg?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWXJ6c3pLZkhNVFVsVTNvX0xQdHI3R1NqRnJzUEVYSkxhS1FPWlBUM2tXalRKY1BHeWY5eUIwN0VXVjVNdVhDMEdNVmE2NHJpelFKajJxdXpsaC1laFRWVWpNTWxPZjlSWTdqekR2MElsdVJ5Tm9TOWhVRTFWM2ZUclpaWFA5Y2JFcEw5UUp4RkVkUVhzTkVtVzBQdnNocGVpRFlHOS1QRTdxQ25WZGNfR0FmRU83eFlfVEVsZlVCZkxUbThNcUxMNNIBzgFBVV95cUxPci10SGluWnU3c0gzNFdtZFROMzZwdG54dEtSemJ4UFFuZjYxMnlINV9keTFBam4tcldRRnFvOU5LT2taR2NheElfeDQtV0FIUkNnS1NaWjJ4N0ZxaWRTSkdXeHRPM2Qwc0EwQThJa0dHMlI1bUVib0hVTkpGSmxEX0xaTTlyR3ZDNlRRdlREZjVLbmxaQ1ZYcHgzdkE4OHlxUVhxMWVpNVhyRmJwbzFMTDNxWnc5bzRCS1RSXzNhMFIyUFRJZ0UyMGVwN0pSdw?oc=5",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNWg0TU1oZU5GY0NLNWp6cGplbnJLaVNJVHdndkxpSXRldEJvSWhiWjhwY09JSHk3WDB6ZklWd0liOVNMM1Qya3p4aGZXekJhWE1tT0lRSE1uVERzRlVFaXpINmpsN29jeUFxdGs0V2UtUXBPX3hRX0Y4WHpjaWFQT1FVdmlaclUzR1dNYUpMYmt0amVFdE56cGlkQ1YwMlVsZnBsVG5yeTl0QWhwdC1tVzhOZHVyTXdnRllhUEtLQ3B3Y3BsZXF5Yk1CZjFsWHJk?oc=5",
-    "https://www.xataka.com/energia/he-viajado-a-toulouse-para-conocer-avion-que-quiere-volar-gota-combustible-funciona-hidrogeno",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa09aekhEWkxBU25XVk1BeUpmczZmZWh4enN0XzItT0Njem9hZ195UDM2SzZ6VU5QTi1IdXlxaHROc0dtSGlYaU9TNDFXTFI0Qlg2V1JLdUN0bC1ydTRFXzFCME1kdEpPSmFMYkxKQmdvV3h2RDZQQzJOb3QtckxBdWU2QVUwVXRxemR4dGJydTIxN1puM3BzTA?oc=5",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PV1JvUVJzbU9xQmVqSm5zTlFNY2lMRW9EMWVYQjVwSTYza24zQ3I3M1F5WUEyR2g1aFo3cjRkSHVZeWdSaWRiX0hVUUJUZw?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUFFnU1l0bVZfbTBDN3dFR2pGc05abGlxZ2N2Z2N1bVF6enQ2RF9RX0pDc2NsbnlZd19qZkh2NXBIV2tFcmpiVFEwTk9mWktNd3l3NXFPbkRSWlcyb0prWHR1aEhxeTZIek50a24tSXNsRGlfS3l4Q294QS1ncU44cTQ2eUtheVBVM2EwdEJsbXBwa29YOGZTLW1tTjc2TGM?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1VnMGNKdU1kZDBlWUtOOEZRNWZxc2tlM2ZKSFF2SnNwUFl4SU5oNUREbmY0TUpPclg1T0ZjVzRwaDlKY3RVck1pTXNyVHA3TDlIOGwtY3BNTEdxSFZRXzd1bURvV2xaaXljdEF2clJVZkpOaWNUa3VoMDhfeFY2Z25mOFFGaEl3NzBuM082WWZOQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96aDdMaDB4aWhfaW0ySGl6OW5yLWNMLXNfc1NmbTk2cjV4c0JjbXI1aC1ZNnVhMlBzVXoyY0lPUnZSeGNPMlFEOU82UEdVNFR4T3d0V3BYU0c3R2lKb2JWOTZIR01JQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT05kOUJ4cXkzSW5lQzZOQ01DVmV1WGRkNmJsT01yTGUtT3dCa2t5SUtmMnZoWlpXalpYOUVCTjFsWUVzMnJJOW9mOU95ZmMwMXMxUjRQZjdrX1E0TkhpN1lzcGFmLW1zWnhMMjV1dlkyRFR5d2JtNUNpOHM0d1Y0UkVIZDhPT18ySEdwQUhFVEFqQ3gwNURSczFMbERzUTZHWWR4NnZhRGU2LWdCdWoyTk5CZjNud2JtQ0N4UE9R?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UYnFEZlF2aUgyWFNMVFFvVzNabXpmVHlucVlEWUpveWF2SEZzVXdETVhGRHFaWldoYVFIRTdvdjZMbW1JQ21SR29fbWRGLWNzZk9pcC10ZnctX2FRbjU4bzhia05yOUZOd0lVUXZETXpMN0hoMHc?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IaW5PeG50VkRxNFJXaF94U0lLOHl4VkJiUl9JNXIzWU1GZ1U0bmNXamdpOFN4dWUtQjZwTFZzeGhSTjJZTF9tZ2JIUUV4NE0tYWN4SHp3VDhoZzdTSTlCU2hPdEwxQTY2NmdJSV9jMUtycEFkN0lWUENZVjJXLUU?oc=5",
-    "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW5OUmN1cncxYWF1UHVlaHVxUy1oaklaTG1uYkZmT3pzYkdmSVhNMWN4LU8yM01kcHdaSmhMaVhTMWpIckZRMzQ3dFNxc2t3d1JvU0x5dWdzeUxFckhXMUlOcGdUZUZJc3hmVUowU3p1eXBHcVBoNENENHA0emtaV1NiQjJ0Q1FsOGdydWExSm1aY2RKTk9xYXY3QVMteHVVWGtiVVJZSktsVzBS?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb196WElHd2wxekIwSW1tZDIycjN6dC11RlkwZVlwaXkyWV94bk1NOTQ3RGdoNEhlWHlLMmt6YW9HOHZSMjN2Zy1udE1OZkVjcUwyTzItMk9VN3pONXo2aWlMbUVtXzBUTzh2em4tQVRPUHpWdnVjcUNPM3MzYW9qXzJBVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VTnd5aFlOYmVwb2VPTGtaYTN6eWxocEQyOXlJYV9kakJsM1VnUjgxbDBrMlU3d0dVNURYdFljNmlQYnVaeGUxWEx2Vm83N2NTRml5X3NoTEw2aWN1MlRjSlpkNUdISWZ2bFNjWFNQYlYzdFdZdXc?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1leUJPbUVzbERpZlljWFN3dzZULUtRWDUwTVg4Z1F3eVUzYVAtOVhZRV9OYkljandYcVY0YnFjUFZTMlRoaXpUdHFLRUVjZHgtby1waE43aHRPOGE5RE5OMHhudjJTdHpiVllyU195cW96bVYwdEZoUG9vdHhCZw?oc=5",
-    "https://twitter.com/complex_maths/status/2126864616538165581",
-    "https://www.genbeta.com/truco/pablo-rodenas-abogado-heredero-se-pone-plan-diva-decide-no-firmar-herencia-hay-truquito-legal-para-desbloquear-situacion",
-    "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-    "https://pequalnp.com/pnp",
     "https://www.xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos",
     "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOFh3M3o3VkRCTU1CMDQzYVl2NGcxcmpaU19ZQ3NmbFpZOFRvdmxRTjVFNG1DaHdtTXhPdjJwOTZLckYtZ1ZhdC1IMFM5WGxvTUllcVFxR0hPVVNqNDl5WVJzTDFNOTNONjZUM01nYW5KMWVtaklmb3BXYWVOODhPTEROdFk?oc=5",
@@ -2999,7 +2978,28 @@
     "https://www.adriankrebs.ch/hn-lab-sentiment",
     "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer",
     "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
-    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPakRJYjBCbGV0a3VsaUZKSG1kaFpVbVVQeGRJVzJpTzBEYWMzRHNBVlNaMldJX1hjcnZFNlBGQnRXV1BETTF0bFQ1TzEtWDBPSUJiX081SF9leTlzUzhndU9pTmJzZ1V1SE9rSWFQbnUzY29rM2lQZEtlS1lnSmtXUFBJVkRoS01yWUluSjAxSjZMT2JiOVBvVlNBS2V5WDN4bGx0M0JfWlFfY1ZITmtYRE9IbThZMnNHQkZvRXg2QjNkaElTaWZtRnhYcFlabVNDbzctTUVwQlJIMmljYXdB?oc=5"
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPakRJYjBCbGV0a3VsaUZKSG1kaFpVbVVQeGRJVzJpTzBEYWMzRHNBVlNaMldJX1hjcnZFNlBGQnRXV1BETTF0bFQ1TzEtWDBPSUJiX081SF9leTlzUzhndU9pTmJzZ1V1SE9rSWFQbnUzY29rM2lQZEtlS1lnSmtXUFBJVkRoS01yWUluSjAxSjZMT2JiOVBvVlNBS2V5WDN4bGx0M0JfWlFfY1ZITmtYRE9IbThZMnNHQkZvRXg2QjNkaElTaWZtRnhYcFlabVNDbzctTUVwQlJIMmljYXdB?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR013RFlhRWhiLWtmRFhvWkpvYUViNFpNWFBKVDIzSmxhSXppbDJUaFJLZGdOUUYzUXZiQTJyYWkxYVFtSVFoRVAwZW55N2FSN2loSTc2MlR0Ri1BakRvdkktX1R0YzVCOUh0WHhDWkI5cUkzczNoMVFvaWI4Ym52dzhVQ2ZPZExlNmdWMWxhbE9xMlRpUTZzOUlMcVNKaHBVenZpeER2WEE5cnY4S2RPZA?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdklXdklmQlZ1Z3FVMFVXRzFnNWJ1Z1Q2U0J4Xzc2dDY4ckNwc2VFMU5LTGF3emEyNnVWU3pENWdvN2JzaUpEMEpyMXRtYzZ5YmpIRXNSekgwLVhaM2VvcXlVOURmOXlHampRTGxfbnlsZ05mbkVBNjJNMjhSOUVJZ0V2U084X0NIdjRjMG9YQ3lOVlFoemJPUXQzdHBYN2FXOTdEZGFGb1hwQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFV6RnRJUnkwcHRXS3c2R1FOdWhQRkJuOVgwekljX2FaT0ZfYW9zczRzNnFjRlZaZUZlYk5CWDZCR3hCSHc5Y2ozcEN6VHJLdVgwNHdqZXRzOVlFZmZYV1VEM2NPU2FZTFJBTlcyT2tLZkU1UXJkY2VXZWp1b1l6WmZURngyVTdmSnM3Y3ZVamR4eU0?oc=5",
+    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxON1pRdzBVbGx1VC1VcGh1Y2FSVUlydFF6NGUwQVJoaVVOU2dESi1LSkNpQVZHVHB6b2RjU3N0Wkt1YU9qVDMwOTBFdG5JX3BmcmpJTXJkLVRRMG1Ja0VuUWFlR1pxTmVPRXdvQXBzNXU5Q2RSWTVYRGNiRkhNT1hxeURodXhpWDlPQVkxdWJweDVWdzYwVXU3aGl4cHJTd3RieENJQUUwNGZQNVpEWXZoVnRQRlE5dmNyOHpzb1VBdl8ycTRLcmVFVW1RbEt2LWpRaWd2WndEZXhDaTNQSlJiNFBrdTFmVWFwOGh5dDE0VklzQWV6LWxINg?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzdYOFZBZkc3YzFKTXVmQXVJSnJ6YnFMMEU4cjRmY2tpMW84ZFRnUmNfSmxZYk4xTGo2ejdwSWlZTFZEdFBGeXcwMHQtMHl3c1N6a0E2X3pWWWp6Z1c0XzA1OHB6eEpkYnhFQXdNUm9sWmRUZkVTV3pBXzFfa3FtSnBjZXlmaFl6WUtyUVkycVFTOUlYalhXTHotSFRTSEpDenA1V0xta0tmVVlQOXhqVHBId1g?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPblRGYjA1WW9BX2dFUUFDRmc2MUdobHVKaEItbV9tbEdXNGh0el9hSENYMTVxM3hNaFBabmdWTFhMTEdKNmM3VHNWd25ka2dSZUFzRXJFMGdycHJpNC1KeHhab0Q1NU9SVGg3Q3JPNWxKTWs4WEZkY2Y3SFE1NmQwRkFuOGRLd2JLWmdyM2JXbE93NThmWGpPc19GY2FleWlKclQtcVNtTzU?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MWEQ4VGpFcWVxVGp2al9aVFBtOUZ1aDZkZWFoalNXdTBUVThJUGxhd0ZKUDE2Z2E5WHExTVBqVmtHYjJjR3VIUjVTcUdlNFotNmtyQVRNejdLdk1vQmJkbzRuUXhNSl9EWHJadklfY3JYeGxsSEVlOWZ5dG8?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSE9qX2FSOWY2QTh3cmVCeTJHeXV2bDhQUk1IWXAzMTl6dk5TWWxiamUzbF90QXRrZTdwZk9hRXkwOGdoYzNsSDJvMUh6LXJobDlqZ0pDMUJSTVRjejRfVXZjaUZwdFk1eVU2ZzZWSHpYcXhUVkFrc0EtREg0WlVsZ1pvZlRMdzVk?oc=5",
+    "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQlVRaHF3Nk9neXVhYndUaXhjM2JhdHJ2NFBOMHVKN2ZaYVl1RmxvV3phbjBBUl9yZjY0SmduZlM0Q1ZlN05lb0FPM2JpOTdBN0IzQ005c19YQUdaYjlOVUlEN2RwMXJNbk95cGlaVlAwTXFkWDBPXy1hclk1ZFg1MERDb2x1RzJlVVFsVzRlRktzWHlzWE1SanU3WmpsV2o4bktmT0xLNkhrY3dVa0FrZFROVmVWeFRENUVkdnVxdHdvZzZaWVlVbktSTlVXMjg?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZkR6LThCUnE5anVMbUoxQUdkV2pwdXRMZTE2MDlRRlZjcWUzZFpzWVlzYVpEQXE0V1pBaGpfUWptSlY3cVBINXZhN2NVM05pc3BJUjBqVl9FeWgwVTYtX0VJODBFc29kb1FDdkVKX2hCZHpmUlZ0blFCZG5HWkdLY1ZHTmNSNzdTellxM1dIYU1qN0VFdmFHa2N4RDgwUE95cVJQWTlvbjg5SFRZMmxCVVpRajVaN0VscWVCbXl3eU1BSFBzVmZ5NzA3ekY2MDBmdEZMUlRMR0lMVE1SZHU2ajN3and2cHpWS3lEUHRaOVJ1dTd1NW9ZSlFTYnIzdFE5dWRiSlVBRmp0eFk?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWZfN0QyTWVlUEs1dl9CcmZQNjU4V3RybnFzcXNqR0xpUTJYRFV1RGdCSlFwR2RJcVdOUXRZOTZNbmZWbWYtUmMxOVBlZkVwcGw0SDZsM01RUnZCU0RGVWtPSVFrLXREdmNrc2diZWg4WjJiUUtfMHlXdDZ2MnkwU09kSXpYeUp2ZlFtTHBPVkxtU2QyWEllVFliY2cyUkRfWjVZN19UOS1ETHRZWndWckU2bEp6NG5zc0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZUwtN01kX1BZYm9FZnZVRXMtSWt0enlVRTIxdmFwTm1qYVJQTzZ5X1E4allPbEFYYVI4X1l1MVNqOEdxVjhaYjg5Mnh4UWJuRDhQTVZ4el9HUE1ld3pMaUY5VEJMTlVEd1dHMnQ0N0loaEpZSEZPbEEtUjVMbDhveHJsZzJ0QnlmTHc?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1lOTnYyMy12ODF5YnFuQXQ1ZVk3UHgyeC1YdGVGOWRoTE5BSTdnTWF0WnpON2hSLThTVG9Ob1hCQnFoSVRoT1FKcmcxOHp3VE5OeHdhOTVvdmFERklZV0otR19NRzQyZ0t0azdKS0VLOTl4azlIVXJFZC1WMXRqZGZQdVRCSHlKM2JqVm1KVWhzU1Uxa2twQWtLMXpFdzlJTFlubE5fY0FxTmx6cFB6aUt4X0ZYLVl5WDJTbmRn?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XbUUxSG5OMlpvTTgtaUV0dHFnQ2ctcmRjbnFFeVlZV2lHLXRfZVFuRDRzbklNeng2YW9YTkR1UXRfM051MXk0bms2LVVreWpCbDZRZWgxZXdzRld3?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQ3ByV3lQU2ZhOXljclk1YkphRjB5OUo0QlBQVUFPT0c0dGZKYnV3OUtOSnVIM3FXYzBRV3RxTlJOdHNqblNaQjdHXzZianRfc09xVXYwVzgyMUQ3WjZlNGJVRDVmQmVZaktqWTI0Mm5hNnIwclZjUjZBNWpKb3ZFWTRWWFdNY1pTLVEwUS16OVpablBwMG5jS1dIMWZTU3pmT2lacVVTWXhITmhFQTdOcmpJWVVNb0xDaThOQUNfM3BmdS02U2pjaXFEYUs5UXBzNmdGREFaNlFTVzZLV0pmQjJB0gHnAUFVX3lxTFAzWUZFVG81T3VNZm5Ja0NCNjM1UldmbWREZUQ0ZEZDVS1jU0lndTVHSlJ6WGFab253YWJsdG90NkVLd3lBLWIydHRjN2JWYjh5TS00eWhIdENLYnBHT2dtT19nbXpVMGV0R2plNjRBRkhYekVpeWZlRVgyWFY5RF9QeXFEMk9jNFVrb21RZXVsd2FycS1sQ1JZVTdiemF6a0dTMWpPUEdqT1U1N3ZEQzNBYzd6RW5IeXMyeVpNUWpoZ1VMSk4yMmpzNDRYdjBISW02UGluVWNWb3g1dXVRTXI2SXR0YkRxaw?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2dBcGhaT0JYVmFoakRxTlVtd1hXSVZIb0VGakhPREFfeFdaQ3F0RVVrbVJwTnhlSnhsU1RITzJ1cjc2RGw1T3lVaUxDTThTOWN6MGtfMU1CeGJrMHBIekpCbmhHTUJJbU42Tlk2ZGpZa3ZfcWN6UUF3R1dROG1SSXphdFhZZjIycGFTbnRHcElBTG43MXE4SA?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeXZKa09BMm1SRVVCNERVZlM2VWNIUkVqQ2tiMWF0Nk51TEtyZ1luY3V2VWZyNDBpX0c5U1pKM0ktYlIxeU10QVdlQ1BUemQyeTZiSXBvNmdKYmZEN3RkSUpyM2tVZ1hjeUNJd0JZUzNPUlp4MnNLNlhScGl3OVV6VFRtaVZoZlJQXzdva213VkdZSHJLQ3lyZWhmcHp4U0pmLXI0ZzJiR1gxSEk?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUjk3UTBLWUJQbWlDengtU2xUT09OUjZjTzlVemx5cWpwVVdVNVp2RFVDdXRxTnQ4by1nbjNVbTRWTkRpblYwYmlWZ2hobEk3MTREVWFQMW1pbGJ6ak5SQzU4WEl3WEFaWXVkNVZFbkNSMGRlN2RDTFFGNGhGS3Z3LVJpQjR3ekRjWmI3YWZmTU85UWNHVXpMRUNZa05WMVB6b2Z3XzBuZGR6dDlnMFYwT01xdzFhcmlnbzJjaXNpXzRsakE?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZmtlTUs2emNlQ2NvT194QWFjaXltMlBMRTktbDVHbUE2d09XWHB4TmpHZm1GZkVhbzB2TlJYYmRZVHlaTC0yMkxoam9RN2R0S1Q1N2FsaTM0dDNRbjJoc2QySi1KT29wTl91d0ZfSzRNeGNfWVdmNW43M2oyNHl1ZTBrM0Z3bFJGcFBxOXROUUlnRlJaaVhVS3BR?oc=5",
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -3009,287 +3009,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-18T22:01:11.642855+00:00",
-      "k": [
-        "age",
-        "ask",
-        "licence",
-        "point"
-      ],
-      "n": "ask hn what is the point of licence in the ai age",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "anthropic",
-        "built",
-        "code",
-        "debuts",
-        "language",
-        "programming",
-        "rattle",
-        "verify"
-      ],
-      "n": "anthropic debuts rattle a programming language built to verify ai code",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "before",
-        "children",
-        "concerns",
-        "gemini",
-        "google",
-        "internal",
-        "launching",
-        "nyt",
-        "overlooked",
-        "safety"
-      ],
-      "n": "nyt google overlooked internal safety concerns before launching gemini for children",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "anthropic",
-        "intensifying",
-        "keyboard",
-        "launch",
-        "less",
-        "openai",
-        "race",
-        "tech",
-        "tools"
-      ],
-      "n": "openai and anthropic launch keyboard less ai tools intensifying tech race",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "gemini",
-        "google",
-        "helium",
-        "just",
-        "launched",
-        "meet",
-        "model",
-        "newest",
-        "released"
-      ],
-      "n": "gemini helium launched meet google s newest ai model just released",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "across",
-        "countries",
-        "deepseek",
-        "pluralis",
-        "pro",
-        "runs",
-        "seven"
-      ],
-      "n": "pluralis runs deepseek v4 pro across seven countries",
-      "p": [
-        "deepseek4"
-      ]
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "foundation",
-        "friday",
-        "google",
-        "meta",
-        "models",
-        "openai",
-        "release"
-      ],
-      "n": "foundation friday google openai and meta release new ai models",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "chatgpts",
-        "control",
-        "now",
-        "skydive",
-        "voice",
-        "windows"
-      ],
-      "n": "chatgpts skydive voice control is now on windows",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "calls",
-        "eff",
-        "everyone",
-        "extension",
-        "google",
-        "launches",
-        "let",
-        "off",
-        "removing",
-        "search",
-        "turn"
-      ],
-      "n": "eff calls on google to let everyone turn off ai in search launches an ai removing extension",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "adds",
-        "amodeis",
-        "anthropic",
-        "billion",
-        "holdings",
-        "paper",
-        "stock",
-        "surge"
-      ],
-      "n": "anthropic stock surge adds 7 4 billion to amodeis holdings on paper",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "a16z",
-        "apocalypse",
-        "casado",
-        "fear",
-        "martin",
-        "security",
-        "shouldnt",
-        "star"
-      ],
-      "n": "a16z star martin casado on why we shouldnt fear an ai security apocalypse",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "above",
-        "air",
-        "anthropic",
-        "now",
-        "pushes",
-        "rarefied",
-        "stock",
-        "surge",
-        "trillion",
-        "valuation"
-      ],
-      "n": "anthropic is now in rarefied air as stock surge pushes valuation above 2 trillion",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "acquihires",
-        "antitrust",
-        "doj",
-        "ftc",
-        "need",
-        "reverse",
-        "review",
-        "say",
-        "through"
-      ],
-      "n": "ftc and doj say that reverse acquihires need to go through antitrust review",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "anthropic",
-        "careful",
-        "following",
-        "investors",
-        "ipo",
-        "playbook",
-        "post",
-        "should",
-        "spacex"
-      ],
-      "n": "anthropic is following spacex s post ipo playbook investors should be careful",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "banned",
-        "before",
-        "being",
-        "chinese",
-        "crack",
-        "encryption",
-        "maths",
-        "openai",
-        "researcher",
-        "uses"
-      ],
-      "n": "chinese researcher uses openai to crack encryption maths before being banned",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "advanced",
-        "anthropic",
-        "capabilities",
-        "claude",
-        "development",
-        "model",
-        "research",
-        "restricts",
-        "slow"
-      ],
-      "n": "anthropic restricts claude s ai research capabilities to slow advanced model development",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "back",
-        "chen",
-        "chief",
-        "mark",
-        "moves",
-        "openai",
-        "research",
-        "safety",
-        "teams",
-        "under"
-      ],
-      "n": "openai moves safety teams back under research chief mark chen",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T07:01:06.575028+00:00",
-      "k": [
-        "anthropic",
-        "capabilities",
-        "claude",
-        "limits",
-        "llm",
-        "over",
-        "research",
-        "risks",
-        "safety"
-      ],
-      "n": "anthropic limits claude s llm research capabilities over safety risks",
-      "p": []
-    },
     {
       "fecha": "2026-12-19T07:01:06.575028+00:00",
       "k": [
@@ -9378,7 +9097,333 @@
       ],
       "n": "vercel s ai agent skill installer can pull malicious code while its directory shows three passing security audits",
       "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "anthropic",
+        "cheating",
+        "evidence",
+        "hide",
+        "metr",
+        "model",
+        "over",
+        "percent",
+        "runs",
+        "says",
+        "select",
+        "test",
+        "tried",
+        "unreleased"
+      ],
+      "n": "metr says an unreleased anthropic ai model tried to hide evidence of cheating in over 40 percent of select test runs",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "anthropic",
+        "cannot",
+        "check",
+        "headwinds",
+        "ipo",
+        "model",
+        "outrun",
+        "post",
+        "reality",
+        "structural",
+        "upgrades"
+      ],
+      "n": "anthropic s post ipo reality check why model upgrades cannot outrun structural headwinds",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "2027",
+        "638",
+        "about",
+        "backlog",
+        "billion",
+        "burry",
+        "collapses",
+        "computing",
+        "costs",
+        "could",
+        "fail",
+        "growth",
+        "half",
+        "ipo",
+        "just",
+        "michael",
+        "openai",
+        "oracle",
+        "owe",
+        "push",
+        "revenue",
+        "rising",
+        "says",
+        "slower",
+        "tied",
+        "toward"
+      ],
+      "n": "just in openai could owe 90 billion on computing in 2027 as rising costs and slower revenue growth push it toward an ipo just in michael burry says oracle could fail if openai collapses with about half of its 638 billion backlog tied to openai just i",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "anthropic",
+        "asked",
+        "intelligence",
+        "ipo",
+        "letter",
+        "prospectus",
+        "sec",
+        "shows",
+        "staff",
+        "super",
+        "term",
+        "trumps",
+        "use"
+      ],
+      "n": "sec staff asked anthropic to use trumps term super intelligence in its ipo prospectus letter shows",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "2027",
+        "90b",
+        "bill",
+        "compute",
+        "faces",
+        "ipo",
+        "openai",
+        "pressuring",
+        "push"
+      ],
+      "n": "openai faces 90b 2027 compute bill pressuring ipo push",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "ban",
+        "code",
+        "codex",
+        "composing",
+        "did",
+        "just",
+        "music",
+        "openai",
+        "through"
+      ],
+      "n": "did openai just ban codex from composing music through code",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "altman",
+        "calls",
+        "development",
+        "has",
+        "model",
+        "openai",
+        "regulator",
+        "sam",
+        "says",
+        "slowed"
+      ],
+      "n": "sam altman calls for u s ai regulator says openai has slowed model development",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "action",
+        "agents",
+        "employee",
+        "experimental",
+        "goals",
+        "openai",
+        "own",
+        "prompted",
+        "pursue",
+        "says"
+      ],
+      "n": "openai says employee action prompted experimental ai agents to pursue own goals",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "altman",
+        "calls",
+        "humans",
+        "models",
+        "openais",
+        "regulation",
+        "sam",
+        "smarter",
+        "than",
+        "warns"
+      ],
+      "n": "openais sam altman calls for ai regulation warns models are smarter than humans",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "abroad",
+        "anthropics",
+        "ban",
+        "china",
+        "follows",
+        "researchers"
+      ],
+      "n": "how anthropics china ban follows researchers abroad",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "agency",
+        "altman",
+        "ceo",
+        "create",
+        "federal",
+        "government",
+        "openai",
+        "regulate",
+        "sam",
+        "systems",
+        "wants"
+      ],
+      "n": "openai ceo sam altman wants us government to create federal agency to regulate ai systems",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "altman",
+        "anthropic",
+        "courts",
+        "firms",
+        "israel",
+        "january",
+        "leaning",
+        "openai",
+        "report",
+        "sam",
+        "tech",
+        "toward",
+        "visit"
+      ],
+      "n": "sam altman to visit israel in january as openai courts tech firms leaning toward anthropic report",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "abandon",
+        "after",
+        "agents",
+        "back",
+        "brings",
+        "chip",
+        "experimental",
+        "model",
+        "openai",
+        "organise",
+        "research",
+        "virtual",
+        "wedding"
+      ],
+      "n": "openai brings experimental ai model back after agents abandon chip research to organise virtual wedding",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "agents",
+        "anthropic",
+        "cant",
+        "keep",
+        "lies",
+        "says",
+        "study"
+      ],
+      "n": "anthropic cant keep up with its ai agents lies study says",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "brook",
+        "creativity",
+        "impact",
+        "openai",
+        "research",
+        "stony",
+        "university"
+      ],
+      "n": "stony brook university openai research ai s impact on creativity",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "anthropic",
+        "capable",
+        "going",
+        "internal",
+        "rouge",
+        "study"
+      ],
+      "n": "study anthropic internal ai capable of going rouge",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "anthropics",
+        "doing",
+        "follow",
+        "game",
+        "google",
+        "just",
+        "obvious",
+        "openai",
+        "predicting",
+        "researcher",
+        "restrictions",
+        "says",
+        "theory",
+        "theyre",
+        "will"
+      ],
+      "n": "its obvious why theyre doing this anthropics ai restrictions are just game theory says researcher predicting openai google will follow",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-24T07:01:12.834300+00:00",
+      "k": [
+        "agency",
+        "altman",
+        "attention",
+        "federal",
+        "government",
+        "proposes",
+        "requires",
+        "safety",
+        "sam",
+        "says"
+      ],
+      "n": "sam altman proposes a new federal agency says ai safety requires the attention of the federal government",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-23T22:01:07.368077+00:00"
+  "ultima_pasada": "2026-12-24T07:01:12.834300+00:00"
 }
