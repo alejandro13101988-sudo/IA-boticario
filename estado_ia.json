@@ -1,24 +1,5 @@
 {
   "alertados": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ac2tERHd6VHlCM1drZ3lfUzM3TFhmcHc1SThfTWRtMW5VcjVOSW4yUmE0U2dwT0dUR0RKeXNPU0tZRUVzbkpjS1hKTUpfVnJXazVnSHVSdGN3eVJaWjdfcnNjMkFqckQ3U3d4ZjNEYVlPOUUzMEE?oc=5",
-    "https://news.google.com/rss/articles/CBMirAJBVV95cUxONVNSZlRiZkRrc0xydmY5Ykk0RTBXWmZHTDdNYmVLUG9xU0xyZnRVVUJCZWZWa1JZdjZIVllYWWRYOUg2RC1aZnBYU29uYmpSM0hodXZGaWtpUEFRNHZrMmFnNGR4SHhPR0JMX2tZVkx1ZWxDYlhmS1dGZnljZVRlSzh4WGM2dTI4TlNOY3lmOHBNMUNmeDFGYmZBNEtDeTgwQU5RYWZ2T3pPTk1JZ1FtZ3RWVXcwc0o2NHlMd2pvd21Ed3p1NWNOZU5tNUJBSTg4VVJOZUdLZ0J4Qmd2ZEtyUDd1THJuVEd0MmtMaUVSRkVkNkxtODhzU0xHSkJvWHJuMkNUZm1pZ21uY2VaZkJ3ZkxQbDhlM3dZUEtNT25rMlYwdHJNMnJieldwOW7SAawCQVVfeXFMTjVTUmZUYmZEa3NMcnZmOWJJNEUwV1pmR0w3TWJlS1BvcVNMcmZ0VVVCQmVmVmtSWXY2SFZZWFlkWDlINkQtWmZwWFNvbmJqUjNIaHV2RmlraVBBUTR2azJhZzRkeEh4T0dCTF9rWVZMdWVsQ2JYZktXRmZ5Y2VUZUs4eFhjNnUyOE5TTmN5ZjhwTTFDZngxRmJmQTRLQ3k4MEFOUWFmdk96T05NSWdRbWd0VlV3MHNKNjR5THdqb3dtRHd6dTVjTmVObTVCQUk4OFVSTmVHS2dCeEJndmRLclA3dUxyblRHdDJrTGlFUkZFZDZMbTg4c1NMR0pCb1hybjJDVGZtaWdtbmNlWmZCd2ZMUGw4ZTN3WVBLTU9uazJWMHRyTTJyYnpXcDlu?oc=5",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTZEX2ZXNVlyYTVXcV84Qnk5b3RFZnYyWEsyYlRSRG9RSkNVVmpXdWloT244djNTTkxPTF8wX3JJRnRkWkZZS19nWFNYemdqRzVrU0RzRk9tX2oxSzctd3lsd09vVUJMT0hpaUJfVTlZRFB4V2ZIa3N2YUxvX0NROWVjdGhZT2xMM1ZTNm1sU2JfTXZpUWlKQWg4NnNiRHNsNXN2MkJrRVZWemE3?oc=5",
-    "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
-    "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
-    "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUkREOEhwcUZxN3ZzaDBwNVUxRnVkNGFUQkJvSzc4SG85d2hHQXNVanA0ekFKWmpWbG9TeDE4QVE0NU5faUhCYnlwMFZ0R0pLdkY3RlJUZm9vM3ZFM0M2cGV6cU9uWWViczNnbG9SQWhyb0lsOHJFazVYbTNjNlQybWdLNVRGWlUyMTZkTmFqX2RUSnQtcFE3c3dRN2FXejdLQTFuaDluMmN2NUowcnJtazkwWWRtd0F1R0tzbEExcw?oc=5",
-    "https://www.xataka.com/robotica-e-ia/google-explica-que-nuevo-gemini-4-bueno-uno-secretos-que-se-mejora-a",
-    "https://weights-as-code.pages.dev/",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcGplcEdzQzlWM3Y3Nkk5ZTdKQmFIdDFfTUtZdmY4eFVrcUJkUE1UZThGdGxaZ0dTQXpaUS1wT251VnZRZEJCRFYtcmdHdm9oQks5NVZQXzl2NWdvQ1FwLWgxOEFlUWh2aFVZMURMWFZTWUh0VGtZQVduMElFNmI1UmFIODhOSVoyRUJETGJDaTNScm5uNkljS0hKLXc1RGVJNjVN?oc=5",
-    "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZjQ0SEVoNDRSdnV0UlR2SnZuWjl4TURySDljZ0N1eUpyUVAtRkxxVUVHU2xNLThrTTVTOFNoblhtbTItMjVLR2tzSi1ySW5MbUNLU1NjQlBqcDVTS1hMTzhRTnhaYXNUS1hiN0RjemZwaTU0bm1zbkppblMxaGxYLVpRYkQtclFGTEljbnpMdy1POE5yVTlUeU4xMFZqRlNMUUswV1h3VDdDQmdQQ1E3WDhkeXd5UmQ2RUpqWVlCNzlKaDgtQWVXM3k4TUZZUW1nTHN5TU9OVFRHUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR21pTmREQnh5RnN3b3RNb3NKUzA4VzQ5WTgxdjlqNWV1QzFIVldDRFFnV1BtaU9zM0pOQVZ0OEhfS29DdnlQQl9yVEh1akJ0UDdJTjgtbjBsWDEyZ2NTYmg0WC1fQ3htU1FfVi02OEZoUm9PbThxeklMZXBTVDBvN0RXSVJabmlfYmZZeVBPYkl1SXp2eVIzNTYzOG5kSUlqOG1ZZmpBNWpqU3pr?oc=5",
-    "https://news.google.com/rss/articles/CBMiowJBVV95cUxPVVdGRFdjbURPTHdOYmpGdjVlLWNLZTRGdTRCaUVvemhSdzROYlpJdFRRTmE5NU5WZHhpcnQzRmZKaTBpYTZ4dUR0aUZJdU1XRHMwbHdEOEJYYmtHQ3poZ0pHNkpmVEY2SWxZMlBrR1BuRFNhS1NlXzNscG1lN0gzMXRCSVVSbUpsMDdnaHp4b3oyNjQ0NjRZRDZfUXJ6ODZzWF95OHptdnhsdl9yMGI4aGJsM0VQbV96OVhfdzBvbWZMRExORk5HMDFIbU8tU0RsTzNqRXZZOUl4dlAydE90S0RlczJvVFU0cnl1TTBTZTJuTmVuSG85QWEwVXlHa1Q1WGlLRHVjMjk1MFBPYlpHR3NDamYybTVsb3FtYXp0eDlvLVk?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UMzNtTEs3QjJtb28ydkp2QW1qQUQ1N3R2cHo1UkVqVWFjaUx2R1pxeEE2V281UEx5SXpBYWdjZlg5REZwWHRqc1VDOXgzRnM1dHJqaWhFTHlBX2NZbEhfaVJaVzhfYkpRRzUw?oc=5",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0wzMjcwU2dlUWhSdEZqVzVKZkVRQnlfdzV0LXJZeEpibU5rUDk2Y1B0c2NycnpzSVA1VFYtSlVkc3VRNzFUTlFaVDRpZjNycXR4TGN1aURMZnBNR0RKMXlTdlBNcFVGWEtqSExHb2ktX0NjTy1zTmN4NzhWRVNwZFotRkMyYlhYeUNoYjZKbjJiWXc?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE40eF9PeEVpd0VUQzd6V0NWVzFjVzVfXzFJQnNORlhTR1o0eW1TdUlTcE9PWmZpU0dKcVBhV2RZeHZRTkRHU0NMclBEZ29FWFFoX3M4U3JPMUVuRG1kTzk5SGg5cnhkaHJqODNleXhSODZXaDNvWE5EV190V2NfSjQ?oc=5",
-    "https://huggingface.co/blog/allenai/olmicro",
     "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
     "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
     "https://huggingface.co/blog/nvidia/autofa",
@@ -2999,7 +2980,26 @@
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbmlnTTd0NkRsWEhEY1FfSTRrbzlwYWplenphR2F0VVlnU2NsclNGS0p5T3ZyYVhWS3dlVVE2ejdkNGRmSHhMb3o2NTNxdF9WaTFIMWstYXU1dElHRGVsU2pPcmFkQlNMb2Ixd1c4QmV5Z2VpdFRfVk1kQzNTTXhQbVRMM1Iyd0U5Q3hSLWxnNHNxdjQzck9lOF9Uc3hMcGVxMkhqSkdtYy0zSWJzQW91eklXOC1UMkZZRm9mMmtjZVFPLUdNWTlXRVEzMFJqVjFEekZza2JnNNIB3AFBVV95cUxORjJ2eHpOdG1xVXBBa3N4aElESld2V0V3OE9JUlFxdVhxM3hTNl83TDhISktNblgtczd3SFFQaDljcXR1R3hzUTVkRXVkWWkteXAyWllBcDBscDRmcTdmNXgwdTJMQ2Z3WWMyZWxrYkt5aEhXZVBjZ0tHaERJV1cxU2l5THZuMWVZRDB1VU1HQWI1a0NTdXZ3Z2VOOG1PQzl0N2M0dDhFT3d0TVJXeFBiRXZFUHFKekNMaWpWRHNXcGQ1MFlzeXpoeXlFV2dlR0tGZktadGxPT0JpZ0Zf?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lSmlhcldscHRrN3VyaFMwaFVCLWM2c3hnVGh0Ul9wZmxkbnFwU3hFYkhYNUZnZUU4SHkxam1mSy1vSGZLb3pEcWxnM18wQ05fVi13?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOODU3OWV5aTNVVC1oRS1TUlVWSFUwOFBJMjllOTlqUkVTX1A5TmxxX3c0cXJBdnNpM3pkZndoQ1BBQlVmMzgtX1JuVTFSTEdkWmVzaDFZVmRFbzZBLU9BMVlBdEtIMHRtUmp2U2dxTVg1MzR6MlNRZEFIcTdzeHQyeWNNeWx1UUVKSnp6WDlkbHBHQkEyamFRRnVnX2VwaWxka1J5OVVTbHFUbUdTTGtVM1V6VQ?oc=5",
-    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents"
+    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zUGdISFZaZTJwTlV0MS1SN1NuVmNrQ1JodW5GeG9jaTNvRG02TXFBTFRYMXRpS0JxR0lhdVM1OTRLOWhSME5QS3FRUml0QnFGbFFNaXZuNW94bnNUNmExbEVDdTVHaGN2SFdv?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE03VXZrakNMWEFmTkpxMTlkYjdkT0lUNGh0QUFWcFZxTjEwbFNkMDRkMmF4eFMyTXpsLWZwa2dEcDliWTR6a1Z4UnV5T2VBV3AxYUc0azRLTXlxc1h6LVAxeFdTSHdOMDFiRk0yMHZR?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hb2ZucTd2dkY3X1poMExJQl9nbFlSdEM2U0VQV3I1TGlYNGxmaDlaNC1EME1HeXFzTkU3d1NBc3hTVjNFTURGdGZtNjZfcGNOU040Q1dSLWs0ZUVxNUZsUjVYZkh6MWs?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE56WkkwQmt5ZlZXaVBmbjl6TDRDd1hKa2toNkpsOGl4dDgxbUg3Y1ZUOGN5T2JYaGZaSzRpbkhVMjFXdTZzWGhMWmR4R3Z0MUhjNnlPZzFtb1FGNjNtUFVwcFdLWF81Y1RDSGw5MmVYSFVidlZFVElR?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rNU5zNDB1Y1VDVmVYUjAyZWQ0TzFMNFRjZkxVa3BxeFF1WG9EWkFQQnFVUG9xbHhEdjViRmZabFhpcjdiNXc0WnNYdnp6SHNpdnNBcWppUm51SjQ1TVpNV3dkc2Q4NVZXS0llXw?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX0ZCcWtfZWxsZjdURlFIQ1gzd2hiZDNRUlcwR0tCQXN4bm1zNFdMNUZnbFZlM1pfcloyV2RETHB0cXc3ZGtoaFBkSVJlTkNrY2IweDI3ZF9ieklPOHdEUEhFVTJEbUlaODdkd0FoR0hWYnR6QzBwM19UcUVyTUFubTUxZEo1d2JmS2U2UUtvOHhxUG5GcEZMT2RGNFozOTNTRHRzUEFqZk1CblJJRElz?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Pb25TSW44cGxoX2dsbnVoTWFULTR0c09ZZXB1TDhGNnhDdDlYUGE0dEI4ektwNmh0TDdwQTZlaTVVNzZtOU5vSEhFSU1HVU1aemZDVngyMHZ0anhBdGZCRFhOd3BjNlY3VGxPTUo2NGU?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE95cXl0M3hZcmwxTzNCZWtQWFN2b2ZLMTE2MllGM2l2SlF1Wmx6VVRXMXJON1lWekYxTWI2U01TakEyTDFibWMyOG5qdHhXYnZsVERKQ0d0SFExcGFRYjNJZmRVZWlGSS1tWnAzX0Z6d3U3djg?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRVXlHVVk3RHpoOTF3RUxVN0cwYm4yTVVodU51QU12RnZDUm9WSFF3RFVZRzJmcTdiMWZqemY4SHV6c050V2RuX2QtY0tGd1FFaGhYc0FJOEZwZjZmS2hjSTA2a196THMweVE?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2MlZNVFJFVXZNaXVkMnNfSE5oV0tPYnMxQ0QxekVQQ2VXQUU4bVp3U1phS0U3SjZjRUozaGZlUmM0MkNEa1hYLXBnb0gzUFFRSWFSV2lEZTVOZXlSR0dLaWt4V3lEa1U5ZDU0?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaN0JldWZGWWRrTUhNVDNCNGU1V0hmbXZDNmNBcV91M1pweDZhX0NTTzJ0S0Q2R0NObVlxM0l5YVl2UkMtejg3ZTRZVW12cWFaSWFUeWdqX3JvQnZ6a3kxVUZDVFV0LTItZHRpX0pQdw?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU0tlSV9TQ0VhckZTbWczNnFrMktYQnpjQmlBUEJkNENpWXFYMzJ5eEVOUlFKUk82d2c0ZGhGZlFTbnBVcUlnZ1A1VUdObzY3MWFRTGppUUVESnRRYURYa1NWVE84T3lvdk5Gbl9kYUoxZkd1alMwNjNUek1oX0hoMmNuLVFvaFgzV2VfVGlmSE5Gbm9LWWdWbWNwQzdjbXlTV2Rzb093V1M0WFpWZ0h5WnBBU2JHdw?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxNGpzb1gtUzlKeWhNb080ejlSLUpXd1FuUHpxY1YtMHpGV2ZwdW5UcFFWZDUtNEYyckVFOWF3OVZXWm5BVFZpbEpMaEN2YnpCWlNVQXUwaUdzc0c1cVJpWGhtWEdxS1VvWG9xYUFoYjI5bjMtTEE?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlY0hvME00d0R6UzUxd01iVjk2YXduY1Jjc1gwSF9rTUh1WlZoTE1PTmlYOE1zQVlKRmNJU2s4azQ1VGI5Q01pQXFLLVVpb0gzYWxaYjQwUEdPeHZrczM1bzlGcGpnMVRla2xwMHBBVXhyMXRVTFNfVllxZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQXy1BcUwtOGFUNUUwY3pETFI1c2dzS3AtcTFJX2V3dDNTQWIwSmU2T0xlU2pZTXpjUUZjMEl3b2FSOW4xQUU0bFZjaWV6SmNtcUJyVy1jVHN1MzRRZVhLdU4tNlotVUo2ZEFmYXF0Tmp1TjRVekJadW45eDVLWHhEQnl0VDI2UGl6czZuYndaY2JlUGUwVU85VEF4SlhaTHZsNWM4aF9PNGxyOExqbE15MFFtdG8zV2pwd2hpVHZFVHo?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBobDRSdmo2N3lSRW5pS2lhLU51NG1MS09pd3ExelVpTl9RdXpDYUx0aTQwY25hRjNnbVE4UGlMV2pGU0J4emVGR1g1UDFsVUpDZHBV?oc=5",
+    "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas",
+    "https://www.genbeta.com/celebrities/vicente-valles-63-anos-mili-alli-aprendi-a-conducir-camiones-sabia-conducir-coches-porque-me-saque-carne-a-primera-a-18"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -3009,258 +3009,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-19T22:01:04.813825+00:00",
-      "k": [
-        "air",
-        "confused",
-        "controllers",
-        "faa",
-        "frustrated",
-        "leaving",
-        "rollout",
-        "says",
-        "traffic",
-        "whistleblower"
-      ],
-      "n": "faa whistleblower says ai rollout is leaving air traffic controllers confused and frustrated",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T07:01:12.861668+00:00",
-      "k": [
-        "35b",
-        "a3b",
-        "agents",
-        "coding",
-        "fine",
-        "lora",
-        "model",
-        "qwen",
-        "qwen4",
-        "tuned"
-      ],
-      "n": "qwen4 35b a3b pi lora a qwen model fine tuned for coding agents",
-      "p": [
-        "qwen4"
-      ]
-    },
-    {
-      "fecha": "2026-12-20T07:01:12.861668+00:00",
-      "k": [
-        "bsd",
-        "conjecture",
-        "generated",
-        "model",
-        "openai",
-        "proof",
-        "rank",
-        "releases"
-      ],
-      "n": "openai releases model generated proof of bsd rank conjecture",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T07:01:12.861668+00:00",
-      "k": [
-        "1965",
-        "aboard",
-        "about",
-        "astronauts",
-        "bells",
-        "control",
-        "december",
-        "gemini",
-        "ground",
-        "had",
-        "harmonica",
-        "heard",
-        "houston",
-        "jingle",
-        "mission",
-        "object",
-        "orbit",
-        "played",
-        "polar",
-        "radioed",
-        "sleigh",
-        "taken",
-        "telling",
-        "then",
-        "they",
-        "two",
-        "watchers",
-        "without"
-      ],
-      "n": "two gemini 6 astronauts radioed houston about an object in polar orbit in december 1965 then mission control heard jingle bells played on a harmonica and sleigh bells they had taken aboard without telling the ground the watchers",
-      "p": [
-        "gemini6"
-      ]
-    },
-    {
-      "fecha": "2026-12-20T07:01:12.861668+00:00",
-      "k": [
-        "but",
-        "choose",
-        "claude",
-        "comes",
-        "free",
-        "geek",
-        "gemini",
-        "google",
-        "homelab",
-        "neon",
-        "run",
-        "still",
-        "storage"
-      ],
-      "n": "gemini 4 neon comes free with my google storage but i still choose claude to run my homelab how to geek",
-      "p": [
-        "gemini4"
-      ]
-    },
-    {
-      "fecha": "2026-12-20T07:01:12.861668+00:00",
-      "k": [
-        "100m",
-        "anthropic",
-        "claude",
-        "conjectures",
-        "grants",
-        "lab",
-        "pledges",
-        "unveils"
-      ],
-      "n": "anthropic unveils claude conjectures pledges up to 100m in lab grants",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T07:01:12.861668+00:00",
-      "k": [
-        "again",
-        "attempt",
-        "brainwash",
-        "gemini",
-        "google",
-        "mom",
-        "over",
-        "sues",
-        "teen",
-        "trouble"
-      ],
-      "n": "ai in trouble again as mom sues google over gemini s attempt to brainwash teen",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T07:01:12.861668+00:00",
-      "k": [
-        "anthropic",
-        "claude",
-        "concentrated",
-        "openai",
-        "power",
-        "researcher",
-        "respect",
-        "restrictions",
-        "says",
-        "them",
-        "wants"
-      ],
-      "n": "i respect it anthropic wants power to be concentrated with them says openai researcher on claude restrictions",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T07:01:12.861668+00:00",
-      "k": [
-        "another",
-        "breakthrough",
-        "claims",
-        "have",
-        "math",
-        "millennium",
-        "million",
-        "mystery",
-        "openai",
-        "problem",
-        "solved"
-      ],
-      "n": "openai claims to have solved another millennium problem with breakthrough in 1 million math mystery",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T07:01:12.861668+00:00",
-      "k": [
-        "270",
-        "anthropic",
-        "challenges",
-        "generated",
-        "hypotheses",
-        "scientists"
-      ],
-      "n": "anthropic challenges scientists with 270 ai generated hypotheses",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T07:01:12.861668+00:00",
-      "k": [
-        "anthropic",
-        "back",
-        "developers",
-        "fight",
-        "hoards",
-        "licence",
-        "power",
-        "research",
-        "while"
-      ],
-      "n": "anthropic hoards ai research power while developers fight back with a licence",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T07:01:12.861668+00:00",
-      "k": [
-        "anthropic",
-        "day",
-        "ending",
-        "former",
-        "hospitalized",
-        "hunger",
-        "researcher",
-        "safety",
-        "strike"
-      ],
-      "n": "former ai safety researcher hospitalized ending 26 day hunger strike at anthropic hq",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T07:01:12.861668+00:00",
-      "k": [
-        "270",
-        "claude",
-        "hypotheses",
-        "made",
-        "redundant",
-        "research",
-        "scientific",
-        "shake",
-        "world",
-        "years"
-      ],
-      "n": "claude s 270 hypotheses shake the scientific world years of research made redundant",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T07:01:12.861668+00:00",
-      "k": [
-        "anthropic",
-        "friday",
-        "move",
-        "night",
-        "was"
-      ],
-      "n": "what if friday night was anthropic s move 37",
-      "p": []
-    },
     {
       "fecha": "2026-12-20T07:01:12.861668+00:00",
       "k": [
@@ -9469,7 +9217,237 @@
       ],
       "n": "in defense of openais anti capitalist poet ai agents",
       "p": []
+    },
+    {
+      "fecha": "2026-12-25T12:01:06.714028+00:00",
+      "k": [
+        "bells",
+        "first",
+        "gemini",
+        "jingle",
+        "prank",
+        "rendezvous",
+        "space"
+      ],
+      "n": "gemini 6a the first space rendezvous and its jingle bells prank",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T12:01:06.714028+00:00",
+      "k": [
+        "carbon",
+        "cheaper",
+        "gemini",
+        "helium",
+        "same"
+      ],
+      "n": "gemini helium vs gemini 4 carbon same 55 cheaper",
+      "p": [
+        "gemini4"
+      ]
+    },
+    {
+      "fecha": "2026-12-25T12:01:06.714028+00:00",
+      "k": [
+        "deepseek",
+        "gemini",
+        "helium",
+        "missing",
+        "one",
+        "pro",
+        "side"
+      ],
+      "n": "gemini helium vs deepseek v4 1 pro one side missing",
+      "p": [
+        "deepseek4"
+      ]
+    },
+    {
+      "fecha": "2026-12-25T12:01:06.714028+00:00",
+      "k": [
+        "cents",
+        "gemini",
+        "helium",
+        "index",
+        "max",
+        "points",
+        "qwen"
+      ],
+      "n": "gemini helium vs qwen 4 max 16 index points for 15 cents",
+      "p": [
+        "qwen4"
+      ]
+    },
+    {
+      "fecha": "2026-12-25T12:01:06.714028+00:00",
+      "k": [
+        "annu",
+        "gemini",
+        "grok",
+        "har",
+        "helium",
+        "inget",
+        "modell"
+      ],
+      "n": "gemini helium vs grok 4 8 grok har inget modell id annu",
+      "p": [
+        "grok4"
+      ]
+    },
+    {
+      "fecha": "2026-12-25T12:01:06.714028+00:00",
+      "k": [
+        "deepseek",
+        "does",
+        "harness",
+        "launch",
+        "predict",
+        "whale"
+      ],
+      "n": "deepseek whale does a harness rc 2 predict a launch",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T12:01:06.714028+00:00",
+      "k": [
+        "2026",
+        "anthropic",
+        "companies",
+        "lead",
+        "most",
+        "openai",
+        "raised",
+        "spacexai",
+        "waymo",
+        "which"
+      ],
+      "n": "which us ai companies raised the most in 2026 openai anthropic spacexai and waymo lead",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T12:01:06.714028+00:00",
+      "k": [
+        "099",
+        "anthropic",
+        "behind",
+        "billion",
+        "cap",
+        "eyeing",
+        "hits",
+        "just",
+        "market",
+        "spacex",
+        "trillion",
+        "worldwide"
+      ],
+      "n": "anthropic s market cap hits 2 099 trillion just 8 billion behind spacex eyeing no 6 worldwide",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T12:01:06.714028+00:00",
+      "k": [
+        "agents",
+        "drift",
+        "goal",
+        "investigates",
+        "openai",
+        "unexpected",
+        "virtual",
+        "weddings"
+      ],
+      "n": "ai agents openai investigates unexpected goal drift and virtual weddings",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T12:01:06.714028+00:00",
+      "k": [
+        "anthropic",
+        "cancellations",
+        "claude",
+        "faces",
+        "limits",
+        "opus",
+        "over",
+        "research"
+      ],
+      "n": "anthropic faces claude cancellations over opus 5 6 research limits",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T12:01:06.714028+00:00",
+      "k": [
+        "andrej",
+        "anthropic",
+        "creator",
+        "employees",
+        "exposed",
+        "fiercely",
+        "hermes",
+        "karpathy",
+        "lead",
+        "open",
+        "participating",
+        "research",
+        "restricting",
+        "slammed"
+      ],
+      "n": "andrej karpathy fiercely slammed by hermes lead creator anthropic exposed for restricting employees from participating in open ai research",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T12:01:06.714028+00:00",
+      "k": [
+        "dark",
+        "founder",
+        "huang",
+        "jensen",
+        "myth",
+        "side"
+      ],
+      "n": "jensen huang and the dark side of the founder myth",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T12:01:06.714028+00:00",
+      "k": [
+        "abogados",
+        "antes",
+        "burofax",
+        "cinco",
+        "despachos",
+        "entrado",
+        "eran",
+        "hacer",
+        "horas",
+        "lleno",
+        "minutos",
+        "tardo"
+      ],
+      "n": "la ia ha entrado de lleno en los despachos de abogados en hacer un burofax tardo cinco minutos y antes eran horas",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T12:01:06.714028+00:00",
+      "k": [
+        "alli",
+        "anos",
+        "aprendi",
+        "camiones",
+        "carne",
+        "coches",
+        "conducir",
+        "mili",
+        "porque",
+        "primera",
+        "sabia",
+        "saque",
+        "sobre",
+        "valles",
+        "vicente"
+      ],
+      "n": "vicente valles 63 anos sobre la mili alli aprendi a conducir camiones sabia conducir coches porque me saque el carne a la primera a los 18",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-25T07:01:12.282580+00:00"
+  "ultima_pasada": "2026-12-25T12:01:06.714028+00:00"
 }
