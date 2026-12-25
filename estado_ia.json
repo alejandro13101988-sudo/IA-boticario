@@ -1,18 +1,5 @@
 {
   "alertados": [
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeHlvV2t4ak81MzhVa29xMWhSOUt3X0h0MXdQM3U4WjdDSGFBMTgya05VZEFlMjJfcFdhRmYtUm0wRkdXX2Y4UExWdEJ4dVNhWnh3WXVXeFlQeGF1eFRsUUd1aGE4MVgxUlVIM2lQWGk5WS1KTEdMZzJEQzJoNll6UWdRcFRCMTNqWnlVZ25yWmNUVE9sWXRReUNIM1luSkhxUzhXTGxUZG10NVpHYVYxZjQxUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZTkxcmZrN2lNclRZaWRmVUlEcThhWUxaaWFiSUxndEdITDdoc0ZEVnFCX1ktbUJfVmFQQUZzUlZ2RVFkUWptb21VdDhsMU1heXNaNi1IYlY0VmVnQURpZWNiN0hxNDdIcUd2ZXc2ZmlDT3JyWDZUQ1pjZXFXYnN5YlFqd1VGU0xoQ2hmU0pLRVd5UmlITXNJaE91cVIwVEZaRjZVTG1B?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwWVZnb0Eta1ZFQVZqNjFzczRkTzk1Um1FRndhVjVLVHBxV3J0bXMzTHNIVVFUcXJzdVUxZDFGdjFMaTYxV0pCYTVaTDdMS1d5WmI4SVl5QVNPdWJxSDFzSkRLMTIxa1FFdkIxRjIwYllscGEwNXc?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxONGk1aXFXbmh2cDF1RWRMVzZGTXZfMWhXV0cwVFQwNmluTHM5WkRpSnJRdUZrQV90Q0R4V1V6Y0VPME5aUEdXbXBvVTVZSGItSVZVZFAxeVJoaVdrZy1qRFgwVmhfbnZCZXVHSkNJTlVveUxHZ2tENWpmTkpZaS14VmtQY3dQdzFHQUFSdmVVM1dmM3RL?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYkRaLTlEaG9hN1FJeWVNaXlJZW4zZVh4WVVCREk4LUVzbUxQZTNDTGlWQU90VVNDalAtSkNRbXpHX05NckplZTRtaEd6OEpiZkljbnI2bldjZFNhR0FfdjN2cTVjdTdNLTJrTVAwUTlTQm1iaTRkQXhMVXc3ZGVpdUdCWFJ3QjlnOUhqaWFPeUdRVHJyN0llOEthTk4tYnhmYU5hVHAwOHMyWmVFSDVfMw?oc=5",
-    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQR3AyUVB5aXhCTS1pNEJTR2pIeXZrdE10ek1GLVFYYnRZbXJtR2M2Zm0yLUdwWl9ad1BGT3k2clRNSlN1UTZqbmhLbFptNGhJLWRKWENNUFZQbTYwdnVWajJlT3cyaE9rNkFaMXIwNjlGTUJZci11OUJaLW1aSG5iY1NNUG0zUGIyVlY0dlRzMEY1OWZZSGZpc090bW1ENUVPa0JUVm1abmFBeHNWVTJJcWpPdHZjVjV0R0lDZzhNaDl5aFBGRnFfanVTODkzNmM5cVlKRnFja21ha1hzQU9ObllEc05IUEF0?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBeFI0Z2I1WDhCX1d3MjE1TmxXMTNQcDNJQWRvVVJqY0FHYWVrcmNDd050ZV9JZjIzNUhhNFNZN2FhNXp6ZDdfR2NoRzhtVW9Ucl9kc2JOdTk4enJMblNQSHIwM0VUdG9mb0p6TUtCZGZPb3h3SWc?oc=5",
-    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWGoteXBFMFJxMGFpRzNhUU1lUjRoTmZpS0wtdkpuOU5EWEFubjQzRUVLbjBnMDBzZktTMUdZV1doV0c1U1VLRWQ4bjZxcVFwWEI1SUN6MWliWDNRbUlpaFc2Z3dKU2xTQUhlTjN1RndsSUVqeXE2YzAwTGwzUGJ0S2RERWg0SVdERzI1MjJEejJxanZ5TWNrQkxYbTNFdmhkX0s2Y19DVjlscDhFdlpzT3FMMWxtVkZrZTNvRkNpRkhhdzczQXRpQXJzajdSVnBfMlg2TGJEVmlPTGs?oc=5",
-    "https://news.google.com/rss/articles/CBMivgJBVV95cUxQQVNEZzN1Vnl1bHFibkMyRTRKZ0M4bzFOa0JVZzVQelcxV2x1NlFORkJ1U0pza2tHSWpWeFVPNU1UMklDdHV4M2lfMnNtdmRxSEtGXzNBX1FzTHlwX2ZFLUVQUVVaOGQtTnNLVmxPLVFWR1FBcGZCNzFRbnFnOHkxNTVTOHd5LVRJbWdoUXhWTmhUMVdOX21JQ3pTVlExT0hXbzNUSXQ4Vmk5VWdmR2pOMFdpeTExU3paTG5QeXJha0UyQVZ1UzFzQUhxVVAyODJPSmk2MDFjelVwc3phZFhrOUtncXNNdm9GblMzU3VHNzNfTnNlUnJqRDFWU3RHR3hHZ2otbUVfeE1xZFJBRVJINlRHSXZjS0tNQ1ZHYVVRRjBIUE1vdm9COGNMeTQ5ZXpBeFp5NG4wRTFycHZtWnfSAcMCQVVfeXFMT2l0T2ZsMjZ5bFVkY3VFdFlwNjFIc3NWcU80TzU1bVpYd0dHVDhTQTU2VHgxb20tQXhJajlTNDIyTGFhajlvZUE5ZmNNZldraFIwUVc5WEFxcmxoYVhnbVZMdm93ZkRRNl9lczNoTkV5Zjl2TmpsOThGWUtEbjZ4YS1YNXBwVlhOVUx4Y0tfVWY1MERNRTJCT2VycTFjTklhWmxpdnFlTzYwdGg0MUJ4WjVRMHhxOFZOVmZQSWdFSzQtZm9pZjFfZmF0MUduZmsxVVhtU3M3NlRMR2ZQY0E5RUZFS0loaDVPRDhBRlFkdzl1bmxVY2RKNWJyOEJPMzVsUExVV0FZTlBWMk05MVp5a2ZJbjNuREtvdW13R2Y5djV1VlhwbVpCQzdIUDl3LXVNcHgyWFdEZ0ctQUtybFBkQ01hODA?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE4weUs5RmltdVl1MDNDU01mREFBSlhkemRHNTBHTXV5bmg4OW55bTZpM2w0ZlBUQnQ0N0lGejFvTnVSRVR4MFBMZFZkU2o5WXVXVmp5TW1nUmE5T01pZ3hvSDg1dXNQY3RHZ1NialB2UHczbzRSSExCWi05QQ?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hTTJiSkRBdGk4Tm9kczh0S0RsTU9uS1dhSW1nTThvRXJ0d19jbm5VbDQ2blh5eG9pV2lWcEY0NUptbHRkdEJzS25FVG1wLTNvY0VESEVkX2xrbnNSd0QyeW94andiN1A5bS1ndW5NWmhjaldoRTctZnBOcw?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOGpqY2NQekRLbDE4QXBjT2I0U2s1N0hFdXlnZVZmeFI3LWRtblFVUnRvM01WUk9BbVRyTnBJRTdCWVptVXdvN1lXaXVtckdsZnBIZ2VlNzJfWm9ZRk5xTktVUFlXejd5MzNrRVBXMmdYeWRPdlJ0cGZSbTF6V0dFaXFPaDRjNVhGWks3cXEwNlg0X0twekpnQWpWWmFqVFdkQlJKbkxLVmtmaWpLUlFLQUxjN1NmUnJWNG5R?oc=5",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdnI4NnJNY2lmUGRUMlRqVldldXdRdm1QdXNuaDloRmZUbGlVcUs2NkF6U1NMVEM3YzUtTDJmbWVDMU9HN1BGMVU0SWdtUjZTX1B3NmZoQ1ZwUi16VkxRLUwwTU9IbVREZm85c0p6VndSUm5pVGRfMEVseXZvdVRPdnRpRXV5YUYwSktjX2t3M0JBWFU?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ac2tERHd6VHlCM1drZ3lfUzM3TFhmcHc1SThfTWRtMW5VcjVOSW4yUmE0U2dwT0dUR0RKeXNPU0tZRUVzbkpjS1hKTUpfVnJXazVnSHVSdGN3eVJaWjdfcnNjMkFqckQ3U3d4ZjNEYVlPOUUzMEE?oc=5",
     "https://news.google.com/rss/articles/CBMirAJBVV95cUxONVNSZlRiZkRrc0xydmY5Ykk0RTBXWmZHTDdNYmVLUG9xU0xyZnRVVUJCZWZWa1JZdjZIVllYWWRYOUg2RC1aZnBYU29uYmpSM0hodXZGaWtpUEFRNHZrMmFnNGR4SHhPR0JMX2tZVkx1ZWxDYlhmS1dGZnljZVRlSzh4WGM2dTI4TlNOY3lmOHBNMUNmeDFGYmZBNEtDeTgwQU5RYWZ2T3pPTk1JZ1FtZ3RWVXcwc0o2NHlMd2pvd21Ed3p1NWNOZU5tNUJBSTg4VVJOZUdLZ0J4Qmd2ZEtyUDd1THJuVEd0MmtMaUVSRkVkNkxtODhzU0xHSkJvWHJuMkNUZm1pZ21uY2VaZkJ3ZkxQbDhlM3dZUEtNT25rMlYwdHJNMnJieldwOW7SAawCQVVfeXFMTjVTUmZUYmZEa3NMcnZmOWJJNEUwV1pmR0w3TWJlS1BvcVNMcmZ0VVVCQmVmVmtSWXY2SFZZWFlkWDlINkQtWmZwWFNvbmJqUjNIaHV2RmlraVBBUTR2azJhZzRkeEh4T0dCTF9rWVZMdWVsQ2JYZktXRmZ5Y2VUZUs4eFhjNnUyOE5TTmN5ZjhwTTFDZngxRmJmQTRLQ3k4MEFOUWFmdk96T05NSWdRbWd0VlV3MHNKNjR5THdqb3dtRHd6dTVjTmVObTVCQUk4OFVSTmVHS2dCeEJndmRLclA3dUxyblRHdDJrTGlFUkZFZDZMbTg4c1NMR0pCb1hybjJDVGZtaWdtbmNlWmZCd2ZMUGw4ZTN3WVBLTU9uazJWMHRyTTJyYnpXcDlu?oc=5",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTZEX2ZXNVlyYTVXcV84Qnk5b3RFZnYyWEsyYlRSRG9RSkNVVmpXdWloT244djNTTkxPTF8wX3JJRnRkWkZZS19nWFNYemdqRzVrU0RzRk9tX2oxSzctd3lsd09vVUJMT0hpaUJfVTlZRFB4V2ZIa3N2YUxvX0NROWVjdGhZT2xMM1ZTNm1sU2JfTXZpUWlKQWg4NnNiRHNsNXN2MkJrRVZWemE3?oc=5",
@@ -2999,7 +2986,20 @@
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmw5QzVxZThTWVBpSkx2LUtEVkJzSmE0SnFtT204NDRYV2JVQkJCQTBzZkh0YzNOR21fdTBOSEloQXVMLW1tNEdDd1pZZTBPQ2V0VDdxNnVKdkdZMHVUQ3JnNXdYNmFvaDVGeWt3S2JFNXFiTjl5U2tOc0pZbEZiQ1NGOHhmV0lXT0RqYVZhZ2RySzlDdGppRGNOcVE2OENzb01YbU9iMXpIWjYwb3FHOVhtWUMzRFJKV0ZIR3FiaGpWZkk?oc=5",
     "https://github.com/openai/codex/issues/70477",
     "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-    "https://www.xataka.com/magnet/buscaban-caza-perdido-1962-encontraron-goleta-intacta-que-se-hundio-1880-2-000-barriles-polvora"
+    "https://www.xataka.com/magnet/buscaban-caza-perdido-1962-encontraron-goleta-intacta-que-se-hundio-1880-2-000-barriles-polvora",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0RNVFZFWEZkTkU2WVNzY2QtXzY3bzF0UG1XR1VCemxiMWxjMm1KNGhMRGlOOV9SS3hGTF9kcnVtQU1GOWd3dXpwSTNNaXBEZjhBbmJVdDdydmxJRzFLMFR2RUg4LVI2YkZCY2poQ2Z6am9GNTdva3QtSHdoZ3dIX2VQMWsyRlc4aXo5ZzZtWGhHdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXBic1Y2UHFHVFN0Tm5mUzlfYndPeWdJY2tVcTNuTXBzNVQxOTROaDFGcEU2UlNzbnBodHVLSHhjaGRmXzM4NEtIS1F5cHUxZ1Bwb1A3TktNN0wzMUlIZ3NvUDdLVHNZM1JPQ3RyM2RnS3FLcFNlSG9tb3NkbzZLc1VfVW16akVVY2lJR1REU0I0RGprQm1SUVdWSERCX3laYzNqQkNScFktbl9ROWlkVklHNndkV3F4dVRPVVBRUlpLMXFLdXQzVA?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lblpVendvM055MVhpeUV6QVpTYmlpeFFxLXdmQTZfdlQtemhNdkFoTmpjM0lGU3R2UzNoZ1dUQVJaVFVsUjhjV1p6WDBoNnRLODdSLU1UY0NodzNlQ2hXMWF3Qk0zbEVXTkxDUFpVV05IN2NmTWhVaHpRNnBmVmc?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOemh0M3R4MnF2M3JKZkFMelpMY2Q5LXZBSUMyWTFtUUNpSkJyQ2thaWRyMXhucGFBb0ZMOTU5U1JLQzg1dm44ZHE5MjJJT1RyZmVHQnkyeVF6ZTVIN3FoQkE2dlFxQ3ZmQzY1b3ZlOGxKNnAwRVpTeWFlSWVqN1ZRRHVrRXhjVDFFc3RHdGZkaG1XaWNuNWQ4eVduZW9mSVhxRDV1T21ZY1hEclNT?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0k3c0NIR2x1ZHVGaDluUXktRnRVRVd0TTBaejlkR3Rxb3ZZTlQ4XzNHdEo4c1JvcTU3dmdFWGV3MTlRRjhlNUtlaDBucHF4NDFpTGo3aGk3WW9YdG10M3NQSmlFYzdKZ3Vsd1d3UDk1bFcxNlowSjRZazhqcUs0cXQyQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTE5YOXYyRzViNW1EdXF3RjdwUjRkcmtJRDJ1SVBjRURZOW80TUhRUGZLcHBqbEZLZ1BGZkRCRWhtWElLeGN5aHpYdE45WktCN3dWUlJwQWdfZmFvME04T1EwNVJHMWY3M3NMbnhjRm93YUxfRkdfeDhNbnM5eXgwMWxFbXl5dGR5dGw5R2VHcVowT3dRTkFNYWZPWTgzZ1VTR1B4WE40MkdRU3piX1RUMW5VOThYYmYyTlR1M2pCTG1EV3dsVFlBT2NNVUxQSldNU0hqeVBUbHo0RDdDeW5PcEJ2b1RiYWxw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa1Zkc0N1dlEzaVhuYmFVQzE2WTNtWFE1dUxMV2plUExDUzk4dDlUb1hmeDdyMU9iSF8yX0h5YVJ6N3BqMUs5akV0V1VMS3ZXNDh2T3ZmYk9DSU9OVlNuV3M0cjF1VFozNG15RUFzZ2Q3ZXpNZlcxc0hNalNIa0h4LVA4eDZMeVBnaXpDX0d1X2RzT2tpQmZERHhmd2FvXzBOeGk3XzVsaENwSjBQUkhucENCeDk3ald6OHJTYW02RHZaY0U?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUtZcWN6ekVoeURaaXZ1cEFET2QwSlF2cmIzaGRaSmJZOV9VbzJwSmR1YnNNanpXYzNxXzM0U1lud01fazN5VzBXMlZtdG8yNVFqSTAtQWluRlVwUFBvdF9RYW9rNmZ1MnJOQ1FVS2RsYld5UDF4VzdsUUFMU3p4U0dHYTBuTUQ5MGFSUlpud3NCeUptS0F0ZjF6cGsxUFE?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdG5KcEJtejVIaExpQ0JLTm9UdzhtelJzVFhGV3pZNzdYN01UU2VSUGtqakd5X1ZIZ3NZYlAtS1htR3AwdmQzQ0pjLXN1U0JrWFNoYzQ3MnNNbG1JQ2ZaWnJ4VzNhNVhzTHFLdHl6cTlWaS00VWdvSHc5NVJtcVVpWnlLbmxlZ0VoeHltdkpPM0tLdw?oc=5",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbmlnTTd0NkRsWEhEY1FfSTRrbzlwYWplenphR2F0VVlnU2NsclNGS0p5T3ZyYVhWS3dlVVE2ejdkNGRmSHhMb3o2NTNxdF9WaTFIMWstYXU1dElHRGVsU2pPcmFkQlNMb2Ixd1c4QmV5Z2VpdFRfVk1kQzNTTXhQbVRMM1Iyd0U5Q3hSLWxnNHNxdjQzck9lOF9Uc3hMcGVxMkhqSkdtYy0zSWJzQW91eklXOC1UMkZZRm9mMmtjZVFPLUdNWTlXRVEzMFJqVjFEekZza2JnNNIB3AFBVV95cUxORjJ2eHpOdG1xVXBBa3N4aElESld2V0V3OE9JUlFxdVhxM3hTNl83TDhISktNblgtczd3SFFQaDljcXR1R3hzUTVkRXVkWWkteXAyWllBcDBscDRmcTdmNXgwdTJMQ2Z3WWMyZWxrYkt5aEhXZVBjZ0tHaERJV1cxU2l5THZuMWVZRDB1VU1HQWI1a0NTdXZ3Z2VOOG1PQzl0N2M0dDhFT3d0TVJXeFBiRXZFUHFKekNMaWpWRHNXcGQ1MFlzeXpoeXlFV2dlR0tGZktadGxPT0JpZ0Zf?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lSmlhcldscHRrN3VyaFMwaFVCLWM2c3hnVGh0Ul9wZmxkbnFwU3hFYkhYNUZnZUU4SHkxam1mSy1vSGZLb3pEcWxnM18wQ05fVi13?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOODU3OWV5aTNVVC1oRS1TUlVWSFUwOFBJMjllOTlqUkVTX1A5TmxxX3c0cXJBdnNpM3pkZndoQ1BBQlVmMzgtX1JuVTFSTEdkWmVzaDFZVmRFbzZBLU9BMVlBdEtIMHRtUmp2U2dxTVg1MzR6MlNRZEFIcTdzeHQyeWNNeWx1UUVKSnp6WDlkbHBHQkEyamFRRnVnX2VwaWxka1J5OVVTbHFUbUdTTGtVM1V6VQ?oc=5",
+    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -3009,109 +3009,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-19T22:01:04.813825+00:00",
-      "k": [
-        "concerns",
-        "court",
-        "employees",
-        "filings",
-        "openai",
-        "safety",
-        "say"
-      ],
-      "n": "employees say openai safety concerns in court filings",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T22:01:04.813825+00:00",
-      "k": [
-        "cancel",
-        "claude",
-        "keep",
-        "open",
-        "research"
-      ],
-      "n": "cancel claude and keep ai research open",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T22:01:04.813825+00:00",
-      "k": [
-        "benchmarks",
-        "cybersecurity",
-        "gemini",
-        "googles",
-        "key",
-        "model",
-        "titanium",
-        "tops"
-      ],
-      "n": "googles gemini titanium cybersecurity model tops key benchmarks",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T22:01:04.813825+00:00",
-      "k": [
-        "anthropic",
-        "competitors",
-        "kneecap",
-        "research",
-        "restricting",
-        "safety"
-      ],
-      "n": "is anthropic restricting ai research for safety or to kneecap its competitors",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T22:01:04.813825+00:00",
-      "k": [
-        "anthropic",
-        "claudes",
-        "frustrating",
-        "hobbles",
-        "research",
-        "researchers",
-        "skills"
-      ],
-      "n": "anthropic hobbles claudes research skills frustrating researchers",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T22:01:04.813825+00:00",
-      "k": [
-        "agents",
-        "decisions",
-        "humans",
-        "lost",
-        "more",
-        "openai",
-        "research",
-        "took",
-        "track",
-        "while"
-      ],
-      "n": "openai s ai agents took on more research decisions while humans lost track",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-19T22:01:04.813825+00:00",
-      "k": [
-        "about",
-        "agents",
-        "built",
-        "dark",
-        "decisions",
-        "keeping",
-        "make",
-        "openai",
-        "own",
-        "researchers",
-        "they"
-      ],
-      "n": "ai agents built by openai are keeping its own researchers in the dark about decisions they make",
-      "p": []
-    },
     {
       "fecha": "2026-12-19T22:01:04.813825+00:00",
       "k": [
@@ -9456,7 +9353,123 @@
       ],
       "n": "buscaban un caza perdido en 1962 y encontraron una goleta intacta que se hundio en 1880 con 2 000 barriles de polvora",
       "p": []
+    },
+    {
+      "fecha": "2026-12-25T07:01:12.282580+00:00",
+      "k": [
+        "astra",
+        "camera",
+        "gpt",
+        "just",
+        "openai",
+        "phone",
+        "play",
+        "record",
+        "someone",
+        "turntable",
+        "used",
+        "using",
+        "vinyl",
+        "without"
+      ],
+      "n": "someone used openai s gpt 6 3 astra to play a vinyl record without a turntable using just a phone camera",
+      "p": [
+        "gpt6"
+      ]
+    },
+    {
+      "fecha": "2026-12-25T07:01:12.282580+00:00",
+      "k": [
+        "amazon",
+        "isn",
+        "openai",
+        "releasing",
+        "satire",
+        "second",
+        "thought"
+      ],
+      "n": "on second thought amazon isn t releasing its openai satire",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T07:01:12.282580+00:00",
+      "k": [
+        "about",
+        "details",
+        "group",
+        "openai",
+        "photos",
+        "releases",
+        "wedding"
+      ],
+      "n": "openai releases photos details about its ai group wedding",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T07:01:12.282580+00:00",
+      "k": [
+        "anthropic",
+        "controversial",
+        "insiders",
+        "linked",
+        "network",
+        "openai",
+        "party",
+        "report",
+        "safety",
+        "silicon",
+        "valley"
+      ],
+      "n": "openai anthropic ai safety insiders linked to controversial silicon valley party network report",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T07:01:12.282580+00:00",
+      "k": [
+        "andrej",
+        "anthropic",
+        "bans",
+        "day",
+        "exposed",
+        "first",
+        "karpathy",
+        "muted",
+        "open",
+        "openai",
+        "research",
+        "team"
+      ],
+      "n": "andrej karpathy muted on first day at openai anthropic bans team from open research exposed",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T07:01:12.282580+00:00",
+      "k": [
+        "agent",
+        "anthropic",
+        "identify",
+        "monitoring",
+        "researchers",
+        "security",
+        "systems",
+        "vulnerabilities"
+      ],
+      "n": "researchers identify security vulnerabilities in anthropic agent monitoring systems",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T07:01:12.282580+00:00",
+      "k": [
+        "agents",
+        "anti",
+        "capitalist",
+        "defense",
+        "openais",
+        "poet"
+      ],
+      "n": "in defense of openais anti capitalist poet ai agents",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-24T22:01:09.665367+00:00"
+  "ultima_pasada": "2026-12-25T07:01:12.282580+00:00"
 }
