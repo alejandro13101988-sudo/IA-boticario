@@ -1,18 +1,5 @@
 {
   "alertados": [
-    "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "https://huggingface.co/blog/nvidia/autofa",
-    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWHk4dmp5TV9EOWxNVi1GRzExVVFwM285bDdwMDY0Zko2dW1WOWRaWVhpN2xVSGVCVXBqcUxidTJUQ0pKcHIwQWhSMTFBQnloUTY3NktEbjhNSXVYS0wtV3hlMExjcnEtRHkyV0lpN09VVlpRUmRfdDVBVHQ1U0pYcHVHbzZoODd1azA3bmFsa19XTXYzcHJxVDBBYW9zMHJvTmpISUZBLWxIUmRDQ01vZ1pJZEFaNWNVWkNxMUI5aHZreWtCY2V3NTJlcUpQUHp0RFRVMXdKWFZJWndJNUltenVNUDZTaWhQY0tHNzJJeUFfSzFMV0E?oc=5",
-    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORGo5UFhJbWFSdGZFQnpEVWN0bmROMC1IZnltazBIVk1lN1NpdlFRcTdMaUpfUm9tcFRyT0RqYlFkbEM5U0NwQkpPM3hieVNlTU4yTlQ4SVNkUHludlZBNlNnd3AxSTlpX2dOQVVqemtiYU9aQnFBQlp1eVlubFlnb3JRSkNJTVZ2Si1xZDFkSzgtM3ItZnFMd2RmR3lYR3c2enpBWnR4dkYtNEJmWmptalQyTE9ySGk1WlJYbldNWW44Q1Z2WV9Mc0dVYXIyRHpYanVoZE9Pek5LUkVhRENtRVF0NFVpRTlHS2xEdkxR?oc=5",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNkRFZDg5cGgxR2VMWkxJUGozQkUzUUV4dlB6TlV0VEUxdWdVdlYxUXVGNHRmV3FuNDVQUWxiaWpMZjd5NlM3T2UzckFKSm5QNWU4bEdUNnU5cTNON2xCR2FKQUFpazhLZWRWZmV0eUVWNERaWGRFaWJ5dno1aG9tcG5nNUhsSkdMQ01VMGdBb1RSdWhrbzZHd243MG11eUdJYWpsX3kzakFHdjFn?oc=5",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSmhrN0gwRzV1VDZnM1JNVkxJTjE2dy1lMTljSE5FYmhhSTN4amhDaV80ZG1RQVVBMk4yTUZKcEtuM19CYk9meDc0OG52SGRINU5lUTIwMkM0R1NoSmpxVlpSQjA1WkZDM05OT3E5ZzlicGJhTkRQNTNPQWJDQThSOFdMR0d0N282LVVJbkFNUEtNWXRwTzQ1WFhaRlRMaFNYYkNjY3h3Slh1SFVtSjJOeXFxME1naHpjd2RYNDV4SFBLcnh4bHVKQWlB?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV0ZJby13QTR0T0JNTTlxdHc5dTdVTVo5czF4Um9jSDBObTlhNmtKdlRzYnY4LURCbjE3SnFneDlkLXhXSWtJUU0yaDFYZ3RXOWs3SEFjd0dJVEJycW5ZTHdvZUNkVnNRazBBWU5nbUhrckhFUDl1am9IaHJuQ0NIbi15WmM3R2x4Q0xwNG9PSkpVOXg0T3JRSWdR?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDFzQWhHMnpnVWNSYjRia25sYTE3ZkFvR2pUVmY1YWI3UmI1eTB5WnhRQkc1SWZ5eVpIUmpfMDEwVVdXNk5ja0lhdVYwVTk0VVpoSm1JcmVTbGIxRXQ5M2tWSklLZnpHMkFnS21rOU1OWWZEeDdVYWZreUMweU42WS1uQWt5MmJCcjhQc2VxQ0VsXzJrMHBHejFRSksyZjRMNWFPSDB4N08xWFRCRFBxdA?oc=5",
-    "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE41SS16SjcweTBxcDBxd1dDTmNOZnBfZzJ3T21RZzZ6Rk5MNUQyd0dzNUZPSU0wZ0JzN2NHT0MwZThGbGZrSXZzbHBqV1hyZGVCd25ta1RDUHZNem1rajJrWXhlVjd1RUF5WTRxRGZreW1qYU1rRUFKQ1FoYW05Q00?oc=5",
-    "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQR3huLVBuZkszYnVNd0w5dkJSc3RQUjNUcm15bW8yaHVhVHpUdUU5MnlJMmZKSUw4bHpmYlF2bG00ZHdXOVJWa0E4WjgwWnFCekxFaTFrS0RfdkFfYndQTmIwY0ViRFROR1g1ZlJSRUlmTFlnVDVmeE9GZHN4dFJhbnZHMjR3MmFrSURjUkU0QlZQZ3ZBbXFfTkRhaW1SR3pBdmdoaGtYcElTQVpVd0tZS3AzdFloc0VSeVBsRkZyWnJGdEtoQUxpOVVqZFVGU0NYcjdj?oc=5",
     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM0hJMWlWMVFVY2h1Nk1KNTRLYzJiMllCMUlHOVotaE5DOVF3MWJfM2l1UmkzODVwMzBwazVEcTFaQ2RpTE02MUtzSWQxRHM0ZmMwbU1FdTBPWUR1ZWV3c2djc1c5VmQ0TmFveU84a0dEZkJjMzdrQlNWMDV1X3FDRlM4VFlkb09qQjFxSm9FSHU2YnBLSjgzVGZMbGZaVnJDYS12VDhMSHVMTkJHOVVQS2U1cDJ3dUVIaTl6YWxDRHJLSGhHZlllU3BTZHZkS0tVTXZJTU9mT2p6VFl2SVE?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSGJGeHB4RGh3NEFNa19SRTFkaHQyN1lBRDNlLVZvQjdXMHRxSXVBVHAxcEJOdmc3SWpaWEJObmkwT2pLaFkwd0F0UThDZ3ZYTDZValRuZ1RRcHZISF9YMnM1cWRDN3FaU2k3NUVtMkdvaGhSRWpyXzhOV25TYmVMVlVaN0NfZ0U1TE50R3Roc1BoRkhQVV92ZU1IZjF2LTF1NGhxRFBTeWFPUFdsTVlYZ2dyUFM?oc=5",
@@ -2999,7 +2986,20 @@
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBobDRSdmo2N3lSRW5pS2lhLU51NG1MS09pd3ExelVpTl9RdXpDYUx0aTQwY25hRjNnbVE4UGlMV2pGU0J4emVGR1g1UDFsVUpDZHBV?oc=5",
     "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
     "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas",
-    "https://www.genbeta.com/celebrities/vicente-valles-63-anos-mili-alli-aprendi-a-conducir-camiones-sabia-conducir-coches-porque-me-saque-carne-a-primera-a-18"
+    "https://www.genbeta.com/celebrities/vicente-valles-63-anos-mili-alli-aprendi-a-conducir-camiones-sabia-conducir-coches-porque-me-saque-carne-a-primera-a-18",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUcmtUVW5Vc3lQa0p6VHlLN2lya0hYNEdJUzcwM2xFdDFZT0lhYUoxRFhETWZyYi01VHF0bGNiV2RPOHV6NWpEMTBvRkVha2NRd0pnc1czX2hXSTE1X0dsQ0NZZEhPZVNacHlqNThoanluc2JveUNN?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVTNZVTcwcFlOZzlQNG1ia29BZHhnSXpJSkFHNTFOZWpHeUx5S3NoMzhlWkg5ZVZySVBkeFRZeE9rajBfbjE1NmNxckVFa24yUkFpbEFQeGtpYVN6SXc1VHJNTVYtM3JFZWxRYm9JeERyTFZ5TjdDMWNKVVJ1YVJGSE9FVXkzTlBUcG1BeWpqT3lFMy1VN0V5eW9B?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0FRLWg5SmZOdHFuTlV4SS1JZTFRUTgzdzU1cDh4TnIxbXlrTHZNemZYaWVmTXREblZtTTZFcjROWFJsQUp5SEFkeXAyWXhldE9HcnI2NEVydm5BUlRVSGZEcHVZQXhFNDJ6Um5CS1Z0QzhwWmxiMUU4TGxLNm5IbFE1dXZwRjVMOVhHaVBhTHE0a05lRUhZ?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTnJ6WHUyTWQ2d2hHQ3YyYnBvYXNEYllWS29nV19ZLUFLWG0tcXlYZm5LWllqRjExTWdXVnp6dVpLaUhEVlZMeGNpaXdnRmZqc1FOS1hIVFg5bmUxMkpHSnVHTjA2YnVwVGxxbVFzWEk3S29XWVppVUE4anVGQ0Y0aGJlTUpncHQ1Mk92aU11dFJtVXRMSXMxNTNPSEM2TlRTckxZcjZ1b2FuM2xKSlNhaS1TMVYyZjQ?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFAySXhKVDRPM1ZZTTdfbGVUd0JwQ2l3UGxQa2lhUk4yakdNd2RGVkRUUnY0aU15aEptMWxuNFhWMlBqTEp1dlJid2YyTDBGZXRVT2xCTVB6dzRaWWxGNFhkRWxPS1NqZkdZc2ZKSHN2WGVkN0k?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGlCb0xrQXBKdk5sUVlXZjk3c2dJczNMUVFUNnJ5aUJfLUk0TDRyN0NKbUdXNkhEQ0Vob01Id1pTYUxPOE8xWjNCSU83QUpjUmJLUWxaSFAyRUlOTDlyRFJOX3Q4WndMb0ZnNERiVl9jSkZISGY2SVlqTDdiRWxUbUU5R2UyV2lRMUY3TW1ESVdLeXc3QjZxdW1XazMyTnJfaGpYTFM4WWcxTVJQWmVTZThBTWd1Smd6SXFz?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnBrbWNGVlNfYlY2elg1T3dlNWhfOEE0OUJON1pvN1NXbkNSSzdVUXNZaTZNd0hyN1IxZllpZGRSak11R2Z1VERxRmtiZGRGZTV5ZFV0RjVZSVBUbWNQZ0NZVEZrOEZWTlU1aGZDaFVLWXY0SWlFWGxUTnYydGg2OUI0bVJsbnBfX1lseDA1cEozRWM4LVNYV203eGVjVnZhaUFmVjBwQXlzZXFSUnM0ay1vckhicTVfemhsdg?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTZ0UEVjNGlXVzN5UDRkSXZ0ck5PZ192TGlHRzFmWjBuanVQNFVxWVVXSlhkTk1xSzV5MzhMaU9KTm0yWjFMZ3RjWDRmNDRQY1dhS0pKckNDVERIalFTUFA3MWE4bmFNRzlZOEY0M2RnNzZYX05MbkJpRW1MYUFXc21zbkU2M2ZQMHFHd3dhV3JCbVVieFo3Z29qZU9SS0JadGFQVE1KSnFTLWQ2eXIxM2RtU2JDeGfSAbMBQVVfeXFMTUVtMzg4dkhaZ2V3am0zaVR0Q1MzYWN0YzVWczM5elpBTEtSWlVRdThRNlFyUmx6QS0wLVhFYkRrSTdXbjd6bEc2amY1MmZhTUx4VTFqemctOFR4ak5oWWE5dE1rUlRGS211TmtELWF6VlhhSkJndTkzMEpWZ3AwMzJ6UHFLUlYtMzE5ZmhnWVhyX0ljbkZEb1ZSdkdqUGw0TXRFUGVQTGpHVkVvVGZiRThUX1E?oc=5",
+    "https://docs.inference.coop/",
+    "https://news.ycombinator.com/item?id=51050528",
+    "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
+    "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -3009,147 +3009,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-20T07:01:12.861668+00:00",
-      "k": [
-        "chatbot",
-        "claudnt",
-        "every",
-        "refuses",
-        "request"
-      ],
-      "n": "claudnt a chatbot that refuses every request",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T07:01:12.861668+00:00",
-      "k": [
-        "api",
-        "claude",
-        "don",
-        "pay",
-        "rates"
-      ],
-      "n": "don t pay claude api rates",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T12:01:14.508056+00:00",
-      "k": [
-        "320",
-        "chinos",
-        "coches",
-        "danados",
-        "deja",
-        "gijon",
-        "gran",
-        "hub",
-        "incendio",
-        "primer",
-        "puerto",
-        "temporal",
-        "vehiculos"
-      ],
-      "n": "el primer gran temporal en el hub de coches chinos del puerto de gijon deja un incendio y 320 vehiculos danados",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T12:01:14.508056+00:00",
-      "k": [
-        "cuanto",
-        "dispuesta",
-        "esta",
-        "europa",
-        "fabricas",
-        "marcha",
-        "pagar",
-        "sabe",
-        "software",
-        "tiene"
-      ],
-      "n": "europa tiene 19 fabricas de ia en marcha y ya sabe cuanto esta dispuesta a pagar por el software que las una",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T12:01:14.508056+00:00",
-      "k": [
-        "barely",
-        "could",
-        "iphoneand",
-        "keep",
-        "let",
-        "loose",
-        "openais",
-        "skydive"
-      ],
-      "n": "i let openais skydive loose on my iphoneand i could barely keep up",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T12:01:14.508056+00:00",
-      "k": [
-        "adobe",
-        "ahora",
-        "dificil",
-        "era",
-        "facil",
-        "mundo",
-        "photoshop",
-        "pone",
-        "problema",
-        "todo",
-        "usar",
-        "vivia"
-      ],
-      "n": "adobe vivia de lo dificil que era usar photoshop su problema es que ahora la ia se lo pone facil a todo el mundo",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T12:01:14.508056+00:00",
-      "k": [
-        "age",
-        "archives",
-        "can",
-        "open",
-        "remain"
-      ],
-      "n": "can archives remain open in the age of ai",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T12:01:14.508056+00:00",
-      "k": [
-        "acceso",
-        "administracion",
-        "autorizado",
-        "ciberataques",
-        "confirma",
-        "dominios",
-        "espanola",
-        "gestiona",
-        "red",
-        "siguen"
-      ],
-      "n": "siguen los ciberataques a la administracion espanola red es que gestiona los dominios es confirma un acceso no autorizado",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "answers",
-        "decision",
-        "gemini",
-        "google",
-        "hundreds",
-        "milliseconds",
-        "model",
-        "questions",
-        "releases",
-        "yes"
-      ],
-      "n": "google releases gemini decision 2 an ai model that answers hundreds of yes no questions in milliseconds",
-      "p": []
-    },
     {
       "fecha": "2026-12-20T17:01:11.906932+00:00",
       "k": [
@@ -9447,7 +9306,148 @@
       ],
       "n": "vicente valles 63 anos sobre la mili alli aprendi a conducir camiones sabia conducir coches porque me saque el carne a la primera a los 18",
       "p": []
+    },
+    {
+      "fecha": "2026-12-25T17:01:14.473648+00:00",
+      "k": [
+        "deprecated",
+        "flash",
+        "gemini",
+        "ling",
+        "open",
+        "weights"
+      ],
+      "n": "ling 3 3 flash vs gemini 3 8 flash open weights vs a deprecated flash",
+      "p": [
+        "gemini3"
+      ]
+    },
+    {
+      "fecha": "2026-12-25T17:01:14.473648+00:00",
+      "k": [
+        "104",
+        "200",
+        "2027",
+        "anthropics",
+        "billion",
+        "but",
+        "buying",
+        "did",
+        "grew",
+        "loss",
+        "months",
+        "nine",
+        "revenue",
+        "stock",
+        "worth"
+      ],
+      "n": "anthropics revenue grew 1 200 in nine months but so did a 104 billion loss is its stock worth buying for 2027",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T17:01:14.473648+00:00",
+      "k": [
+        "364",
+        "alphabet",
+        "anthropic",
+        "billion",
+        "buy",
+        "get",
+        "spacex",
+        "stock",
+        "thrown",
+        "you"
+      ],
+      "n": "buy alphabet stock and you get 364 billion of spacex and anthropic thrown in",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T17:01:14.473648+00:00",
+      "k": [
+        "agent",
+        "amazon",
+        "meta",
+        "openai",
+        "over",
+        "partnerships",
+        "reportedly",
+        "talks"
+      ],
+      "n": "amazon reportedly in talks with meta and openai over ai agent partnerships",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T17:01:14.473648+00:00",
+      "k": [
+        "control",
+        "cooperative",
+        "inference",
+        "under",
+        "users"
+      ],
+      "n": "inference cooperative is ai under users control",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T17:01:14.473648+00:00",
+      "k": [
+        "anthropic",
+        "ask",
+        "build",
+        "claude",
+        "does",
+        "environments",
+        "opted",
+        "out",
+        "traces",
+        "use"
+      ],
+      "n": "ask hn does anthropic use opted out claude traces to build rl environments",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T17:01:14.473648+00:00",
+      "k": [
+        "2025",
+        "appendix",
+        "brained",
+        "developer",
+        "grug",
+        "llm"
+      ],
+      "n": "the grug brained ai developer an llm appendix 2025",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T17:01:14.473648+00:00",
+      "k": [
+        "antonio",
+        "ciencia",
+        "decisiones",
+        "dieguez",
+        "estan",
+        "filosofo",
+        "fundamentales",
+        "futuro",
+        "humanidad",
+        "manos",
+        "ocho",
+        "personas"
+      ],
+      "n": "antonio dieguez filosofo de la ciencia decisiones fundamentales para el futuro de la humanidad estan en manos de ocho personas",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T17:01:14.473648+00:00",
+      "k": [
+        "faster",
+        "made",
+        "perplexity",
+        "sessions"
+      ],
+      "n": "how perplexity made sessions faster",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-25T12:01:06.714028+00:00"
+  "ultima_pasada": "2026-12-25T17:01:14.473648+00:00"
 }
