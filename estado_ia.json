@@ -1,14 +1,5 @@
 {
   "alertados": [
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQR3huLVBuZkszYnVNd0w5dkJSc3RQUjNUcm15bW8yaHVhVHpUdUU5MnlJMmZKSUw4bHpmYlF2bG00ZHdXOVJWa0E4WjgwWnFCekxFaTFrS0RfdkFfYndQTmIwY0ViRFROR1g1ZlJSRUlmTFlnVDVmeE9GZHN4dFJhbnZHMjR3MmFrSURjUkU0QlZQZ3ZBbXFfTkRhaW1SR3pBdmdoaGtYcElTQVpVd0tZS3AzdFloc0VSeVBsRkZyWnJGdEtoQUxpOVVqZFVGU0NYcjdj?oc=5",
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM0hJMWlWMVFVY2h1Nk1KNTRLYzJiMllCMUlHOVotaE5DOVF3MWJfM2l1UmkzODVwMzBwazVEcTFaQ2RpTE02MUtzSWQxRHM0ZmMwbU1FdTBPWUR1ZWV3c2djc1c5VmQ0TmFveU84a0dEZkJjMzdrQlNWMDV1X3FDRlM4VFlkb09qQjFxSm9FSHU2YnBLSjgzVGZMbGZaVnJDYS12VDhMSHVMTkJHOVVQS2U1cDJ3dUVIaTl6YWxDRHJLSGhHZlllU3BTZHZkS0tVTXZJTU9mT2p6VFl2SVE?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSGJGeHB4RGh3NEFNa19SRTFkaHQyN1lBRDNlLVZvQjdXMHRxSXVBVHAxcEJOdmc3SWpaWEJObmkwT2pLaFkwd0F0UThDZ3ZYTDZValRuZ1RRcHZISF9YMnM1cWRDN3FaU2k3NUVtMkdvaGhSRWpyXzhOV25TYmVMVlVaN0NfZ0U1TE50R3Roc1BoRkhQVV92ZU1IZjF2LTF1NGhxRFBTeWFPUFdsTVlYZ2dyUFM?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd3UtUjhLOHhxWDFpWU5heWlvOV9yRFdJRTUwQU5VR2NpbDYxSW9ZYkNYVTQ2QUVUQmRheDh4RUVMeGpvRlV1TlU2WnE0dmRBZGdJTFV4YTlxbjBLcGV2ZmhFaDFZSGZzYkxpaF92OEduQXF4MW4ySGgwMDZ4TDJrb0k3OU1QdnhDU3otMGFWbFdiZ2U5Znhz?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ySTNueV9HcXpERWJ6aVdqM0xmZUNmVVVsVTNLQndmVUwxa252V1lJVXhyOWwtclVsYlpKcHE1MmRWekRmdC1ETEtSbnlnZVBNbEpCWjZTankwZ0J2UEpDVGlYM1l5NXA0VW9DVVJzZ3lYbE9xM19sYVZONC0?oc=5",
-    "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-    "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUDd1UUJzdFZFWjU4b3paMEtJbUx4SzQ3UFVna3lMQkNScFZaQWN0T1pZeHVKSHlfZy1DWHAzcjk5V0p2ZVdMTXFoS3hIMnVHTEQ5UjhUZ0thOWNzTlFTdkMtcGRzNmFOS3pHcmE0WDdCamE0cDFKakp3ZDVqNmlhVzJWUmR6aFJWYVBMVEticThwVVU2UTQtN2ZCdVNTUE9WbURkXzV2VTFPakN2VTdzaV92blVTc2UxeFBzeGl5d0I4dlJzeFZQdzBxZmhSeF9fWGp5Njl6UDQyTDBzVFhqYmh1S3A1aHdTZmlIME1adzlKYUVwb3NfT3FJdFF2aDA1SVYzRzdtSdIBmwJBVV95cUxQSVBpNFRKUnBROTdpWU9vMHlRdER0dEhWWDNFTU9tYW9KMU9PbG5ScDl4NldVckpERXhhWEI3S0o4cnRIenNoZGNxbFQ1bEdJdlpsZlFSaTZ5d2xjZVp3U0tlVXpJcXBuZUhnVHdJR1hCOUJ5SGphTUxZYUVQUkdWMGZVaEtEdzg1R0JLckN6X1poSEFxRnM2QTNjZk8xZE44YkZpTjZBVVhfY1d6UUpOaER1RVh4ZWk4QVlxN0txNmN1aG01QUd5N0Vja01KbGRsUmZjV3k2QlNFRmRyd1NnV1pyd3hQSkp0eUlLV3NNUUdpUWItbUxEVTM1UTJ6eUxNSTNMSlRHLWx1Z3QxZHNQT3NsRGl2UEktTFI0?oc=5",
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxObXNBWTY3NWZXZDRCSDd4WEQ0djZQc25GUndkNk04Q1BwLVNBS3RLQ2lIcU8wQkZ6bnpqek5sWkdfUWZZWmlnSy1XTWZnSi1MZDRiSTF0LVZaMXd4ZEJRZUlIWnhsRmtjVm9CeXBpRTROam84YmxUc25tdjN4bEw3QkZMMGxocDUtckphNlN0T3duaWN5d2dPR3FfVGlJSkZXeEtKenZiYVdMaWtCOEJFckdMOGVuVmVfaWdfTzYtckdKc291STA5YWpSdWJ3aXc?oc=5",
-    "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTDFtRjRrNVBnVE1HT2hGSkNiVWJNWU81amFkS0RmeGxxYkc2RHkzXzlVOC1ydlhibFUyLWdsV0NuYVR6cC0waDVlOTdodndrMHE5U1RsbllramhJSjRQZkFYa3dQSmxUNF9xSU1hTmR5REFCMk9WdHlWQjkxNzZWanpPVFMtckVWblhaRzZhYWxzTEFaMjQtdkhaVzhSMTk2Y0xxNmtLQ2dLOUY0OHpWN29aWW5wTGF5ZVMxMQ?oc=5",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTctcXplOC03VEpEWHJZWTVLNVpiaEVqM1prV0IyR1I1bjNmMG96Y1RVeVBzaWRxZnNPUEZmaVRUdEViWXlpYkhmZkRJRXhaZl9acGI0Rkk3NVh0eFVCWFhqUGVBTWhmRURHNlNud250WmdrbUZCZG1CbzVwek1zNkE5RUZKRENmM28yeWM1d0Q2WER0dEN1T295Uno2SWNVLVBHT2l6MUtRMjA3Ujc1VjhlUl9iV0VYR0I1RzFnX3FXUDdVUjhCbw?oc=5",
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN01jUGVxUTlrR0NJQjZ3R09LaHItQ2JqWVpSLVVoSkNjbENOSGFfMjVZMjlHZC1Jd1VnQXctQXVTYV9fRDZLTUNFdW92aXhsbWM4RmlEaTB0Nk5GRkxNSVRyVWh6TmpEaFZDUVJhQWFiazlOM2tVOXFVelowNy1CeDVQQ3pISUhIY2FQYjEtTkJwS1lVMGpJMjF1blpyOEhoUFBMb0k5Z0wyenBOWlBDRWdSR2lMMjlocGxvbWpQNVIwcS1ocTlqOG1XQ0xKbWUxN0Y5ejBmYzh3aWNtd1JkeVdB?oc=5",
@@ -2999,7 +2990,16 @@
     "https://news.ycombinator.com/item?id=51050528",
     "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
     "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
-    "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster"
+    "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU2o4b3lIZ3hoSVlvTVlGZThBOFJBb1Zqa0E1c2RfOEk0Y2o0Q3lEUno2WFhmUW1mUDhHcVBySDlRM0ZuMGUtUlVRakZPMDhsdUw0U096WDRob2htMG9URGZvcDJ3NjN2d2dTU0dsTUR0cVBCMDFGU2RTSEdRR290aFNUdktoMGFtNFNoOA?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82cG5KWWlxNjNUNXpSZHZUaFNPSVA2T1l3d3JkYXQwRzJkaXotZHRsRHdvRzJJT3JyWGh3bm9rS2RMczMweF9JREt1cUVjR0doQlRvVlJJX2hqNDA?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3FILUwwVDZyZmtLckZ3Q0FyWjRRUmFfNGFoVFZTSHBFZnJnQzdtTWNmS3hvWUdPTTF5aGFtSWI1Unlpa0huMklsZk1XVlZpZjZBOW5qMllIWnhrSDdUbk9iYTFvelpGS2Rwb0Mycm1TUnBjdEZBNjMtTDFWTFlpUFBRRFMyMGxfWnlicDFyTzhfN1FMQ21KbWJNWm9BX24tMHlYbElWZklpWTdUY0RncXBNYzhWTnM?oc=5",
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHNJa2xHYTQ5MWlvbkdHUUFISENkQ3pQTWFaMHJtRlprRFhFOVZnQUpqZkJuTV9PeEoyRHlBNmJ6T3dQRTlTSmJNNUF4ODVvaG5FN3p4NjY2ZDRvTnlHcmJ0dUdOWTM2T1lySDVKcnZOQi1UTGZZZ3Atc1RkNGpqX1lNRlRzeGsyQml0dTVXRFJJMzNhQzJRY0x6RnNmdHU3eFB5T3ZSc1BTTGdxYkdhN2FmTE52UHFxRWVTWDlXcTBNUlRxbTk2VTQ3X1BPWXdCUXVXWXI0alFkcllVNktPUlZhTHhaM0kyQmxZZDFRd3RWaTg?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHh4aFlPLUl0eGVsUjJFTkVYOVppOU5ZNXYwWUVXQXJLSnI1YnI2ellzLU56QjZpRkV1anhvOUFWOWd2SVJSR0N3cTJ0WnRlMnJLa245V29XT0dnRDVhLUowemJLWjJwcHdzLU14VmcyZXQ4ZW9RZ0xOSHRFNlFrWFdGUGc4NGlrbUxMVmJheDJ3NDJJZWc?oc=5",
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSDI3aF95WkFRUUs3TTVITHh2QjFSOUdURFQtVU40TEhBS0JTcVRicTJoZWFSSXNzd3RseVVVV3AtMWRCZllkOFVVNjZOWWk1NU1MZTNzc2JweWhCakc3TEdPNnlWZHNZMFBPdDZMT1V1VThkcV94YnlEMWNoXzF4NVdxT3ZYOGY0WDRCaFNMTW5JclYtMFgzNGcydktOd0ZmZ0RrSjFoTW9SRTRjNXpPWkw2clhQWFlxX0NfU2NTS1ppMWc3bTB5akNJWjBPZWFfT1JybXNXTXVPZXpoMmkzSjBucFEzRWFLMkVrbtIB8gFBVV95cUxPbzJXOGx6QXhVOVJCalQyX0w5QTJGb0J2OUladFJOZFl4WlZUc3U1dU4ydU14WUZ2eU14bnlOQXk3X3Rlblo5ckVLNUt6TkE5dFlxWkRMemxkWW01Tko0QWREbGMxX1doTVVFUHNOS05TOXpSUTN2N2dKb1l4WVR1T2FsLU1qVFBaU0czVm5URTNZVEZUWl9Ga3B5ZWF5NklhNV82eWNJbENRWm5XTUt3aFhUVERwUHV0THdvb3RCRmV3T211Tkc2alp1blJJMDE1Ym0yd2JCOUlYLUxfTFRiV1lEbmJYZUJTQjBlZmpsdEFTdw?oc=5",
+    "https://github.com/italianconcerto/roguelm",
+    "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -3009,170 +3009,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "announces",
-        "artificial",
-        "greatest",
-        "have",
-        "history",
-        "intelligence",
-        "mathematical",
-        "may",
-        "mysteries",
-        "one",
-        "openai",
-        "solved"
-      ],
-      "n": "openai announces that artificial intelligence may have solved one of the greatest mathematical mysteries in history",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "address",
-        "adds",
-        "draft",
-        "facts",
-        "freezes",
-        "gemini",
-        "key",
-        "launches",
-        "nu8",
-        "proposes",
-        "withdrawals",
-        "zcash"
-      ],
-      "n": "key facts zcash nu8 launches gemini adds new address withdrawals draft proposes freezes",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "575",
-        "about",
-        "amazon",
-        "anthropic",
-        "billion",
-        "google",
-        "now",
-        "own",
-        "stock"
-      ],
-      "n": "amazon and google now own about 575 billion of anthropic stock",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "100",
-        "anthropic",
-        "billion",
-        "buying",
-        "index",
-        "joins",
-        "jpmorgan",
-        "monday",
-        "nasdaq",
-        "sees",
-        "stock"
-      ],
-      "n": "jpmorgan sees 19 billion of index buying as anthropic stock joins the nasdaq 100 monday",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "amodeis",
-        "anthropic",
-        "before",
-        "billion",
-        "daniela",
-        "dec",
-        "hits",
-        "stake"
-      ],
-      "n": "daniela amodeis anthropic stake hits 37 billion before dec 21",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "2027",
-        "ahead",
-        "anthropic",
-        "exposure",
-        "getting",
-        "heres",
-        "ipo",
-        "missed",
-        "openai",
-        "quietly",
-        "traders"
-      ],
-      "n": "missed anthropic heres how traders are quietly getting openai exposure ahead of its 2027 ipo",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "600",
-        "billion",
-        "concerns",
-        "faces",
-        "finances",
-        "hindustan",
-        "lenders",
-        "loan",
-        "openai",
-        "over",
-        "plans",
-        "raise",
-        "report",
-        "spending",
-        "stricter",
-        "terms",
-        "times"
-      ],
-      "n": "openai faces stricter loan terms as lenders raise concerns over its finances and 600 billion ai spending plans report hindustan times",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "agrees",
-        "backstop",
-        "broadcom",
-        "chip",
-        "custom",
-        "funding",
-        "most",
-        "openais",
-        "rollout"
-      ],
-      "n": "broadcom agrees to backstop most funding for openais custom ai chip rollout",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "about",
-        "after",
-        "claims",
-        "concerns",
-        "elon",
-        "engineer",
-        "fired",
-        "grok",
-        "lawsuit",
-        "musk",
-        "raised",
-        "xai"
-      ],
-      "n": "elon musk s xai fired engineer after he raised concerns about grok lawsuit claims",
-      "p": []
-    },
     {
       "fecha": "2026-12-20T17:01:11.906932+00:00",
       "k": [
@@ -9447,7 +9283,159 @@
       ],
       "n": "how perplexity made sessions faster",
       "p": []
+    },
+    {
+      "fecha": "2026-12-25T22:01:09.195469+00:00",
+      "k": [
+        "337",
+        "anthropic",
+        "fixes",
+        "led",
+        "months",
+        "open",
+        "oss",
+        "scanner",
+        "source"
+      ],
+      "n": "anthropic s oss scanner led to 21 337 open source fixes in 2 months",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T22:01:09.195469+00:00",
+      "k": [
+        "agent",
+        "findings",
+        "investigation",
+        "openai",
+        "photos",
+        "releases",
+        "wedding"
+      ],
+      "n": "openai releases ai agent wedding photos and investigation findings",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T22:01:09.195469+00:00",
+      "k": [
+        "000",
+        "anthropic",
+        "cryptography",
+        "next",
+        "praises",
+        "prediction",
+        "price",
+        "zcash",
+        "zecs"
+      ],
+      "n": "zcash price prediction anthropic praises zecs cryptography is 1 000 next",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T22:01:09.195469+00:00",
+      "k": [
+        "experiment",
+        "innovation",
+        "insights",
+        "investors",
+        "market",
+        "means",
+        "openais",
+        "risk",
+        "rogue",
+        "stock"
+      ],
+      "n": "stock market insights innovation or risk what openais rogue experiment means for investors",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T22:01:09.195469+00:00",
+      "k": [
+        "americans",
+        "aren",
+        "billions",
+        "but",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "most",
+        "paying",
+        "spending",
+        "still",
+        "subscriptions"
+      ],
+      "n": "americans are spending billions on ai subscriptions but most still aren t paying for chatgpt gemini or claude",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T22:01:09.195469+00:00",
+      "k": [
+        "court",
+        "files",
+        "meta",
+        "publisher",
+        "say",
+        "traffic"
+      ],
+      "n": "meta ai and publisher traffic what the court files say",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T22:01:09.195469+00:00",
+      "k": [
+        "accused",
+        "alleged",
+        "anthropics",
+        "biosafety",
+        "claude",
+        "concerns",
+        "data",
+        "opus",
+        "over",
+        "removing",
+        "researcher",
+        "scientific",
+        "silently",
+        "stanford",
+        "training",
+        "warns"
+      ],
+      "n": "anthropics claude opus accused of silently removing scientific training data over alleged biosafety concerns stanford researcher warns",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T22:01:09.195469+00:00",
+      "k": [
+        "edit",
+        "language",
+        "models",
+        "open",
+        "refusal",
+        "rogue",
+        "show",
+        "using",
+        "vector",
+        "weight",
+        "without"
+      ],
+      "n": "show hn rogue edit open weight language models without using a refusal vector",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-25T22:01:09.195469+00:00",
+      "k": [
+        "adk",
+        "builds",
+        "center",
+        "chain",
+        "data",
+        "google",
+        "mcp",
+        "platform",
+        "supply"
+      ],
+      "n": "how google builds a data center supply chain ai platform with adk and mcp",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-25T17:01:14.473648+00:00"
+  "ultima_pasada": "2026-12-25T22:01:09.195469+00:00"
 }
