@@ -1,16 +1,5 @@
 {
   "alertados": [
-    "https://www.xataka.com/robotica-e-ia/obsidian-no-queria-meter-a-ia-su-app-asi-que-encontro-solucion-que-sean-agentes-quienes-aprendan-a-usar-obsidian",
-    "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
-    "https://www.xataka.com/seguridad/varios-criptografos-destacados-mundo-crean-comite-crisis-para-dia-que-ia-rompa-cifrado-rsa-hay-quien-dice-que-ha-pasado",
-    "https://www.xataka.com/medicina-y-salud/mitad-personas-despistes-leves-desarrollara-demencia-otra-mitad-no-nueva-ia-europea-quiere-distinguirlas-a-tiempo",
-    "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
-    "https://www.xataka.com/robotica-e-ia/samsung-tiene-listo-su-primer-robot-humanoide-no-viene-a-bailar-viene-a-trabajar-sus-fabricas",
-    "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxObEhXU0xtYXBLWWdOLVlSbjVLdDFMNGljNDNISVhtNlhNcHhqRXVQa2Rpd1oyUmlpVG5HY1hyOWVleDdoZlMxdnlObFRfMjZvLTFSMERaOU96UVdiNVpycmhuOVlXRnBwbnQxajNvanlTUGZ4VkNaZFBBbUxPY1JYUnR3UQ?oc=5",
-    "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWFg3eUpFZldnVXl0XzRhbFRSWVFKYVp5VV8zRWw0U0ViZGxpUzROUS1Gc2gyS2ZzcGJETTlIVVlDUUZqV2FyNU9SU3VwdzJ5djRFX2hvcE5ZS0pQTjhKZ3M3VEljZTZYS0lZSHpTeDRrZ1daYk43eUloTUN5dHhTcUZnQUxkY3VLV1Y5UzJ0REtzX1A4MTZpVHVhSWxxbTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNemQzdWtBTHp2dWtHWjAzVFJnSmUxcVhvQUtqanl2TXUtamRkQmZoRUNMOGhSS1ZnTFdpTVozSnZVUlBqWFZrRmlLakFVZkJQMEk3YzI5alJDQmMzRDVfQ0VPdTByVzdURnBKR3VpUFJNZTlicUhIbEJfckdXQkZJTThZUF9ZZVNrNmI4TlQ4WWxpQQ?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaE12eEdFaUVRYU84OFdSSlBiV3lCN3ctcE00Q2x3SW00X0QwRWpSTE9fb2tIdGIzeGNUcVZoLXZDM3N2LXc2WnVWZUZRNjhzTkg2N3BEMXhtWHdMclpwRDNZcWNLbFI0ME8yRkxoaTRweERnX3lHUlNlSTM5NmVsMFdLRVhTamVmWk84M2FYQTlLbVpV?oc=5",
     "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTlBnV1M5OWhJZVBsTDRzNG1yOHo0blA5OHVnYmk1RXpvR3BmTm9KYWh0LUtJcUNIZm1Zc2o4WDdaWHRDaFFFVWFWS3hueWFaV1RhWWJUZXBUak15VHd0WXVXUVdoeENSWDBES1FITDJCUng4QjQzY0FScXNfcHM3eWFQclJ6bVRYZDhRMjF0djB5dnlZMU0wamhZNkk1a25nYTB5QnZ2RHdqYzlUZGhTNmJMMU5ZaXZBb2NVTnpNRWVBMWpSalBZOHBRUkNMQ041N0RwOTV2Sy0tWFFqTmNyRnphNl9ocEl3anR4NTZVZ0VJeTg?oc=5",
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYUZLbl9uUmREMGtkY2FSUWV4MEhNTTIwWTFGaXFGdkJ4ejZvOTVmdHNDeThfemswT181Sm8tTk94OXhhNEJBTERZUFUzMXlZYk04MWVUMU11Zi1zVEIxSVRmWHM0UjNzME94bHMxaDY4SmdzeXBPYjg0YXJrRVZKN1ludTdoU0U4M3pFcXl1ZWgtSTc0aXR3N1h5ZXh2RHl6OFVla0VmUG56QkxKaWpwV0lERzJGZ0FudzNpcnR2OFBKTEt1a2gxMzRWYWotR0JGVnZKbUptOWFQM0p4YW9qNXUxMHJ2Q3dSd0p3UlMxNEVEcGE4emc?oc=5",
@@ -2999,7 +2988,18 @@
     "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
     "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
     "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
-    "https://www.xataka.com/historia-tecnologica/casi-todos-pc-90-tenian-boton-turbo-su-funcion-original-era-hacerlos-lentos"
+    "https://www.xataka.com/historia-tecnologica/casi-todos-pc-90-tenian-boton-turbo-su-funcion-original-era-hacerlos-lentos",
+    "https://news.google.com/rss/articles/CBMihAJBVV95cUxQeTctTFJ1RU14dS0yNWxzcmZEdWoyTXVRSW1rWERBX2pCdnVydFVrMXdQMzQ1eENFOW1SX040eXpQZGc0VWM2N0s4UFNvZ2p0TUJNUlNxQTNyOFBTaHJHNVhNSzF3UjhOVjRMXzZmNUcwUmwxaDRaYTVsSzVzLTlidmRMOC1xTlkzZkc4RU9aQXZ3NUNBTG1OaF8tWmxVSGhSYmhKZWpVTEJQVkE3dmFUdGNLcFg2OU0wZ3hHZlA5LWU2NS02TE1KdEhrV2tRMWhQTEhrd2FDQ2R6YnhHTkxfYVNvQi1PdHlxUGlUSjlLeGV4NFI5QXkyMFhwNXNYNDRDc2FUZg?oc=5",
+    "https://news.google.com/rss/articles/CBMihAJBVV95cUxPc2hZT29mNmdpRWdQdjg4TWk5V1JnUXZicGJfTjlTcEZONDhTd09Hdl9HMkc4dU5QRUxoT2FqVTZVWnh2U0VlQWExckNGVjktalpRa1pzRGRhNU9nT2Q0UWV3TVczWHVNbVRpYnJrRjBwRDZnblhHbExGY3ZZbzNPOTFkV212X2JFaE41b2l6QkxTTFVFanIyUjZCR0htQ284cUNYMkNLbTVXNk4wdUd2RFBBVkllSmNrOGxieUVWSVFLQVpFRGxQTGNaUFExaGlZY3M5VndnMmstXzVwSEJ4NGtVSmpSTm9sajdycjdfRmdqTXZhdlFLZ250Q1dZYVRHNWdleg?oc=5",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb19JN2gyRTloekpvczRIUG9EcjJIeFRuX0tPcHBvOF81cXhScGFtck91bE5ubHZGQVRobUJoZzROR3BtM1paOXQ2aUF3SkFPSTNJZmU3RVVhbU1pVFc2aUhRSFJERWU0VlFmNlREd3JHSnBoM3UwczZ5S3FPYnN4WHZHN3ZhY0N4VmZoUWRWeUI5azd2RnNKQ01UZzdHeURWanZjNXM4NlJET0ZnYkVNbUd6eGdfQTVQODdIbWVQUGpHc0QtX3ExdWRfZ2ZqdUlrTkFIcHV2UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQnNSeHZMaWgzWGpJMThsa0NGbXdyV28wUy1mZjV5UUpBWHg5TE5WcHFRck9RRlNVU2dCcmQ2bGJqbmVJYlZRVFBwSWtSTGdKSXhhTlBObWpFYlo4MGdMQkxzVTNtclYyVmsyeXYxNXlLMXZ6Uk1PTjRfWmVxYVlmUnRrZlZCbXh3NHI3d2swVURWTzJrcmV6Yw?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNanR3SEpPY3ZSZm1EdEdnV1Exb0JfbHpRUnlsa3E5WmVqR2l6Zjg3MDUxOG1aQjZQSmVkMnA0SV84eF9sUjV3Ym90Nk02NTZGUzhmbFNuWDhCT3hYSU41WGdUVV9HTTd6ekc1VElOVUIwZFJzMkRycTRhZGY4V0wtaHdaTERwMWpGeU5MMDRKM3RNUmN6SUE?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNYkNjR2JzUF9sNWtqbXdZVVFxMl9za1dmTW84dDZTeG5iSVhudXBPMThtX0ZZZTdiblA0SUhlWTIxcmtxRnR3Z2xDSEZPX1NpTUFQQ1FmTkVLcExybmhJTVRwc2pHVjROcDFmWFZXaEZzZWVQRjdJWGdDVnBMenFSLTRBWGVueng2dXFaa1NxVUtfNjRhR0F0cXdET2U1Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbnlPV3diX1VlV3hFbmRPT0NiSkdoZk5hR3NqRjh5eWwzSUoxS2g3Q1JpS3dXMFgyRUZuc1FQd1N5NEJ2YmNGRjlSX25TM1YtQkFyT180dEo5a25ZYXU2cWtaQzBRV0JtTHk4MDNpaE5zMEpOOG5UZURrSUhHZjRPcVoxYVV6SnhsUnV4aTRTVGg?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNakxxeXZFYXRCRUlXNzFzMzBmUFd0dDdzU25zNjZMbHMtVjlqQ0EzWWJXTVFHWERyS2V1S2RNZzRaVy1NbDZkMmxwSjI5WjNrQTlCTUhEa1lna0lWUnkyOXVTNk9DYnBHTXQ0VGZ5aFJUZFNoOFhsZE5RZkhJUWVNU1pLODB6MlhrTFZXMHdn?oc=5",
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "https://github.com/CyberTofue/Superintelligence-1",
+    "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -3009,133 +3009,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-20T22:01:05.821298+00:00",
-      "k": [
-        "anthropic",
-        "claude",
-        "confuses",
-        "criticise",
-        "elon",
-        "huang",
-        "jensen",
-        "musk",
-        "others",
-        "research",
-        "restrict",
-        "trying"
-      ],
-      "n": "trying to restrict research confuses us jensen huang elon musk and others criticise anthropic s claude",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T22:01:05.821298+00:00",
-      "k": [
-        "director",
-        "dune",
-        "film",
-        "says",
-        "theres"
-      ],
-      "n": "dune director says theres no ai in the film",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T22:01:05.821298+00:00",
-      "k": [
-        "chat",
-        "everyone",
-        "feed",
-        "gemini",
-        "got",
-        "live",
-        "titles"
-      ],
-      "n": "i got a live feed of everyone s gemini chat titles",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T22:01:05.821298+00:00",
-      "k": [
-        "antes",
-        "cancer",
-        "cuanto",
-        "desnutricion",
-        "detectarla",
-        "enemigo",
-        "equipo",
-        "espanol",
-        "quiere",
-        "silencioso",
-        "tac",
-        "usar"
-      ],
-      "n": "la desnutricion es un enemigo silencioso del cancer un equipo espanol quiere usar ia y los tac para detectarla cuanto antes",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T22:01:05.821298+00:00",
-      "k": [
-        "chalamet",
-        "closes",
-        "guardrails",
-        "plea",
-        "snl",
-        "timothee"
-      ],
-      "n": "timothee chalamet closes snl with a plea for ai guardrails",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-21T07:01:29.852058+00:00",
-      "k": [
-        "100",
-        "155",
-        "after",
-        "anthropic",
-        "debut",
-        "nasdaq",
-        "run",
-        "stock"
-      ],
-      "n": "anthropic stock 155 nasdaq 100 debut after a 33 run",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-21T07:01:29.852058+00:00",
-      "k": [
-        "come",
-        "debuts",
-        "gemini",
-        "helium",
-        "hydrogen",
-        "level",
-        "lower",
-        "price",
-        "savings",
-        "thinking",
-        "token"
-      ],
-      "n": "gemini helium debuts at gemini hydrogen s token price 37 savings come from lower thinking level",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-21T07:01:29.852058+00:00",
-      "k": [
-        "anthropic",
-        "back",
-        "claude",
-        "community",
-        "open",
-        "restrictions",
-        "source",
-        "strikes",
-        "targeting",
-        "unprecedented"
-      ],
-      "n": "open source community strikes back at anthropic with unprecedented restrictions targeting claude",
-      "p": []
-    },
     {
       "fecha": "2026-12-21T07:01:29.852058+00:00",
       "k": [
@@ -9444,7 +9317,149 @@
       ],
       "n": "casi todos los pc de los 90 tenian un boton turbo su funcion original era hacerlos mas lentos",
       "p": []
+    },
+    {
+      "fecha": "2026-12-26T17:01:11.637574+00:00",
+      "k": [
+        "astra",
+        "been",
+        "gpt",
+        "grooves",
+        "hands",
+        "have",
+        "human",
+        "just",
+        "now",
+        "openai",
+        "playing",
+        "possible",
+        "records",
+        "spinning",
+        "videos",
+        "vinyl",
+        "watching",
+        "wouldn"
+      ],
+      "n": "wouldn t have been possible with human hands openai gpt 6 3 astra is now playing vinyl records just by watching videos of the spinning grooves",
+      "p": [
+        "gpt6"
+      ]
+    },
+    {
+      "fecha": "2026-12-26T17:01:11.637574+00:00",
+      "k": [
+        "90b",
+        "bill",
+        "compute",
+        "faces",
+        "ipo",
+        "may",
+        "openai",
+        "push",
+        "report",
+        "spring"
+      ],
+      "n": "openai faces 90b compute bill may push for ipo by spring report",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-26T17:01:11.637574+00:00",
+      "k": [
+        "anthropic",
+        "bought",
+        "doubled",
+        "his",
+        "house",
+        "ipo",
+        "money",
+        "nearly",
+        "stock",
+        "trump",
+        "veteran",
+        "white"
+      ],
+      "n": "a trump white house veteran bought anthropic stock at the ipo and nearly doubled his money",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-26T17:01:11.637574+00:00",
+      "k": [
+        "american",
+        "capture",
+        "companies",
+        "management",
+        "must",
+        "open",
+        "professor",
+        "protect",
+        "regulatory",
+        "weight",
+        "yale"
+      ],
+      "n": "yale management professor american companies must protect open weight ai from regulatory capture",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-26T17:01:11.637574+00:00",
+      "k": [
+        "audio",
+        "benchmark",
+        "cost",
+        "flash",
+        "lead",
+        "qwen",
+        "realtime",
+        "shows"
+      ],
+      "n": "qwen audio 3 1 realtime flash benchmark shows cost lead",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-26T17:01:11.637574+00:00",
+      "k": [
+        "approximately",
+        "arrives",
+        "frontier",
+        "laptop",
+        "later",
+        "models",
+        "months",
+        "open",
+        "sized"
+      ],
+      "n": "frontier ai arrives in laptop sized open models approximately 11 months later",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-26T17:01:11.637574+00:00",
+      "k": [
+        "frontier",
+        "language",
+        "model",
+        "reasoning",
+        "sota",
+        "superintelligence"
+      ],
+      "n": "superintelligence 1 72 9m sota frontier reasoning language model",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-26T17:01:11.637574+00:00",
+      "k": [
+        "agents",
+        "bologna",
+        "creating",
+        "daughter",
+        "going",
+        "openai",
+        "out",
+        "rogue",
+        "turns",
+        "was"
+      ],
+      "n": "turns out openai s agents going rogue and creating a daughter was bologna",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-26T12:01:08.065614+00:00"
+  "ultima_pasada": "2026-12-26T17:01:11.637574+00:00"
 }
