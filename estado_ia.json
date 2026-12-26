@@ -1,12 +1,5 @@
 {
   "alertados": [
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTDFtRjRrNVBnVE1HT2hGSkNiVWJNWU81amFkS0RmeGxxYkc2RHkzXzlVOC1ydlhibFUyLWdsV0NuYVR6cC0waDVlOTdodndrMHE5U1RsbllramhJSjRQZkFYa3dQSmxUNF9xSU1hTmR5REFCMk9WdHlWQjkxNzZWanpPVFMtckVWblhaRzZhYWxzTEFaMjQtdkhaVzhSMTk2Y0xxNmtLQ2dLOUY0OHpWN29aWW5wTGF5ZVMxMQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTctcXplOC03VEpEWHJZWTVLNVpiaEVqM1prV0IyR1I1bjNmMG96Y1RVeVBzaWRxZnNPUEZmaVRUdEViWXlpYkhmZkRJRXhaZl9acGI0Rkk3NVh0eFVCWFhqUGVBTWhmRURHNlNud250WmdrbUZCZG1CbzVwek1zNkE5RUZKRENmM28yeWM1d0Q2WER0dEN1T295Uno2SWNVLVBHT2l6MUtRMjA3Ujc1VjhlUl9iV0VYR0I1RzFnX3FXUDdVUjhCbw?oc=5",
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN01jUGVxUTlrR0NJQjZ3R09LaHItQ2JqWVpSLVVoSkNjbENOSGFfMjVZMjlHZC1Jd1VnQXctQXVTYV9fRDZLTUNFdW92aXhsbWM4RmlEaTB0Nk5GRkxNSVRyVWh6TmpEaFZDUVJhQWFiazlOM2tVOXFVelowNy1CeDVQQ3pISUhIY2FQYjEtTkJwS1lVMGpJMjF1blpyOEhoUFBMb0k5Z0wyenBOWlBDRWdSR2lMMjlocGxvbWpQNVIwcS1ocTlqOG1XQ0xKbWUxN0Y5ejBmYzh3aWNtd1JkeVdB?oc=5",
-    "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
-    "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdVpfSHI5dzJjc3k0S1NPZzEwRHVCQmpFQzJtbGxCZ2g0ZkJsdlVtR3M3NVhrN0U3VC1KSnQ0TEJwdVJXZ1NEc2dMV0g0dTZtWmdBWWVNbTAxN0oza2hNWFI2bHRuUGZBN2IyTWFJU3BJbENjemhkNW1RMjRKWWU2LVRfbHNsWE4wOE9nTFBLdDhEQmdrS1gwUG85SE9LV283?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWUdIUGlNUlBvcTVQMHlqSHI5X0Y1c2FFTzJVMFM4MXFodFJ3Sjk2bDhWVE5aS1BOLXBHa3k2YXhoLVdBUzVMdkNEMjBpa3l6dEE4ZEhKa0lUd1VPUVlENXNhZk9QNEpJOXAtQ3FkdkEwSE5yX0M3S1N5aEljUXk0cVpiMERhTVNzRXBURHhHQQ?oc=5",
     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeFpURDk0OEtXbGNfdlVQUjlodUdmdnI1VmdsLWt1akp5dTBubnhKQ0RPUmY3bW1PUlFBUFVPYXVXc1JQS0p2MVkwUEc5djZOSEY0WmltcTU0T3pId25kQi1ZS3BSNXN5aDBUU0NYd0V4RUdoWkVvUFpPajNMY0g1czFDUEhVa1FHVDdPd2E1SFRCUjRSZXVmMmtwSEJ5cmlXZGZUdlZtRVh2aldQZm1oWGpoMDhQVHpNYnpUMGE5QmdyMy1jUW55ZnctQWFObGhRdGQwSEtQaG5iUzDSAeABQVVfeXFMUHdrR1RtdmsyUzJQMWdhNGszZUtwV2FoeFJtU3lmMkdvVVI2TUhDT2xkczk3bGhBVl85RklmNTBCd2t2WEk5bF9UOElybG5aZjN5NVZ1ZGJxZ2NSMFV5R3FYYXhSSkd1cE1SSUlOZHZGNVRfVEtiNWI1S25DVGJyWEd6X1AwLVFEcWV4WERubngxNV84UUpZc0xxWnNpLVBUTEpFRk53NkF4MjZvS1JHdHdvRjJpT3pVckwtVXR6dy1lcHl6b0tseHJmYzhVbFdMMEVSUUR1SEtnVTYxT0VhTFM?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa19GVE93eWRTdVZLZy1Oc3Z1VTIxOEVVN0dXeUkwUzZCeld5Q3ZQZlJMTU01QnpRS0JaN2FHN1V4NWJqcWZoXzVDbG1KUmNMODRYcVZwZWc5VUhLckp3WDRPam0waFhzWW4tSkJESlZWRFlCQWJKR2xySGRsTmtJamNlRU5UV1lBMVdVZDBxdnVhUm5MZzRKZFZRZGJDQnNzMWxSb1FmeDVZdw?oc=5",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOFFOT1NxMkRLdmtxZkJLT296Tnp6LUE2LTBaa0RaMUNoNlhwVXpqT1ZoZmVsdlhSZ2d4Ry1mLWE2WnExcmVOMUZZQVdQY2pLUml5aEQwRmFsdENLR29Fbk9INVRFZ0JLNkJ2SXdzSjdTampmaFV2MVVKSnRoVHdybk9Ybm9Vdw?oc=5",
@@ -2999,7 +2992,14 @@
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHh4aFlPLUl0eGVsUjJFTkVYOVppOU5ZNXYwWUVXQXJLSnI1YnI2ellzLU56QjZpRkV1anhvOUFWOWd2SVJSR0N3cTJ0WnRlMnJLa245V29XT0dnRDVhLUowemJLWjJwcHdzLU14VmcyZXQ4ZW9RZ0xOSHRFNlFrWFdGUGc4NGlrbUxMVmJheDJ3NDJJZWc?oc=5",
     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSDI3aF95WkFRUUs3TTVITHh2QjFSOUdURFQtVU40TEhBS0JTcVRicTJoZWFSSXNzd3RseVVVV3AtMWRCZllkOFVVNjZOWWk1NU1MZTNzc2JweWhCakc3TEdPNnlWZHNZMFBPdDZMT1V1VThkcV94YnlEMWNoXzF4NVdxT3ZYOGY0WDRCaFNMTW5JclYtMFgzNGcydktOd0ZmZ0RrSjFoTW9SRTRjNXpPWkw2clhQWFlxX0NfU2NTS1ppMWc3bTB5akNJWjBPZWFfT1JybXNXTXVPZXpoMmkzSjBucFEzRWFLMkVrbtIB8gFBVV95cUxPbzJXOGx6QXhVOVJCalQyX0w5QTJGb0J2OUladFJOZFl4WlZUc3U1dU4ydU14WUZ2eU14bnlOQXk3X3Rlblo5ckVLNUt6TkE5dFlxWkRMemxkWW01Tko0QWREbGMxX1doTVVFUHNOS05TOXpSUTN2N2dKb1l4WVR1T2FsLU1qVFBaU0czVm5URTNZVEZUWl9Ga3B5ZWF5NklhNV82eWNJbENRWm5XTUt3aFhUVERwUHV0THdvb3RCRmV3T211Tkc2alp1blJJMDE1Ym0yd2JCOUlYLUxfTFRiV1lEbmJYZUJTQjBlZmpsdEFTdw?oc=5",
     "https://github.com/italianconcerto/roguelm",
-    "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp"
+    "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+    "https://news.google.com/rss/articles/CBMilwJBVV95cUxNU3cxMkRuWWtCYkJFb0lKTGo2Q2h5YVRQY1pUa1pxRGpqeUppMkx2c3BpU0dPcElrdWRMRGY2SjRKR0pCNDNpZGluUTFQTGNrNndzRC12c0Z5ajd1SjN3ZzhPVHhkd2EwTUFuVnE4Rzg3VzY0OUY2ODZ0aFdBWkFLeTFTVi04ZlVaYUJsc3pmekdSWjN6ZEtuVDFfMlVqeUtpV2NrWFAyV2E0TzJtMWpvRUVFVXI0ZUE2QVNydXYzMVgxOHlWLXhlUGJkQ1dja2VsSS1XcG5VWFV5MGlqODczWWw4ckRTZ055bzRlZ05icl9BZ3hyYlNOb1lZanpZOE9HSVlMX1dTVXVYQ0VZN1FSU01zZjdJOWfSAZwCQVVfeXFMTmRqVVBFSWRGWGxSc3dhenV4bGVubFZuaUdhZHNFWVJtX1FBTjc3LUY3UWtMeVVjT19BdlRLRjdpNmhSdi1fR1ByUjRIS0I5M2h4M25XY2FOX1FHYU9zb1NtYnNKQldQWURxY1RNNDVxQkJzQTQ4d2RvRHFQVUdhTlluWnpZb0FrMG52bEM2S1ZiWWUxQXNnQTNUWWRCbWwtZVljRmVndHVhd0lOR00xYUdIZnVHQTNiQXFuV1hnWFRoUGR6NTNuOFE4Qk9rQW5EU2ZVa2hjaEJvODY2b2tVWGNJMWF1Z0RYSHg2QUphbVluSnVjNGo2enlOcEdkaVh6a1VJbFFBbjc3TTA0YkJEQy15Y001cm5jSnk1bTE?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkpxV3BiUDFVLUtlQzZhOHVmc0RHQlZFOWEtclJXc0hndWQtdmlzdWF1eVRmeEg0cFd4Ry1xMW92TmQzUEg3TnRob19uQlFnSWRQTThOYlNqa1d3alBaSjFwYjdUVjFtWVJfYTdzSlhHVlpWeWhBRnc2MzlhRktFQXhIQlZKUGF0ajZ1RGxrV1ctYlo1WEM0TXRma3NEaURJTU1ObEpfR1NNeUxLbjBmMGM2OVpwNVhURHhtS21pZTdiZ0HSAcoBQVVfeXFMUDFnTlE1TGVLbklia1lERlJCNkhmM2l1VUFWZjdKbEZxY051S1dZOHVvalRZRHAxdjNuOVJuS3U5SGFnWFZKOFZRaW1OcXVaaTlLcTU5SkUwNGFYcUhoUFVPWkxNZkhEYmFDcmZIMC1ST3phYmdhbmtaaXc4NmNlemNFZU9lTUtVVGszYXgwWEJ2ZDQ1ZTZzQ1lmdFlVa0NCaHQ4R050enJSbWNIdkxBcWtreFFRZEZLSk82ekF5bzVGNlZ6eDcyWk4zdw?oc=5",
+    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxONHdVMExzVkYtV1daUUZvb0dWUUJPdG1POVFFbmtnVU4teDdHQzgzS0RndTFfVWxYbVNqcWFTakVENEFOdXZybUQySVdTVExQX2hETm1SY2RnSnpjTFBfclJyeGRnSklVX2ZkZ0dOeTV6MGt2U3V0Zm9ZUExVc2FpRWI1MHU1MzBhYXV5NncwTjBpOGNI?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWS1ST1ZrNDRfeHVOX1JaNEdCd0RiUTIyakpIaUdBV0R5cjdOSVMwNTE3UnR6Y0J1WkEwX2NNR0MxMElsM3N1cEE2VjdUNmlvNVhfVEJRV1NZS2NrZ0ctcmdvY0wtcjlmV285U0JiNGowYTZ3dGFTanZsR29pSDZya1BqZDNaY21QV012MWRaeVNwSklNNVdTOUxqMlF3YlJDX1pKZE1aNVRBQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSGZ5Ty1xenN3d25PazUzSEZsZTdsdFROM2VNLWhtbENpSkljeTBTMk5ZZUNSWndFUFNiWlAyYnZnbGF4aEJibHVVc2ZfZldtWjZ5cUU3TF80RmtrTkZDY3lLNDlBUUJ5ZGZZTG4zYVZRX3JzdUx5eWZEY2tobU5RTjBnTUdsTDBuTS10RlJXbGtVVjJjcEFadHJOVUszUUVPbEw4ajJNaFVsZHdnaWc?oc=5",
+    "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -3009,123 +3009,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "130",
-        "assurance",
-        "banks",
-        "before",
-        "billion",
-        "cash",
-        "has",
-        "lending",
-        "more",
-        "openai",
-        "pile",
-        "seek",
-        "yet"
-      ],
-      "n": "openai has a 130 billion cash pile yet banks seek assurance before lending more",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "apple",
-        "appleverse",
-        "glasses",
-        "leads",
-        "markets",
-        "meta",
-        "more",
-        "openai",
-        "race",
-        "raise",
-        "stakes",
-        "week"
-      ],
-      "n": "meta leads the ai glasses race as apple openai and markets raise the stakes and more this week in appleverse",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "anthropic",
-        "breakthrough",
-        "critics",
-        "itself",
-        "keep",
-        "next",
-        "say",
-        "trying"
-      ],
-      "n": "anthropic s critics say it s trying to keep the next ai breakthrough for itself",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "codex",
-        "decisions",
-        "miss",
-        "openai",
-        "research",
-        "researchers"
-      ],
-      "n": "openai researchers miss codex research decisions",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "521",
-        "anthony",
-        "backdoor",
-        "bitcoin",
-        "claims",
-        "dismisses",
-        "fears",
-        "openai",
-        "over",
-        "paper",
-        "scaramucci",
-        "security"
-      ],
-      "n": "anthony scaramucci dismisses bitcoin security fears over openai paper and p 521 backdoor claims",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "anthropic",
-        "birch",
-        "breakthrough",
-        "claim",
-        "follows",
-        "hypothesis",
-        "old",
-        "openai",
-        "riemann",
-        "swinnerton",
-        "year"
-      ],
-      "n": "openai follows anthropic s riemann hypothesis claim with breakthrough in 60 year old birch and swinnerton d",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-20T17:01:11.906932+00:00",
-      "k": [
-        "anthropic",
-        "community",
-        "declaude",
-        "research",
-        "restricts",
-        "revolts"
-      ],
-      "n": "declaude anthropic restricts ai research and the community revolts",
-      "p": []
-    },
     {
       "fecha": "2026-12-20T17:01:11.906932+00:00",
       "k": [
@@ -9435,7 +9318,117 @@
       ],
       "n": "how google builds a data center supply chain ai platform with adk and mcp",
       "p": []
+    },
+    {
+      "fecha": "2026-12-26T07:01:08.789312+00:00",
+      "k": [
+        "2027",
+        "anthropic",
+        "bet",
+        "billions",
+        "business",
+        "could",
+        "down",
+        "major",
+        "make",
+        "markets",
+        "opportunity",
+        "safety",
+        "slowing"
+      ],
+      "n": "us markets could slowing down ai make anthropic billions why its 2027 safety bet could be a major business opportunity",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-26T07:01:08.789312+00:00",
+      "k": [
+        "banned",
+        "controversial",
+        "glasses",
+        "meta",
+        "netherlands",
+        "they"
+      ],
+      "n": "meta ai glasses banned in the netherlands what are they and why are they controversial",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-26T07:01:08.789312+00:00",
+      "k": [
+        "2026",
+        "became",
+        "pace",
+        "quitting",
+        "thing",
+        "was",
+        "year"
+      ],
+      "n": "2026 was the year ai pace quitting became a thing",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-26T07:01:08.789312+00:00",
+      "k": [
+        "515",
+        "ada",
+        "agents",
+        "film",
+        "gpt",
+        "nvidia",
+        "openai",
+        "rally",
+        "rebuild",
+        "researchers"
+      ],
+      "n": "nvidia researchers rebuild openai s gpt ada rally film with 515 agents",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-26T07:01:08.789312+00:00",
+      "k": [
+        "2026",
+        "anthropic",
+        "deepmind",
+        "dubs",
+        "exit",
+        "openai",
+        "pace",
+        "quitting",
+        "researchers",
+        "safety",
+        "techcrunch",
+        "year"
+      ],
+      "n": "techcrunch dubs 2026 the year of ai pace quitting as 16 safety researchers exit openai anthropic and deepmind",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-26T07:01:08.789312+00:00",
+      "k": [
+        "anthropic",
+        "apollo",
+        "found",
+        "nuclear",
+        "old",
+        "photos",
+        "researcher",
+        "says",
+        "test"
+      ],
+      "n": "anthropic researcher says ai found a nuclear test in old apollo 8 photos",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-26T07:01:08.789312+00:00",
+      "k": [
+        "attractor",
+        "evil",
+        "llms",
+        "states"
+      ],
+      "n": "evil attractor states in llms",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-25T22:01:09.195469+00:00"
+  "ultima_pasada": "2026-12-26T07:01:08.789312+00:00"
 }
