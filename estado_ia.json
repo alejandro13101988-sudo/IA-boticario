@@ -1,17 +1,5 @@
 {
   "alertados": [
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQWp5TU03TEluUmxrYmlWOW4ySmNrZ3VhejZQVjlpWkFQSlliSENqV1N2blZfOWhpcTFZS0lxcEhyUE9XQzF1NDNKQzE1VjZtTUgwUkNGSWN1RWZ3NENBbEYwMmVQTHJCMjFCOUllallwVmw1MVpFeWhHYzZNNEhwT2xKeDBwNkJGb0ZaS2ZjeDRhUnZGR0I4MldMVWlDczNsbXNMdUI2cG9SUnoycTlVNDE3a3JYdy1vUGVFQw?oc=5",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYnU0ajBRQlZnSjdLRTRqWlBJTV8wdExyMExEdEdFMFMxR29QQ2oycV9Hcm90MGhBbjZkOENkUFAyZXRMejhfRkFySlc3TEJlWXhONlZmbm5JUVdIRERlbHVZT1NWcERfVWxhS21pbVJTOUhxOUVEaTlVWUVHOTVUNmZwOFV5bnpQOEYyZkF2bXJVdm5yOGZuanFydktNZmJ5U2FOWkw5eFhWdGxaQmxWd1BnNWFnMDVObV9kQWVZYm5kZzJYbzE3dGk2d1JLcnBEWG92N0t2b1RqSlJENDA2ZQ?oc=5",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWZ0Yk9pYVkwcEtkdmluR3E4NTZqWlE1Y0RoQ21fUWdxSnhaeHNMbFViNlozY1hJVjBsbDR3NFdXSGhRYXJOQUlHbmVxM0RyQ3dZd19UT2JTb2xTSDZ5ckFHNzRUZWJqZm9Bb1R2WnVYTVU1UFlQVk5KWjhGVDdSWEItblZ5LU03NmFka0RoUHBMYXM?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxORXRES0JhRDdicjl0WDA1WGxXN1RoaHRydTA4aGJ5MjA5U3JpNDZ2ckJ3WHdpakU3aWFkLUU2VlFCUEFSeXphaXoxSDFrUFU4b0N2b0o4d0FkN0g4Q2VhbDZEZkNWaDBnMUJtM2tZQ3N1OE9pa2huWjVHWVdfZVJEOU1sSDJUeU5INFBRcHJmdXdTQnozeFRXd0ZQNkJxeDVidkdTTk8zcHQ4TUlJblRjclNrOUhyLXJYSFdsZlpqRQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVjRKOVo2Vi02ajFkbGY3U0M5XzJRckhNQ1Y2OVlqYlhoeGd6cG1vQkRoVjJTNVBHcnpiZncyTkY1Z0ozMVFoMFJMMlJFWG44ekV3bTZOV0lIbWp1VDNVc21xOFFqSnQySEU2WDdmRm1pa2hCQUlhYXdhX2lkTm5CZDJIaE9odVF5cmdBTDRWcTVFaWZHeHVXSTFHLTBXRXNEdnNSWnd6eHZHOWRMUjV5WjBReXN1bk44OUFmTUo3T012RDExMzdPaWd4NWpQeEp5ME1VcEVfTVB4eVpQVWo5eGdWNVJydw?oc=5",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORFBmaTZwRmtfaVZVS2FwUS00Z3dpVGNsejhBSkUyempqVnQ2ZWhlbGxJMmRtX2lkZGV5Y0RLUlZLM2NSbW9LMFE0cm5PNUpJQXA2NTRqUzB1TlFLeFdFRnRuZ1VuVzhvX3hfaE5TTnQ5ZVRQVHlCSW5pcXRkRjhkd1dzSlJJVzFBOWtqblJrb195NG1zRzdHSm5aaXpveGpGR1NYWGRKSFVKcEdaMjZvZEg2VFVoNmVaTXhkeGJJOE45ZzlvalNYdmZfdTUwXzYwM09yOA?oc=5",
-    "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research",
-    "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
-    "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-    "https://www.xataka.com/empresas-y-economia/ambiciones-amazon-sus-chips-ia-ponen-rumbo-a-competir-nvidia",
-    "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
-    "https://www.crowdgpt.net/",
     "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic",
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVNicEhyaEFRTGRCTlRnM1dOci1qWDBhdk5XbzFrSTJ2SG0xR2Q3YVhzT2Zyek8tQmZYRmxhZFNVQWVndk9pXzFHUU9fWkZPeVlXWkJ3T0MzNjRHNThIbmx0VldGZXBjTVJoc05IM0ZaTklqOEFjcHZMb19aZkxiQzNpaFdoeUJUSEZ1OFVPMm5oS3VIak44X3VnaFNVQ2Ntbnh6ek1jSzR0RlhCeXZrYWxFNEJVcDlZTGE3c0tFZWpUdDliaGxlLUc5MDJVTjRyNVB4d2w5R3U2b2xjNlYyWjE1UQ?oc=5",
     "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
@@ -2999,7 +2987,19 @@
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0a1UyTDJrTDZNMnI1Slg1ZDJta1J1R2lmRDRUS3Fnb2NoeDNlTFEyTUFUTGJXYWlVWEFGX1gtcEpCX0FBQmtNS2xjSS1WR3V4bEJv?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSzd5ekEyekVSWmxuUXZpVW5FOWZHTFJPbjE0QkY0dnFBRkR1X2U3MEdlMlpjVXpFZjhoTHJjZnJaWlhxM2hQQTJsMlhLOVA5R3JFNG9DSmt0YUpNWGZ6V1phMm9wdzlxUElFYjV5ZU1KZUM2cVFld1hOakJ3cE5iWE9EeDBsZUFXTUtrdnlaOHlSNnRCQTNDVWNxZG96THJJQXVwR3ZrNzBsWUU?oc=5",
     "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-    "https://osaidefense.org/"
+    "https://osaidefense.org/",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTWZIMW9vTEF5U0lGUEJFY29XcjRWV2FyeDVSX0VXUFJLU1pCemw2ekpoVU5laDdudTQyZzRnWjg3eXE2WkRNU25lWXhZd1JWYXhWRFVFdmY4WlEweU9nOEhmNlZvbnV3aFh5Z01aRFlIR05Qc2tWeHhXLU5Fak9aMk1BSE9vYmtraDhkd1NBanlnbHZv?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXktZUgxVUg2aFBBMWV5SkdNdWM4VzZoQ3RiNzBBcVo1cXZIMmF5MlNkR01ya3A3NE9IYmtocVptcjdGR2xuaG00ZG9lR2JXMUdiRHhfbHVOYjQ3c0E0RzUzN201Mndud1hjbFFJcGtMY1dFMzNoMWR4S3RfYUFjUEZrMXVGdkMtcVdHa3l5Vk9BVmktWGNmdklNSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ya0cza1Q0SGZ3eXZJajVBM2FIbmduRVhONDZJaE1iTUxaUHJFeFgwVnJQYWtVZUp6VjNnM1ZyQnBJby13T0tKS3dmLUI1bFl1dFA5eXgwdUlZQkg3YXkzSS02YUwteS01SFBj?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVk96MWVwcTFMcmhZVG9LVEpvRFU1VmpNSllaMUVSV0h4R002d3BoZTE2dFA4MFZXOHIwZjVnS0xabko4eFRSbDV6OUpOQS1Za3pxLVdkYThDSWdIRTBVUHBOeGc5d0Z4ZFVIblRuUmtvVktDXzVpMlFPMWN6Smh1NEw2cmt5R3Zj?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzlaWU1NSWttOU83SEJDYUY0UzR4WE01ZHl4dGlZcklfS3FDTm5PNFJWWE4weTNQZy1pNmc5S0tkSkswSzZKNlRkNlFfa0dBY1FUazFiS3R6akpxQnRhcWdCSWRDOHRsUE1GMXJ1MThENDVGWnVMcG80WThydGRKSmdXTjBIb3ZrWERWcGdoZ3A3UW1sUVlCcDlwYnZaMHA3VUlqamt6ZUJ0TEUyMTljeHp4el9yUEE?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdnYtTFZkUUpPamo2ak1qTVBqR3Y0c2d0UUtXUTFIV0xhQkRmZlNFNmYtZEd1NXhZZ0lKYWFaaVA4ektEdTkxdldkaDdXOUk5cGxzVlg2czVTVnFqb3loMXBmQTZoYW9YUXRhTzlEZy12YmVReTZPSWVDVGVwY3dLeW8wNE9TTEY3UkdBbkotN0tPRi1KNDkzS0kxTDBEWFhrSWlsTmdUN3VhQ05rTTJ0UENUTVc4MDc2SU53WV9WWjUzQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV0dzWVdrOG1sU1dLRVFWTFFlRS13RlF3TnFPdU5FN3ZsY25LX3k4TjQzZlZWWUR0RUg4Z1ZweDNMUVpSTnBHSm9KVnpvbG5QREMxOHlLUE5UUlFYbFk0OWctVmppZVlnSnhHcmtvajFMNk85d1NPalFhNDV1c243RXVn?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FdjRQSjBUeUlPR3BZVW9JZGdhenZiUi15UHFHUy1VNUhUN3Y5YnNYY1RSV2ZnaTVmVDV1VHhVbzJfYkpMMmZReXZFRzBBdFpwYnR3?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY1FEdGh2NmxKOW10MzNGaXNkcl9XWlc4LW1KMDRTN0hWMGRDODcxMElMMWUyQ1k2VC1nMWJDbXJ0Xzd3bWdRYW5jQ1ZmMXVMWDFXeVhFX0tCQmhRbC1hMmdxZWU3Y3FpZTFzQ3Z6VWV3ZjJGYmdIVWd0VFp6U0pJT2Zoei0xdjJLWXRZa0o3TDA1UQ?oc=5",
+    "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing",
+    "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
+    "https://www.nippon.com/en/articles/-/58275"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -3009,170 +3009,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-21T07:01:29.852058+00:00",
-      "k": [
-        "apps",
-        "astrology",
-        "boost",
-        "dating",
-        "have",
-        "india",
-        "overtaken"
-      ],
-      "n": "in india astrology apps have overtaken dating apps with a boost from ai",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-21T07:01:29.852058+00:00",
-      "k": [
-        "anthropic",
-        "backlash",
-        "broken",
-        "developer",
-        "github",
-        "has",
-        "officially",
-        "record"
-      ],
-      "n": "anthropic s developer backlash has officially broken a github record",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-21T07:01:29.852058+00:00",
-      "k": [
-        "anthropic",
-        "cryptography",
-        "endgame",
-        "enforced",
-        "guardrails",
-        "law",
-        "verified"
-      ],
-      "n": "anthropic s endgame ai guardrails enforced by law verified by cryptography",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-21T07:01:29.852058+00:00",
-      "k": [
-        "anthropic",
-        "goodbye"
-      ],
-      "n": "goodbye anthropic",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-21T07:01:29.852058+00:00",
-      "k": [
-        "action",
-        "agent",
-        "architecture",
-        "decides",
-        "every",
-        "has",
-        "many",
-        "now",
-        "pay",
-        "price",
-        "you",
-        "your"
-      ],
-      "n": "every agent action has a price now your architecture decides how many you pay for",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-21T07:01:29.852058+00:00",
-      "k": [
-        "32gb",
-        "agents",
-        "brings",
-        "coding",
-        "end",
-        "glimmer",
-        "high",
-        "macbook",
-        "metas",
-        "muse",
-        "offline",
-        "pcs",
-        "pro",
-        "windows"
-      ],
-      "n": "metas muse glimmer 1 5 brings offline ai coding agents to a 32gb macbook pro and high end windows pcs",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-21T12:01:14.238423+00:00",
-      "k": [
-        "anthropic",
-        "block",
-        "future",
-        "outsiders",
-        "releases",
-        "some",
-        "use"
-      ],
-      "n": "anthropic to block outsiders use of some future releases",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-21T12:01:14.238423+00:00",
-      "k": [
-        "bsd",
-        "checks",
-        "claim",
-        "model",
-        "openai",
-        "proof",
-        "unreleased"
-      ],
-      "n": "openai unreleased model what the bsd proof claim checks",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-21T12:01:14.238423+00:00",
-      "k": [
-        "around",
-        "centers",
-        "data",
-        "hate",
-        "people",
-        "time"
-      ],
-      "n": "why people hate data centers this time around",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-21T12:01:14.238423+00:00",
-      "k": [
-        "deepseek",
-        "intellect",
-        "name",
-        "one",
-        "pro",
-        "ships"
-      ],
-      "n": "intellect 4 vs deepseek v4 1 pro one ships one is a name",
-      "p": [
-        "deepseek4"
-      ]
-    },
-    {
-      "fecha": "2026-12-21T12:01:14.238423+00:00",
-      "k": [
-        "35b",
-        "ahead",
-        "behind",
-        "max",
-        "mistral",
-        "qwen"
-      ],
-      "n": "mistral 5 vs qwen 4 2 behind max 13 ahead of 35b",
-      "p": [
-        "mistral5",
-        "qwen4"
-      ]
-    },
     {
       "fecha": "2026-12-21T12:01:14.238423+00:00",
       "k": [
@@ -9452,7 +9288,179 @@
       ],
       "n": "osai defense ai you control not ai that controls you",
       "p": []
+    },
+    {
+      "fecha": "2026-12-27T12:01:08.063588+00:00",
+      "k": [
+        "announces",
+        "birch",
+        "dyer",
+        "formula",
+        "full",
+        "openai",
+        "swinnerton"
+      ],
+      "n": "openai announces the full birch and swinnerton dyer formula",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-27T12:01:08.063588+00:00",
+      "k": [
+        "benchmarks",
+        "elon",
+        "gemini",
+        "googles",
+        "grok",
+        "musk",
+        "neon",
+        "outperforms",
+        "says",
+        "several"
+      ],
+      "n": "elon musk says grok 4 8 outperforms googles gemini neon on several benchmarks",
+      "p": [
+        "grok4"
+      ]
+    },
+    {
+      "fecha": "2026-12-27T12:01:08.063588+00:00",
+      "k": [
+        "after",
+        "anthropic",
+        "beams",
+        "center",
+        "collapse",
+        "construction",
+        "data",
+        "days",
+        "funding",
+        "stalls",
+        "steel"
+      ],
+      "n": "anthropic data center construction stalls for funding days after steel beams collapse",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-27T12:01:08.063588+00:00",
+      "k": [
+        "000",
+        "2027",
+        "anthropic",
+        "end",
+        "investment",
+        "more",
+        "nvidia",
+        "stock",
+        "will",
+        "worth",
+        "year"
+      ],
+      "n": "nvidia vs anthropic a 10 000 investment in this stock will be worth more by year end 2027",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-27T12:01:08.063588+00:00",
+      "k": [
+        "books",
+        "concerns",
+        "destruction",
+        "giants",
+        "millions",
+        "purchases",
+        "raise"
+      ],
+      "n": "ai giants purchases destruction of millions of books raise concerns",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-27T12:01:08.063588+00:00",
+      "k": [
+        "900",
+        "anthropic",
+        "bet",
+        "billion",
+        "economics",
+        "intelligence"
+      ],
+      "n": "anthropic the 900 billion bet on the economics of intelligence",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-27T12:01:08.063588+00:00",
+      "k": [
+        "11b",
+        "defense",
+        "dishes",
+        "drone",
+        "global",
+        "learn",
+        "openai",
+        "robots",
+        "valuation",
+        "voyager",
+        "washing",
+        "weekly",
+        "wowtale"
+      ],
+      "n": "wowtale global weekly 10 openai s voyager an 11b defense drone valuation and robots that learn by washing dishes",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-27T12:01:08.063588+00:00",
+      "k": [
+        "agents",
+        "any",
+        "around",
+        "bizarre",
+        "challenges",
+        "encouragement",
+        "narrative",
+        "openai",
+        "researcher",
+        "user",
+        "wedding",
+        "without"
+      ],
+      "n": "without any user encouragement openai researcher challenges the narrative around ai agents bizarre wedding",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-27T12:01:08.063588+00:00",
+      "k": [
+        "future",
+        "manufacturing",
+        "printing",
+        "vibe"
+      ],
+      "n": "vibe printing is the future of manufacturing",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-27T12:01:08.063588+00:00",
+      "k": [
+        "guy",
+        "now",
+        "official",
+        "widget"
+      ],
+      "n": "its official im a widget guy now",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-27T12:01:08.063588+00:00",
+      "k": [
+        "gyurareru",
+        "japan",
+        "job",
+        "losing",
+        "term",
+        "word",
+        "year",
+        "your"
+      ],
+      "n": "japan s word of the year is gyurareru a term for losing your job to ai",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-27T07:01:21.983471+00:00"
+  "ultima_pasada": "2026-12-27T12:01:08.063588+00:00"
 }
