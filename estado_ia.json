@@ -1,33 +1,5 @@
 {
   "alertados": [
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdU5BWC1fT3lmeDdtVkVjQmNYTFp2R0M4NWsyaS1KQThsRlNKT250X3VudHg3RWRTaHBmNHpqR3dSeTlxT3Jyb1FsR1BSUFk4bWw3VHdVcHlldnVLRXQ0ejBHYTQzUVF3YUIzT3lzM3pSM2F3Nks3M2ZucHdXbmk3TjR3aEkwR2ZkQlhnRFNnVlRReXpWN044dmdFdEc3dk55MVVPYjJ4OG00M3lfOEl5S0MyRXRWV1hSQXdpazV4ZjNiaTFNTzVrcTdYN181MjlPbGZ4eFdDdw?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb1B1cnBic2pyS1lvdjhXaFJEZUlJZXJHWTZvT1NxaWVXX2tnQWVIZm9HcTlaVmJVSWxTd05KUTNlQjhCc1M1dVM3RnB2RkpwZnBHd3N5TlFha0NnVXdBSjJjeUZJWGFwOEl4N0xsX0FTV05HelVuOGgwU1dWU014NHFlMkMzVy1UcE9ZMjlkbUg4QzRUVGdFS05Nc0NMWGhKdmpWaE1FdDBqZFkxZUw1b2Jtam9mU0ZHTFVQMQ?oc=5",
-    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-    "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
-    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUWN5cDNYcFdTVHBVbWN2aVgzbTFEOTZQN3FINlVjSDc4aTB3eElfU2JQUUxxbi1iRWJ4aEF0blV5aFdGNjlvMEMtUXU2ZFB4Z0RLVWEtdkpGRDdhUzBESkl2NEFTNW55aXFhbDItZGhZOGRvNzJKRVBsTURVRnlMWVZLd2t4NHRRd2t5NU9KQUR1c0hYQUJYN29kWHY3RUhvTVlJQzZJakJpdkUtREs4SVViVWtWdWNVUjlkOFdoNjhrZXVOTk9XQWpEM1BoREs1NjZCdnhjSnJ5eWNTSG9fa0FXMDZQak53NUNxN09SNWw0NS1jd1VN?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUHlLS3BMZi1nTjJncDdNU2NjYllKMzh1enUyOEVVVXZncFJfM09DMHJSaWZqcVJla18xVjRpb3NyZnJpYTJjM0RZVUxESjk3Yy16am1IWjZpdXRnY1dCM1lJRGZMNlJHYlc5UnppUUdyN3hzeUhVNkhhQ2NPb3pwaTBGZ2NQU3RBOWVxT2dOQWdzRl9iUW85RjJJQXpTWm1jVlFBY252enluQ211eU1PVUJOVHYtY25lYnA4X2xXdXBKZw?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVjY4bVBFcllRMGdPV1FVRm50TWd3bm1hTlliTUxhTkE1TDBwREZHMWFpSTQ5NXBSRGZMSnh5eDdSU284WnBma2NLZ3FmdEhxNHEtdXdGT2FqbjlRZk1NOUJfT0FOVFJnME45LVBXYU5UOG1RN0FpaGJvVVlHa1QzblhfNHFHaElIam11WFRmQ1luSG5EaGRZRGJ1VQ?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV2xoWUJfVXVSVGV3c19UdWJqQzFMSEJod3lQVjQ3enk0WFVoRXVTSWxDYzVOZmFwc3RseDl6dkJiaUxkLS1EQ25HTW80R2pMalJYdGgwOFR6d3pjbVJxMUx0SVhlT3lXWEVzcjVXZ1RXOHFnREQ3aVRYSW1ObkpycFdaYnVDVVdxYnRFeWZrZlF4UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHR6QmozeC04NGt3dWNsb2hVeUdHdUtpckdrQmFlNVJmc21IOU1vR1lLcU5mVmpXOXVHVGZKbS1VYnJERmNUQzg1S3h3R1Q5V1dQN05kNHE4Y044ZHpwWDhaS2NsMkFYS1BZU1RraWtCZGIxSUJJZ0tBamk3ZWZuOThBazRHdll2S2NXbmxXYXBpVDI5VGFrVHc2T0RHVWtFWDlTQw?oc=5",
-    "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
-    "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race",
-    "https://news.google.com/rss/articles/CBMiogJBVV95cUxPMGVmcWVsOXptQURGOGhuTXdXRFJTOE90SDFWT3NONnJDQzhoWlpmQXh2UWtKS1Y1WElWNGhtZ1lhRkYzVnB4VUwyazFRZ2VrVXJIaEVoUE12ZENOR19TaGJ2RE55TUVqcXFuWUpQMlhiVjZQOHd3LXlfYVhtUTRKZ1ZkeTN3TVctelhNMlVqR3UzblhmSkxTSDliNTUwcjNMVGxMcGVtWnBjNUhEUkVTb1hkX3F4WGt5ZGJVZjFVQlNUWlIwbDBaaE1SV0RqcUVIOEYtcGs1WEpJWTYwV0ttZnpqUk1jWGJKb00xMHdPMHIyTXBsa1pKeHpSREhBWW9Lb3hsRXR6Rm1PT3lib0xuanNvOWl5a2FxWVRnRjBXX3ZqZ9IBogJBVV95cUxOQ0dMbFdNd0xZWjZtT2dlSkNGVXA4U19VZGZBdVJ3X2FIX0VPcG01TEdOdl8xRUFIU0FmUVBKdnd4My1fQkdyVS12bG5ON2pCWGF6eUxIZXJYNU9oQm1ORENCVHVTM0w3V1RfVHhkTW9Tb3lYNUpOSV9qTWprTDZTOWtmc3l3bEllMnBRaWpaWE0yRDRPaXA0VGF3QTJzZVZoSmNjc0xpSWZyYkRhdkVkYjJkR29QOTNNUm8yRkNaNUFOa0RmdzFOdFVyOFBjR0lybEowNlVPaVFxT2V5Qi1sZU9SdzVKTkhDVUx1V3lCdHNPUHU3ZmNGR0tnT2dMSnllcXRqVU5NS1JQX2RhMnFSMHIxUUd5cndiWVp1b2NlWDc5UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbF9oTnh2Q1hBVjZyQ1d4Y3UtWlVjRzJKTFBfaTAxUGdzaWdzeTZROGVkRlVwMWw5M2YxZFVxeEtGWnZ6ZlpubG1ULVdjRXFXV3ZWSExkMF9oOTdpTmFFc25uamR2TDZBZEpSSU5Sc1NpNk16Q1FOYUthNEppRlFLcVVsSUdGamlUMlFtTjdMUms0WDJDb0tIS0FONVZpZzlUMTFxV0kycG9uck0?oc=5",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMXdlVFphMVVkalRnRElvdDR3ZUV0TGhZa0hHZWJvWTRtZG5kYW5ib1YxZHQzMk50bmR2WjZlNlFreDdsdXliWUN1ZnBaRG9SQWVtY0k3b2o3UlhxTS1iSHRneXJFSHJIY09jUVdOOUY2YUZ3am0xdkpGVGMwMVBJMTNwc1BfaGlIdm1NckMtSnNDMFhtU3NmQjhoVUNkYnVhRWNMNmwtelg0a190T3dMVklBWkozNlNXTE43VXdadEkxRU9QVmRaUHZR?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jZ3ZZeDdOWEV2ZVJhTTVVelFLYVlrYnVyRm9QZnhFcklxa2ZLSmh5Y05RVXBKVjRQcDVoamNMaG0yM2QwQXZJdFMxeUlxVlJxUmJyX1F2M2EtcURvVTV5WWhfbG55ZkE0ekFCQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ONmYxMUxCanRrU2pFV2I1OWpsT000ckJ5TU4yTW5xQTVIWmI0UkNpM2w3eEY1TnNOeHVoVVFRUWlIbTVBMkVfRWplM0Q3WGtjNHBSYTVqbFZobk5CTWVhOGNRVm1rX0FxaFBBZ0ZuaGt6aHZzUWc?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2xoSGRYdEMzWUtaLXNkV0JRVEp4SS1aUVpfQXhJRU1DUVBwRVVVSEs5cS12b2Q5Q1REVXd0UG5aMFBydnMtVURNLVhzcjRLbFBxU0ZJU3l4TnRLQjlWczFhclV5dGlCSEdRdW1CMS1lM2lfaHN1Ym1RVk1uMmFyTHRKQmZaTGZadWdEenFIdzNDajJwelHSAZsBQVVfeXFMTVUwWXBSdHFsOGNyQzNHVkRmT2E0RDVxcXZhbDAtX0d1Unh4N3BiS2xCX1ZPNXd0d1FUS1ZjWHlVQVRCV0J5djQ0aDFuOURnWEs1QTA0Ti1paVBuT1dmbVk3TjhQYWtXeEhmR0RnREgtRkwtY2xQVkVteVR4c3huX2xmdTlYMmduVUc4TjNTMWVEcnNuaVlMcS1JaXc?oc=5",
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU05JRVlOUllWTVR4RHlvZXR0UEliOWdjWWVYUlRKR1hfWXdhMXRSLTB1ZHpQT3QwbUNkUWdiMUI2bGpLT1NiTENVaEhlS3JpRnJaT2pjYzU3ZmVlQXVVUG1CWUI5eEVIdm5HTWQyNGMxQzNOT3VYMHZhZDlkYzZhYkpVQ3V5T1hqS0s5RkNWWWtQQzBoT21aTkI2VkxaMHNaSWJnb0NwOFRVODlJQzJtMWNYYy13SE1KN2dKWUxCUHZ0cjlfeDJR?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYko0dThaeUw3T1JUNjduanNZQ3EzRGNIWUNtb0tndWxyQmM1eWZRa2hWZ1RuWnM3OVM0a0c4RlFaT0ZMSXpPSDlGLTI0eVRRM3NTQVNEcl9jX1NleGJpUEpnUl9ucXZwWHd1RzRJY0VFbk1uVFZvTnhCRVFKMUlINURiZ0o1b29YdmNSUGdzcmpEYUxtLVNQbTZXWQ?oc=5",
-    "https://www.aboutamazon.com/amazon-ergo",
-    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNLTJ0Sk5CTTRnc1NZdkpneDRnRG16Tjd3RjA2MEhDME4zbFZ5Mnl3WGp4T3dwVWFKZGpXSnhFRzRZaGFtb2pJalotYUlrSm9fN29UVDZ6dlN6dnpnZ3BPUUJ0eWFlTHdhajZFUEdJYXZ5bV9PQmRyeVhMc19HVExhMllLaXFic2h1bm1RaEdud2Y4WTZuWkFCbEJpRHlubVZmYURkbzJ6MUlvbV9JdmpoM0ZpYVdEUHJ6ZUt5WlZ3bkV4Rmt1ZDZGcmhiSlFKZkU3eFhkLVdEaFJsdFp5WEViUXBFczNhdUpPTXFtNA?oc=5",
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbDZVRXZnaXRENDZPZ3B6M1hRLV9PbXYyZkJoQmhpYW1remwwTVBmOWIyaVJKWV9ETEE1LXNhOWdnXzdaZDhSTUlDM1NPMm5Qb1BMTkFpeDZscWc1ekhJRklqNXZYTUVTNEFmQU52a3k5bWFBU2QyQmpWMkRrQUQ3NnVhZ2RBOTI3ZUtZMmFnQ3p0Y1dJdWx2QVdGTWo1dGJnUmg2VndqdDFGYnFXSUl6bXdCT0gxWU1ZN2Z4YmhVUC1WMXcwZHdIZ3pfWmFoTjJxOTRkVTZYZkRyS2VX?oc=5",
-    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
-    "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRVpBVVhhTFlQM1BPbjN3VEVGM0tQSlJ0OWNRZnBiR3lkRm5sUmg5OXJraU5xM1ZzM3hFTUF2eUgzVk95R0dacEJXTS04LVMwa1FPcjREOGNyRHNVOVV5SVBOUkRKcXJ6SXFLVE42bEJON2RzV0VTSkktNDBRV3JHZjE2N0w3RXhmcVBtTnl2aHpQNm5Dak9wYnBSdTFmM0d0YU81STFfcWQ0bkQ1ek5STm91bFJHN3FfZFdzQkJGTnZZSTRHMGVnZXptRktYWDVaSWNR?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeE1kVWdUSEVnRjJXOGFvbkVJaWZRTU1sV2tVczJKdU1Sb1lHajdYVy1RVHB4ZTNpRlNGblZXQXlRWFNTRjV0UEI3dmtrdldCTzNzOVVEcEhBSTB4d1RScXNzcmtCbXJ2U1hoNWcybGZaUnItelVoNmRmSWhmRG80X2xtZ0toajhOSTB4MnRoams5cXQ1MjNfTk5rNGM?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaExMcnUzOXdYR1FkM2dhMjZEcnNJVnM4NlFFaHJEc25iajFCUm8yQ0Z6LUFORzRKSHhwR2p6YkJLV1V3ODBManE1MS0tcnV3WjNSOHJVcXZVOUxCX0thcHl4eEIyM2xNS3htYTlNdjQyQ0Y1MU1GeUNYTHpJV3h3OUZCeV9pbjdTMG5DZHRiTDJ2d0R5cVFDczR2aWlqblg3YUVKUktJeUZIVjdMaWh6REhZVDhpZDJJRlRZMlczWkZEUEFXcUE?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzZ6Vk9DVkl5Q3ZORkVMYXdpRjQ5LVdJT2wyaEYzanhpdDRpSDhwTmZJbzRKWnducjZfYUxieVo2cVZxZTNaeDRKanB1bmtQeW9LSVJOSVd0aUVoVU92Zk1hMGZaQkJPQXI2OTN0VUVJOXpSWGw5al9KdVdKcHNucHc5Snh2RDhFbGd1cE5iVzZzN0JEempyR3FCZG0ydk00ZmxCQWt0aHlGcVYzYmRTZQ?oc=5",
     "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTDdreWVmMzFVaDNpV1JlVmZPVlN6MmxieFV0cmNMeTZrcUxsTE5KemdRS1owUVktWmNUQXZTRVc5QjBBNS0tcFpIRDFXbEdiOWFmdHViOXZ1MVNFU2I3N05IQ0ZRMlgyVmZOUXNvSlBBQW5BYTNtZlZLX1U1LVVPM1pTOEJTQnVxeVZEUFB1VHp4emRuMkozbTM4V2FGWmo3MXd5bmxrZmYxaFFocFI0Z2d3?oc=5",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOV8zYjRkUmgzWHR6bjV6NHA3dVRMV1pPNjFZWW0ybWczc0d5dUUtVklSLU51cTgzcDZSM0NidUw2OTZnVFd6NEF2WVNUWUduLVlDaXRBdzJtUGgzMlN4ZWw4cUJjOHlCN1V3eUh1S3lUMGl5VmRacWRROENKbk1mTEdrOFlRNDJUa3l4UGZQUEplYkd2MU1nZ1EzOWo?oc=5",
@@ -2999,7 +2971,35 @@
     "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai",
     "https://www.wired.com/story/the-worst-hacks-of-2026",
-    "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio"
+    "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQVpoM25iRG1VZTRpQUJQNG9PVzZ4UHZoTF9vdDZPWG5vTE5PcUJBX0NOaXlqZFV5V3ZuSk1VVmJ3a1AxclMxQjVjcVAxcmtVR3R5MjNHNmVMd2gtVW9BMEZGY3NJSDMtcnB6UE9abE9hZXFYTnFMUFUwODJXczRyOURESUtsRFJBdHZycVpJb2V2TVMtVVRlVlRTOXRRZ0pMYXZ3bjJLRkZ5UTBpeXFv?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYjNreExocDc1eUtwN0tITDZZVUkxc2cweW1ScTJ4Y2E2X2xDRVVIU0pvcThCX2QyMHdjVkJMR0FaY2w2WXBjdktVZmhlNi05dU9OZ21Yd3BKU2dGX29vNEQ5QzlHa0tCbDRfQlQwZGpjR3NDVjhDMnNUcFJHeW5UY1U1LWUzYzl2RnoxTUJpUkhIZjB4MFZ0UFR2XzU?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUEFfeHlrWEJZbFprSTh4WVM0UG5haEpoUExhZllseGdlTV9SdEROMDd3WXlXRlRvaFhXZWRYU3ZxeFlXZEZPZ2s1UnFvZk0xajdCLUxiOTZadUtkS05zNDYwNzVvNW4tU1hyZTZtM2xqZmZjTVJfeDhrXzJ6ZG9JQlRMLUV1ZGdSTHRTQkxzejRNczdmbFJr?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQUtiM3NHVXNNcnFKNjRTdE10VmYtMzVyRWZpbF9KMmoxSGpkZ2dxdjRBOVRTZ05qMlVIWjJneWlWb0lEN2c5SFBPX2xmdnRsb0xXZHl4VktiampPMFNDWnZjNC0zQm5MRnZhTFVEQjdGczMxTDdXcFFPSlBZUVFmNWljWTllMzVpUWVuMFdWX1BjQUU?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0IzMTlUYmFKTFFGUkc0ck5OUExMZ0Q1M3pVLXpUOVNMTHhMemNQeFBEenhkWjhsY3JuVDR1U3Vpa1BFZGVfVngxZmlYVF9XRzZ0eHIzTm44MlBJYjBxQVZpdzI1eDh4Wk05NWFyNmpTR1NZcllLOXNOSGVxZ0pMdzNvUGs?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVTFQUHJWajdsTjlwVlc5ZmotSHBEUkxuemNwOTNZdzJ3ZnRxOFFRNXFzbXJsU3hRcjRFWFZWV2dneGRhWXUwSEI5ejNIMEUyaHF3d0plbWtlWTFOUUVRM1FsYWtNRzN3Rm8yeDVicm0tWGZDcVF4THBFRHNQclFXdDFRVThHWS1EaG5SQi0xLThZeGVLTnBvTE5oZTdqSkh2TWN6OWRUSkw5aGQ4a3UxMWNnWEcxUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdDVKNzJBNkNtUEQxWndVRVNURmVpbjVuaHVfX0dicmNETEFCektnS3pndW5UN0FoOHYtX3lWTWwyVl9OVlFhdkEyY2VjclNyTEVWX19wa0FyVk03RUxpZkRKX3lqMERVLU9CbkN5dXlRZTY0NDEyVGM0SmtMTkhHa182Qms1ZzQwOUlxWUZWMFdiOUd6VG9TM1ktRnRrb1BQVDNaQ1dn?oc=5",
+    "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc2NSM3RBSGl1RFVPb1hPVWRoRFZuamxhUDJiMnJJYkJ1MnRpM2txbnRDdW1QTXlHeDczVWNZMm00UGV3LXpjcHgydGxzYnF0elBKX2loc3dNQ2t4WGpuNUw0Y0JubDhxQzZ0NTFrX1psX21WbEhWZy1tZ1phWmtOZTRobFZVUDE1SHBHekl0ZGhKNldIN3FvT1M5ZzRQMlNiTENoXzR4TUtzcHNHV3FKY3hn?oc=5",
+    "https://kantiai.com/",
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+    "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+    "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMGpxWTNqY0VROXhOc0o3R2N6bHBIcXJSX2JQVTZBems0MW55VmRLbEtZTnQxNGN3RGllOHBPYVR4Sjd2TmNoYjNabExCeDJhQi02aTB5N1J2RkhwMnhpNkF2eVBmc0M2Q3RDcjY1cnZFdHRtTkJ5NlliNEgzY2RiWmxIMy1NZjVFVXF6TXFfdTVPaEFiS0hfbkppWVJHMWwz?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1BKYVRTQlhLSkg4ZEZaTHc2WVJ2YTlnYnQ3UjZOVUpnYVg0VGJlMmcxN3dIbXgxS0JZZDR6MzgzcVdvcEZHeHBwcVVtV3V0T0VNSXMtZHRxYmJnUktGOGs3emZ6ZlVQdUotdDRwVTF2clFLeU42VE5qNFBmMm5CeE01SURzNjRoTGp4Q1liM0hhNENzRnJOZmRfaGtyQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFlta1FLcXB0OE5LdVpNeTNucnpPRGZydTIzR2ZjamdjQWVaVjJaZlJ4WkRDMDFnN1BXd3k1SWFNYlpqU3lqcnBKcFFsX3VmcVNySHZSUkNXQnhvN3NXSEJ0ckxNSGNUUVhqeU8zZDZWR21uUmNkRDdYZTNOelNlckVpRkhsRDRPNDE4NVVlcHFwVjQ1VnVrbHd4MjBvNXEyNTVfNGowWQ?oc=5",
+    "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "https://github.com/simeronAI/marlin",
+    "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+    "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
+    "https://news.ycombinator.com/item?id=51104172",
+    "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
+    "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -3009,266 +3009,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "astra",
-        "chatgpt",
-        "financial",
-        "gets",
-        "gpt",
-        "services",
-        "smarter"
-      ],
-      "n": "the new chatgpt for financial services gets smarter with gpt 6 3 astra",
-      "p": [
-        "gpt6"
-      ]
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "anthropic",
-        "biological",
-        "despite",
-        "opus",
-        "protos",
-        "releases",
-        "risk",
-        "warning",
-        "weapons"
-      ],
-      "n": "anthropic releases opus 5 6 despite biological weapons risk warning protos",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "announces",
-        "gemini",
-        "google",
-        "update"
-      ],
-      "n": "google announces new update in gemini",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "anthropics",
-        "bad",
-        "good",
-        "news",
-        "open",
-        "patch",
-        "report",
-        "source",
-        "theres"
-      ],
-      "n": "theres good news and bad news in anthropics new open source patch report",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "all",
-        "anthropic",
-        "before",
-        "billion",
-        "buy",
-        "high",
-        "hits",
-        "hours",
-        "index",
-        "sinks",
-        "street",
-        "time",
-        "wall"
-      ],
-      "n": "anthropic hits all time high as wall street sinks hours before 18 7 billion index buy",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "anthropic",
-        "apologyto",
-        "heartfelt",
-        "issues",
-        "model",
-        "own"
-      ],
-      "n": "anthropic issues heartfelt apologyto its own ai model",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "china",
-        "congress",
-        "harder",
-        "his",
-        "just",
-        "keep",
-        "lot",
-        "made",
-        "trade",
-        "truce",
-        "trump"
-      ],
-      "n": "congress just made it a lot harder for trump to keep his trade truce with china",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "anthropic",
-        "bitcoin",
-        "claude",
-        "posts",
-        "proofing",
-        "quantum",
-        "research",
-        "zcash"
-      ],
-      "n": "anthropic posts claude s research on quantum proofing bitcoin and zcash",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "after",
-        "anthropic",
-        "bitcoin",
-        "quantum",
-        "rallies",
-        "research",
-        "threat"
-      ],
-      "n": "bitcoin rallies after anthropic research on quantum threat",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "agents",
-        "anthropic",
-        "half",
-        "handle",
-        "now",
-        "research",
-        "roughly",
-        "says",
-        "work"
-      ],
-      "n": "anthropic says ai agents now handle roughly half of its ai research work",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "agents",
-        "anthropics",
-        "controls",
-        "detect",
-        "finds",
-        "insufficient",
-        "internal",
-        "rogue",
-        "study"
-      ],
-      "n": "anthropics internal controls insufficient to detect rogue ai agents study finds",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "accurately",
-        "knowledge",
-        "less",
-        "making",
-        "more",
-        "represent",
-        "space",
-        "using"
-      ],
-      "n": "making ai represent knowledge more accurately using less space",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "999",
-        "does",
-        "errands",
-        "friends",
-        "month",
-        "now",
-        "pendant",
-        "whopping"
-      ],
-      "n": "friends ai pendant now does errands for a whopping 999 a month",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "climate",
-        "known",
-        "previously",
-        "than",
-        "worse"
-      ],
-      "n": "ai is worse for the climate than previously known",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "about",
-        "agents",
-        "asking",
-        "consciousness",
-        "questions",
-        "their"
-      ],
-      "n": "ai agents are asking questions about their consciousness",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "anthropic",
-        "crypto",
-        "notes"
-      ],
-      "n": "anthropic s crypto notes",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "back",
-        "frontier",
-        "gemini",
-        "google",
-        "got"
-      ],
-      "n": "google got gemini back to the frontier",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T22:01:06.304333+00:00",
-      "k": [
-        "challenge",
-        "mathematicians",
-        "openai",
-        "receipts",
-        "show"
-      ],
-      "n": "mathematicians challenge openai to show its receipts",
-      "p": []
-    },
     {
       "fecha": "2026-12-22T22:01:06.304333+00:00",
       "k": [
@@ -9459,7 +9199,280 @@
       ],
       "n": "claude analizo el ordenador de miles de usuarios sin avisar ahora anthropic ha explicado por que",
       "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "254kb",
+        "cpu",
+        "kanti",
+        "model",
+        "neural",
+        "only",
+        "open",
+        "show",
+        "source",
+        "tts"
+      ],
+      "n": "show hn kanti tts 254kb cpu only open source neural tts model",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "attacker",
+        "carbon",
+        "code",
+        "copied",
+        "gemini",
+        "google",
+        "hydrogen",
+        "says"
+      ],
+      "n": "google says attacker copied gemini 4 hydrogen and carbon code",
+      "p": [
+        "gemini4"
+      ]
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "2023",
+        "bets",
+        "biggest",
+        "labs",
+        "nvidias",
+        "robots",
+        "since",
+        "startup"
+      ],
+      "n": "nvidias biggest startup bets since 2023 from ai labs to robots",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "2027",
+        "build",
+        "cheaper",
+        "get",
+        "pricier",
+        "use",
+        "will"
+      ],
+      "n": "ai will get cheaper to use and pricier to build in 2027",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "110",
+        "amazon",
+        "anthropic",
+        "billion",
+        "could",
+        "lose",
+        "stake"
+      ],
+      "n": "amazon s anthropic stake could lose 110 billion",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "almost",
+        "amd",
+        "billion",
+        "could",
+        "nothing",
+        "openai",
+        "own"
+      ],
+      "n": "openai could own 77 billion of amd for almost nothing",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "000",
+        "anthropic",
+        "could",
+        "help",
+        "investing",
+        "make",
+        "millionaire",
+        "you"
+      ],
+      "n": "could investing 5 000 in anthropic help make you a millionaire",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "big",
+        "congress",
+        "guide",
+        "plans",
+        "tech"
+      ],
+      "n": "a guide to congress big plans for big tech",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "building",
+        "language",
+        "models",
+        "scratch",
+        "video"
+      ],
+      "n": "building language models from scratch video",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "115t",
+        "12b",
+        "24b",
+        "beating",
+        "gemma",
+        "marlin",
+        "mistral",
+        "model"
+      ],
+      "n": "marlin 4b 2 6 gb model beating mistral 24b and gemma 12b at 115t s",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "claude",
+        "evidence",
+        "fingerprinting",
+        "glistening",
+        "inside",
+        "more",
+        "summit"
+      ],
+      "n": "what is glistening summit evidence of more fingerprinting inside claude",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "anthropic",
+        "empresas",
+        "esta",
+        "facebook",
+        "odiadas",
+        "paso",
+        "pasos",
+        "querida",
+        "red",
+        "ser",
+        "siguiendo",
+        "social"
+      ],
+      "n": "facebook paso de ser la red social mas querida a una de las empresas mas odiadas anthropic esta siguiendo sus pasos",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "ask",
+        "bloom",
+        "cheap",
+        "cracked",
+        "freemium",
+        "jailbreaking",
+        "llms",
+        "services",
+        "will"
+      ],
+      "n": "ask hn with cheap cracked llms will jailbreaking freemium services bloom",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "claude",
+        "feel",
+        "lawyer",
+        "like",
+        "need",
+        "present",
+        "starting",
+        "talking",
+        "when"
+      ],
+      "n": "i m starting to feel like i need a lawyer present when talking to claude",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "been",
+        "data",
+        "has",
+        "months",
+        "personal",
+        "playstation",
+        "training",
+        "your"
+      ],
+      "n": "playstation has been training ai on your personal data for months",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "boton",
+        "datos",
+        "decir",
+        "entrenar",
+        "incluye",
+        "letra",
+        "pequena",
+        "permite",
+        "playstation",
+        "tus"
+      ],
+      "n": "la nueva letra pequena de playstation permite entrenar ia con tus datos y no incluye un boton para decir que no",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "claudes",
+        "logical",
+        "office",
+        "slopification",
+        "step",
+        "suite",
+        "toward",
+        "workplace"
+      ],
+      "n": "claudes office suite is a logical step toward workplace slopification",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T17:01:14.655790+00:00",
+      "k": [
+        "apps",
+        "chatgpt",
+        "crear",
+        "desde",
+        "iphone",
+        "movil",
+        "permite",
+        "probar",
+        "propio"
+      ],
+      "n": "chatgpt ya permite crear y probar apps de iphone desde el propio movil",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-29T12:01:16.457494+00:00"
+  "ultima_pasada": "2026-12-29T17:01:14.655790+00:00"
 }
