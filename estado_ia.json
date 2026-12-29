@@ -1,24 +1,5 @@
 {
   "alertados": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PWi1iSjEzRlNESGxHaDJ5MmtpYVd1V1JBQjhqUmZwNDF1dzNWM1ViaHVLdW1weUNXZ2lRamMyeHYtU0pFV29iUzJHQ21KTTJCc0F1MkQyU0lMSENWN3pwT1FkdHE1bE9oR3JXWlZDeE51cWdqanFJRXhn?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zbFg1R2tWTmlUZ2tSZUM5YmtMQ3FESHY3ZkZWVGR2akhxa0ZXUUtxNHpVaV9XbjB6ZWdnZDBBZnVfSDJ3Y1Q0UFFfUjV3UU9sRmJvV1BJY0RtM1MwcHF1RXdFRGVDOC1xRHJTMXJTRFl0Wmlyclhr0gF8QVVfeXFMT2Z6MHpjVzVfYUl4dzVEVGJ6YzZJR09HRWNIb0ZyUlRsUlQzWV9vVE96VFVKcUJtVzVfX2JlOFdQMHdtS1FnNjlrS2RONnE2aVp2UGZrN2xPT2JmY1pHbUpOWVR4UFZCVDN6WlJmT2lQdjJESW1hcWNsVVNaTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOc2xfQnJQNGYySnpXSjNuQTBWZ2ZfNjBPVHcyX3VDN1cyaGpZb291STV1RHROZmJDTjlyRDRmOWVxLVZiYWNNY0VtMldvMjd3dnJnN0dFVks2Xy1IN19iVXU2SVRyQ0Y5cU8zTERVdjBLYlJia0ctRmtPckY2U0FfZ0RwQUhtS2czcFdDMkNXMUdmTXBieEhnY1BYSEVvQlJqLUVVMk9nN2VnWmdEcjVMZWpsUnNoSHJSaDBFdk1SVk1PSHBoRjA0T3c0UUtYMkZDRURqNFB2c0RKdTJRZzcxc2ljbjdWYTY4SG9PR2ZQOUJ3Zlgz0gGPAkFVX3lxTE9wdEktZFV1alAxS2ZxLVJCZHpVWmsyd09ObkREOVRRb1NDd2EyQWZkR195UHRGRm83a3dWVWpvQkdwTnVfV0FEeHZsYVhhdWI5dUxaVGJRNzZLM2VrcFVFUGhnc2ZxNEw1VWFpaWZkVnFxUXJLM0l2MHVNbHdReGpqTko4T0FaZGJvaFFVeUNWb1FyZHZTRmVDd0xKdExXOURDYzk3OVVvYmlHMmxWNEpFdy1nZXFpbjFCRURsUncwMldMZ0hmQVJCTEZ3cFJPelk3bnpWYjdDX1pndFhwQV9rRmpabWx4dzY3VVBGcTVIdnhLejdrWlJHYlhMOTZkNUVvbjFVSWl5U0hvR2duYzQ?oc=5",
-    "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-    "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSm0tb3ZkODlKY2ViX0F5Zm11OGN6N19ZS0J0cU0yMDZRZUNMTEtuQThUZTExS25fVkJzYWplclZZbFV2SkZFOFZMX25ST3p3ai1KWDBnMWM2emlkdkRiWTJsYi14TkQ4bm1mTDVJakZ3T2xzRnVIMDJ4Z1JOaDV4MA?oc=5",
-    "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLW80STJvQjRQNW1XWDVweE02NXBVV3ZSeUdKUUlOTGotbldpeHA1dzdid0ROUkVsQUM0d09XODR0dTRQdkpVME1WSjdqa0ZaZThobnM5ME9vcG5iOWszRW9zcFZhdTBQVVdfQUVBaEIxM3QwRExxZ2twbktaOXA5Zi1XRkFUb1AtQjZiMUZyTEpNR0dkWVV0bUZvOFpMcjJiOE9zUHd5WWhhQ0R5SzBHVWRR?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQVlxbmxldWdDVFlSRTM3S0pCbjh0M3dZdXhXTlBHcmc5dzNjLXppSzlXYy1lRnNfWGdBSzVBczFCVmJyQVBJdlZpSkczVUVEdWUtUm5oMFQtYlg0SFpwak1mREhNRlBfQkdZM3VFanN2NUFVSm1OWjdaZXpnOHNGdFpOSQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcFBrWVVqQU9Wc1M3TXgydi1tanZ0dndyRXJzQUUtLWtyUHdMQUdMeTZMM3Vaa21VNnMtd3pSQU9IUnBybWpLQ2ROekphQWt1M3NkT3R6S09ISlZzUWhVSUtuSnEyYnk5Vk80dHNVWUVZeUZLRmZuQkpuUjlfcllfcnUyQWt2aVZPM08wdjFPT2tocmpuOXRtemVDZVM2d1huOHdpVmlfWlllbEpBSlRVdmljaUJHUGpZeEtuS0p2TlA?oc=5",
-    "https://www.xataka.com/empresas-y-economia/character-ai-esta-quiebra-se-le-ha-ocurrido-genial-idea-subastar-conversaciones-privadas-21-millones-usuarios",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMmdIRDNfYW40U3MtWHVKUUxMajc2bnkwdnRkTnpHQjRvLTVJdW0tR3NYVm92WTNYUThJMUcxWDZCT29mV1JFMDBvc0NILUJxSTlhWmphVmJyeE9kUGwyZTlwTThKMWNuRGNTRmsxWXNjZlpKeUNnWG10bURENzYzVQ?oc=5",
-    "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai",
-    "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
-    "https://www.genbeta.com/actualidad/rachel-anne-estadounidense-viviendo-espana-teneis-mucha-suerte-tener-algo-asi-cada-pueblo",
-    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQN0tQOE8tUDFrNk9YM0p2Vl9hOWhaOFR4Zkx5Qm9jT0JfTk1feTBJa2NjTGlJQnlrc2ZiLWZqNHBmMF9IVlN5UlNkZ2Vibmx2WEpkNUlXLXM1dGFuY0plN3AzTXJQUU15cWhxQWtzbTdJUTVlYzFVYkxrcTNjWVNvYWFib3luWGFSdWN4WVlzNjdJd3NLdGw2TGhSUXRWVmtmYnZ0ZVZiSFdOdmxwdjZLdHNNd210QlRMamhET0FyaEJzeVlqZzRaTjFkTHdRWGNjSEZhbDZFS255REE3ZWR0N3N2SQ?oc=5",
-    "https://www.wired.com/story/youtube-year-end-recaps-generative-ai",
-    "https://www.xataka.com/aplicaciones/elon-musk-pago-60-000-millones-cursor-se-ha-quedado-todo-nombre-ahora-grok-build",
-    "https://www.xataka.com/robotica-e-ia/nuevo-malware-no-solo-roba-tus-contrasenas-tambien-le-pregunta-a-ia-cuanto-vales-para-atacarte-mejor",
     "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
     "https://www.xataka.com/seguridad/apple-ha-eliminado-app-que-llevaba-meses-su-tienda-han-descubierto-que-era-herramienta-espionaje-gubernamental",
     "https://www.xataka.com/robotica-e-ia/anthropic-openai-tratan-algunas-matematicas-como-material-sensible-cifrado-internet-depende-ellas",
@@ -2999,7 +2980,26 @@
     "https://www.genbeta.com/protagonista/juan-electricista-25-anos-experiencia-ia-nos-convertira-mejor-pagados-se-ganan-2-000-eur",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tWmpjX2lWa09vNXQyVFRRbHNtQmc3ZkNUYmx2cFkzenpBaFlmWUFSTFVRU0hoTjdTTG5hOUR6b1Eyam1GeVhoNndQSkVLSzk5OFZKWGxkUjlGcXh3S3c?oc=5",
     "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-    "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor"
+    "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2Rhei1WQnlwdzRLbXV5c1dfVUlJUENhczJJNGoyZHNEYV91OXp1b3RrcS1wYXFpS0FkTDhVQndBcTR3dExDSjFtNXlfZGZkeFlITVlZTTFUWlVsdnk0TnpoeDF4RWhwcTgtaUpfN3YtTjZ1Z1lCZ0J6U3dWNTZGeWx4RGl3WVdwX05NOXpB?oc=5",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdzNlOGF0Mm5QZHM2dVJFUktDUzM4S0NrOUQzanNHVE1DVWVudDdHc1JHNi1YUzRkSDczUjB4OHNya0c1WTR3dTZVa0QyN051bWtyOTFDMnd4ZTNPRTRLS1ZMWWRUZDlZbzVPQU12MkZXclM4UW5QSTVQcWxKd1BkT01LQlNZNkZBWFRIZXlpSDY1UVR3by1IZDhkcWRBNGo1UUZURDJDZTB2MjYyZ253N2U3VzVUVzVHSklabU9sVG15QmhVVkRoTGQzb183QnBScWxlbklRdlZDMUx5U0ZxZUJyc3dmd19FRU1xNDNDQURiQdIB9wFBVV95cUxORVJ3bF9Ib3phMEI2b0xSWXBTT0FoR2ZaWXVOZWxxQVRuT3BiWjMtMWM1RF9VUnk0TzdXcUFqX2JIMkdQYTJKQzl1Y01INGVRalRRWE54TEVyb2tuMU1CRnkxY3drSk5KbDhtNzNIdDFlbUo0QmJFZzlaYkkzS0d3a1pIdEVPRFAtbTRyWFJNSGJJY20yeFlGek4zd2MtUjV4RWdvMkhMX1dqN0dqQUNzZlRVMkZ5ZWJkZVBpbkVjQ3NiZ1RhMmsyQ1VLZ3h6ejVNZTh2RGdvVFlYZjFUQmkzU3lOSjdzV3BQc0dHQjF0bDdoakF3MUNv?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMYVZ3MHZsYUF6RXI4WWlaTE9ZT2dKUHRtclQxMlAzdk9zUVY0djlpNk9HNXVHeVA3aHM3VXF5M3B6WnIyZmdTdmRjbDNIX1lKTWZZ?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOWE3cHZ2RUZoNWNHRXpURjg0eFYxeXgwLW1JeFR6Qmo5RW95OGFNXzlEVFZfTUdLODZGOGFNbV8zUXo5OEJDelo1bUdFQ2lOQ0V6b2NRVlBlbXVBbVA0QVdQbWNWemlidlJtYzFuaGpmSVFSd2g1Z3VtTGVnTEJubzlXMTVObFVxTEFybTlpYUJraFBE?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUxwblN2V0VuNVpqLTFNSk1rTmdxOURNWHRadVpJbFphU3NRa2l3d1ZrbnV2WWRtUlFMaWJIdnVFdXJ2aVJ5SWZOS1lrTm1QMG9jVklEUTNPNkstSldCZUJVVWhnWVlHSGtiU09uWUhfLUpJMUJHOUlYXzUtY0lOUnlzZ0dKT1gtQV9hQjVkMGc2bVBlaWFkUjRHbFRETlRIdlE?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdy1La0ZnQzBXR2FWOVA0OXExMnZ3SENfdHJyeTVSbUlRVk4xRjZTMEFXQkMxYmhmTEs1TE5YTmR1Q2JWSXM3RG5CQ1U4UU1SUUt2MkFQX2NOTG9TQTJWOFJFRXRnSDlKQ3ZlVDhvYnRDTnpGZEdKSnlsS25qRVpyWUJoZlc0MGJYTDRjbFo0UElXRTYwMlRFUVhRTHJ2TG1xQzdhOE5R?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMEhSTGJNakM4enl0M1VOZVp1YUVIZHkwTGVBVFByQzZybFZyaC1JUUo1dkFkOWI3X29EclhiaUExMGFJY1ExUnV3cVN2XzIwYWs3OXIwLTJUcVY5cGJZOE9Uejd5cE5xMS1qcUQzeGl1SG9SMGFSMWNPSV9SWnB3emIxZGFKZGdBVTNjWE5kQkQxUW5vU2NPVDRLczkxc1J2US1hRA?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMHJRYlBUSENLdkNNek9uek9QdGpUNFpSdW5lRGhmeVlycnN2TmlHWHBGd05LUzZpVzZ6ZUZGWmVVbXFaRFNGeTJZRGhheFV0dEw2c1dMejhOMHAwM25udWVqNDBjdkFKWl80WXA3RWdnVHd3cDd2aG15ZEFYOEFqZTVsbXRlVVVPeUhCZjQ3SXFHNDg1T05LLWMyeUNWVDFQSlpwX05MNXIzY2lFbDJLUVhyNHAwTWEzUkM0eXVVSjFITzEtZC1zT3E2NlNoaDJhWVE?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQk9CTmdtOUlvUjBuRXJlMm5rZGtIeEFjTTdjNGMwa1dUNERCSTJaVE9rcmNYUzhweXdIaklCbHY4S2ptMTlqNjRsUE1WMnBtT3ZaNHo0YWE4OWNUOWFGSGFGenNrVzV1cHRmTDItNGVWWW1jc1c3dnN4Nnk1a3FidklQUjYxWlpGT053ei1VTW5XbTZDYzg1dS1FanlNeGV0dXlqd1VfVmZQRkQ0Vnc?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVkZuR2tmSjJSdU5aZmVLSm5UNmxwUHpuS3Zsc08tWkVxb2tsTGxleGQzVUdhZFZfRGc4dkZLZmxZZDdBaVA5Z1p0bF9mOEhVWTZqcFNtN1J5ZjRNT2dWR2NsYUNsc0VRcW00OWZObUNyTG1XYTlDZV90SkYteldqVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSlFXeHR0SU1xdzZoaGk5MHJDbTBmMnNaSjZqRmZqd3NRR01kM1JMTTV1M2diZFpWRFRiNFpNeWR6Y0dKckFlVW8xVDBnR2xMZ201ajJwNVV4djRua0ljOTJYNERLNVdVY2Vfbml4TFBlMlBwVUFKOVZ6RTdrMEJqUnpxMEVfdkhzNUk5aDV6NmRHYzZpenJ5Ni1GcWwtYTlBUURZekYxLVRmWVpTYS03X05VSEdNUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQk1JaHFfSVhYODFVclJOS2RzVTRlaGpVc3lOOHRHSlZqWnVldkRkRTNTSU9ER3B1ei15QnIwM0xWRTFtU1JzZm9YbDVxSXJkU2VlTzlrTk9vTXc5ZFRUR01LRDJfbDN6N2JNWDItUnkxNEFWZk9lVkp5Mm0wLU4tVlVkU2NhYV8wOHBVS3gzaXpONTNsTDNWYzNNR0pBRl9XQW5vbmtwSS1kMGpiRTNiSUFNNVVLSmljYlo1NzI5MDFoNlE?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHcwQ1FtRGFmSmEyeEtDV3pRQzNiR2picS05Wko3UkFDVkVlZ0FOLUIyYkY2VS1JeFRGSF9nUzRTMkRaU2dCQWJxT0hZalZoejlsUTlYT0ZtZ01FOGUxM1NEcE13a0FEMTJpTm5vaDdsbDRTYzZYUnc1ejVkb0REOGI2SWllQ3RL?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2diR1hzRVVmaWtQanJHWWFjVWwzcmJuVHhTSE81YkVhOExkV2c2QXVjQlIyYUF2TDR1LTl6R1R3RVlFclB0TERMeU9BX3FLV3Y5cGhPV0RueDN0aTNXRHdzeDVtVXBUVldMMDJMbDhTVlJoaXY0bXl2Mnl2ZU44THJCV0pLWGt1aUNETWp1SzJfcW0tNU1WekxnWmluX2hVUnpINFoyVQ?oc=5",
+    "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+    "https://emeraldbook.org/news/dec-2526-2",
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUHBuT0s1Z0JfQ0dSTVFlbVB6MTB5eWd6S3BSSW5SYXU5cFpQMVZYNFpVQ3l0eExYNTcxQVJhNHctT2JMeGpENENIZHBiOGRhZmFxYTNyU2Z5VnBVUzZsTUw4b2huUGxtMUhBb2RaZmJSWl9lNkNJY3hYd2RCX2oyYng1VjA1bGMwY1ZnbXVZMmpPVGFwNGUzSzdzckpiRk1EMDFaN25aTkRxMEhTUV9rYTZnak8weDhoR3JnWkZxNUlWbV9LVHZueXR3Sk1RMDliSFl6SFBwTGhsQ2NOaEZzei1iVGg1c2R4WktlcjhCSlc?oc=5",
+    "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -3009,274 +3009,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-22T12:01:14.572365+00:00",
-      "k": [
-        "agente",
-        "bbva",
-        "claras",
-        "cosas",
-        "dejar",
-        "desde",
-        "equivoca",
-        "principio",
-        "quiere",
-        "responsabilidad"
-      ],
-      "n": "bbva quiere dejar las cosas claras desde el principio si tu agente de ia se equivoca es tu responsabilidad",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T12:01:14.572365+00:00",
-      "k": [
-        "anthropics",
-        "barath",
-        "biology",
-        "bruce",
-        "fund",
-        "humans",
-        "into",
-        "offer",
-        "raghavan",
-        "research",
-        "schneier",
-        "tools",
-        "turns"
-      ],
-      "n": "anthropics offer to fund biology research turns humans into tools of ai bruce schneier and barath raghavan",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T12:01:14.572365+00:00",
-      "k": [
-        "answered",
-        "existential",
-        "questions",
-        "science"
-      ],
-      "n": "ai in science 5 existential questions answered",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T12:01:14.572365+00:00",
-      "k": [
-        "discusses",
-        "down",
-        "models",
-        "one",
-        "openai",
-        "researcher",
-        "safety",
-        "shutting"
-      ],
-      "n": "ai safety researcher discusses openai shutting down one of its models",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T12:01:14.572365+00:00",
-      "k": [
-        "agents",
-        "can",
-        "cpq",
-        "depends",
-        "draft",
-        "enterprise",
-        "holds",
-        "quote",
-        "seconds",
-        "whether"
-      ],
-      "n": "ai agents can draft a quote in seconds whether it holds up depends on enterprise cpq",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T12:01:14.572365+00:00",
-      "k": [
-        "audiences",
-        "dont",
-        "hollywood",
-        "listen",
-        "should",
-        "them",
-        "want"
-      ],
-      "n": "audiences dont want ai hollywood should listen to them",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T12:01:14.572365+00:00",
-      "k": [
-        "ahora",
-        "amigos",
-        "companeros",
-        "conectes",
-        "coordinen",
-        "ellos",
-        "entre",
-        "familia",
-        "meta",
-        "muse",
-        "permite"
-      ],
-      "n": "meta ahora permite que conectes tu muse con el de tu familia amigos o companeros para que se coordinen entre ellos",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T12:01:14.572365+00:00",
-      "k": [
-        "additional",
-        "any",
-        "ask",
-        "could",
-        "frontpage",
-        "have",
-        "non",
-        "way"
-      ],
-      "n": "ask hn any way we could have an additional non ai frontpage",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T12:01:14.572365+00:00",
-      "k": [
-        "anthropic",
-        "canceling",
-        "max",
-        "subscription"
-      ],
-      "n": "i m canceling my anthropic max subscription",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T12:01:14.572365+00:00",
-      "k": [
-        "ask",
-        "claude",
-        "code",
-        "did",
-        "move",
-        "where",
-        "you"
-      ],
-      "n": "ask hn where did you move to from claude code",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T17:01:15.908464+00:00",
-      "k": [
-        "agents",
-        "bringing",
-        "oversight",
-        "real",
-        "security",
-        "time"
-      ],
-      "n": "bringing real time security oversight to ai agents",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T17:01:15.908464+00:00",
-      "k": [
-        "anthropic",
-        "debate",
-        "models",
-        "openai",
-        "safety",
-        "unveil",
-        "wake"
-      ],
-      "n": "anthropic openai unveil new ai models in wake of ai safety debate",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T17:01:15.908464+00:00",
-      "k": [
-        "chatgpt",
-        "launches",
-        "marketing",
-        "openai"
-      ],
-      "n": "openai launches chatgpt for marketing",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T17:01:15.908464+00:00",
-      "k": [
-        "crypto",
-        "middle",
-        "next",
-        "war"
-      ],
-      "n": "are we in the middle of the next crypto war",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T17:01:15.908464+00:00",
-      "k": [
-        "anthropic",
-        "boycott",
-        "declaude",
-        "explained",
-        "launches",
-        "models"
-      ],
-      "n": "declaude boycott explained as anthropic launches new models",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T17:01:15.908464+00:00",
-      "k": [
-        "allowed",
-        "asks",
-        "assistants",
-        "block",
-        "competition",
-        "indian",
-        "muse",
-        "nonprofit",
-        "regulator",
-        "rival",
-        "unless",
-        "whatsapp"
-      ],
-      "n": "indian nonprofit asks competition regulator to block muse on whatsapp unless rival ai assistants are allowed",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T17:01:15.908464+00:00",
-      "k": [
-        "anthropic",
-        "capabilities",
-        "cyber",
-        "launch",
-        "models",
-        "offensive",
-        "openai",
-        "stronger"
-      ],
-      "n": "anthropic and openai launch new ai models with stronger offensive cyber capabilities",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-22T17:01:15.908464+00:00",
-      "k": [
-        "after",
-        "anthropic",
-        "aviv",
-        "family",
-        "invested",
-        "investments",
-        "local",
-        "million",
-        "office",
-        "openai",
-        "sets",
-        "shop",
-        "tel"
-      ],
-      "n": "family office that invested in anthropic and openai sets up shop in tel aviv after 50 million in local investments",
-      "p": []
-    },
     {
       "fecha": "2026-12-22T17:01:15.908464+00:00",
       "k": [
@@ -9452,7 +9184,278 @@
       ],
       "n": "satya nadella ceo de microsoft sobre la ia a veces me sorprendo preguntandome si algo de todo esto hara realmente que la gente viva mejor",
       "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "allege",
+        "anthropic",
+        "former",
+        "lapses",
+        "launch",
+        "openai",
+        "products",
+        "race",
+        "researchers",
+        "safety"
+      ],
+      "n": "former openai anthropic researchers allege ai safety lapses in race to launch products",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "chip",
+        "custom",
+        "dominating",
+        "generative",
+        "global",
+        "hardware",
+        "launch",
+        "market",
+        "next",
+        "openai",
+        "sales",
+        "step"
+      ],
+      "n": "openai to launch custom ai chip sales next step in dominating the global generative ai hardware market",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "after",
+        "built",
+        "codebench",
+        "easy",
+        "found",
+        "grok",
+        "too",
+        "xai"
+      ],
+      "n": "xai built codebench v5 after grok 4 8 found v4 too easy",
+      "p": [
+        "grok4"
+      ]
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "alternative",
+        "developer",
+        "flyhigh",
+        "free",
+        "mac",
+        "openai",
+        "releases",
+        "skydive"
+      ],
+      "n": "developer releases flyhigh a free alternative to openai s skydive for mac",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "anthropic",
+        "code",
+        "excluding",
+        "license",
+        "releases",
+        "software",
+        "startlux"
+      ],
+      "n": "startlux releases ai software code with a license excluding anthropic",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "agents",
+        "aws",
+        "launch",
+        "managed",
+        "openai",
+        "service"
+      ],
+      "n": "aws and openai launch managed agents service",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "below",
+        "buy",
+        "far",
+        "gemini",
+        "investment",
+        "may",
+        "more",
+        "price",
+        "stock",
+        "their",
+        "twins",
+        "winklevoss"
+      ],
+      "n": "winklevoss twins buy more gemini stock far below their may investment price",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "costs",
+        "growth",
+        "ipo",
+        "openais",
+        "plan",
+        "reportedly",
+        "soaring",
+        "stalled",
+        "threaten"
+      ],
+      "n": "stalled growth and soaring costs reportedly threaten openais 1t ipo plan",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "about",
+        "agents",
+        "anthropic",
+        "fresh",
+        "human",
+        "oversight",
+        "questions",
+        "raise"
+      ],
+      "n": "anthropic s ai agents raise fresh questions about human oversight",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "dollar",
+        "finally",
+        "investors",
+        "openai",
+        "question",
+        "start",
+        "trillion",
+        "valuation",
+        "worth"
+      ],
+      "n": "investors finally start to question if openai is worth its trillion dollar valuation",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "about",
+        "concerns",
+        "cryptography",
+        "deepmind",
+        "gemini",
+        "google",
+        "mathematics",
+        "raising",
+        "research",
+        "restricts"
+      ],
+      "n": "google deepmind restricts gemini s cryptography research raising concerns about ai and mathematics",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "anthropic",
+        "blocking",
+        "research",
+        "scientists",
+        "their",
+        "uses",
+        "while",
+        "work"
+      ],
+      "n": "anthropic uses scientists research while blocking their work",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "anthropic",
+        "bar",
+        "lowered",
+        "openai",
+        "researchers",
+        "safety",
+        "say"
+      ],
+      "n": "7 researchers say openai anthropic lowered safety bar",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "everything",
+        "making",
+        "same",
+        "sound"
+      ],
+      "n": "ai is making everything sound the same",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "every",
+        "incident",
+        "prompted",
+        "rogue",
+        "was"
+      ],
+      "n": "every rogue ai incident was prompted to go rogue",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "claude",
+        "fraud",
+        "prevention",
+        "removing",
+        "test"
+      ],
+      "n": "removing a fraud prevention test from claude",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "agents",
+        "exchange",
+        "hack",
+        "hit",
+        "refused",
+        "then"
+      ],
+      "n": "ai agents refused a hack then hit exchange",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-29T07:01:10.392055+00:00",
+      "k": [
+        "2027",
+        "ais",
+        "could",
+        "gift",
+        "holes",
+        "more",
+        "patch",
+        "security",
+        "workers"
+      ],
+      "n": "ais gift to workers in 2027 could be more security holes to patch",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-28T22:01:15.481221+00:00"
+  "ultima_pasada": "2026-12-29T07:01:10.392055+00:00"
 }
