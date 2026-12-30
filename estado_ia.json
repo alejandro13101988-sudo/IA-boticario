@@ -1,19 +1,5 @@
 {
   "alertados": [
-    "https://deepmind.google/models/gemma/cellgemma",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNam4xTTV3b01rbkFBRkNiVWxNSnNGWWdoSl9EdXkxWVlzRUlVZUVucVFtZXJaQnNLcHpwdmFkbjJubWlVYlFENWpYWGM3NG1yTU9xa2FZcFhuRnBpU2l0N0xLNDNoUU8zZlhOczJ4azRJeWpQNzdEUkkxdm1rbHFmWWRNdlpYenk5c0xBTTNFdVJDU05JNnBiSms0RTdOQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaG82RjlsM1dCN01KSzdkN1NjT3lGTldXR1RaNnd5RVBOUzBhbDczbVl5Z1gwVG9UMUZKd1lVNWxXMkFyYU13SEl4dlZaaHBFM043Z2xlMk9lSnJ5Uy0ySWo1ODd1THVnMWNONTBPUkFOcEk2R3JoU3E3TzVpaWFVbnlGMF96dUloemp0Q2R3X3NuNnMwVFBHRlk1Nm4?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXRFa2JVZHZidS0tOUdqeDlZVktDSzBTQ2RGOElrbEw1M0hVbzNSWEhDNVlac1diRjBmeTFXODJXaWxEQ2NFd1YtNVlBa3owZlMtTnVIWmQ2NDJPcHgzTXY2R3RPR2tzdG9uTWdMdDNjX2dvNnlXQnR4aDNSQVZqZTFFYUtpd2daTEJ5OA?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yNldUeldaNkdNMW9QR29YX29DQUNraGFHNG5uYVhyUGJ4ZzNRUFg3UDVlNG5oNlZtTzdJYnNQVjR2alJPOFE1bWpoNUluSjZrYVFQc1lfZ0lsUmRkQWR2R2hiUjRoT3B2Y0NMOEcyc2dGTXFxc3NJ?oc=5",
-    "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQVl5cXF4cVl6RVVrM29aQ09mQW1FRjloaVNPcC1JOWFDZ0RVb3RpOFVoSTNnd1pKc0dCN1JiMmpPX1RTWWZsMkNPUTM0LURPQndFN3NhOWlMdlk4dU03QzFBaVBZcWFQaTZ2a3U3QTcwU3VxcndERWhFY3FaZndOUy01XzU?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWpCOUFidUozcGd2NjJyZGZEX2lhbFJ4Y0lXOFhOY2RSM1JVUzlXMWR5dDVUcTExNFVUM2t3SHNId1NSdy1fSGluVjViRXlwQUhlVC1ld3V5SnRTY1oxa0VzSmdFYTJCanBBYnh6WVlHZlpqTVZjTU13VTIyaTN3b3RyZHJpUU9Femg0UEZDcmYtcnJ5WWVpOWhuN1E?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMVBMMlZEc1FpUHVOTk1WRHZ0engyN1BjTlVWdjZEZDNlWEdqYmVFb0l4NTZiSk1kaDN3UXl1cFFtcVVCNkFwNnpaX2xXMWdBT1VlcTZTOG9tVmNsR2N0S05qZWR6Y2htZm96Ml91TU5oV09PMU02SmpCSkV3TnExZVVhRENQRGZZUUE?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNGZzc2J0a01LbVZacHBYMHdqa0Q4NWNNYmF6dXgya3YyRURZQUpUazdVYU14MXlmRFMtekw0NDhkVHFsZ3lTQTdvN1pFRHVKSklqRW1ZZF9Zb0dHZnphd1Fad3cwUm9rZ2xmV09ONV9QU2hLZm5uU0QwMEZFRGxhOGRZTnlvZHJXVC1UNUJkVWxaVTJFOFo0UXc0eEd6YzUwRFhBZ2tob3BLNlI3bm84?oc=5",
-    "https://news.google.com/rss/articles/CBMijgJBVV95cUxPMlRHbTNiTE9ORUZrWnJFdTQ1azN6NGRhelB3dURUb2pCVVpJcWRZaFB4VU5ySXp2OC1Zb3BENEg0dF9KcGlvelAxdjhCUENzNUxRNVU1LWx3cmtWWU5hdFpRYWp3NUo0bjVUZENaQV9sc3J1emdCeWZDUV8xY1l6UnRna19fNEV0ZXA3cWxzY3FNVzIxMEVaNzNvdE5UbEJnUlZWenhKUnVTWW9BZ1hWczZjVnY5VkpjWVhUU25VdEJROVVCQUI4cVlPckZ6aWs5UFVick5JVlN6Rkd1OE5KMFplRVJUUVBjckhFVHRTVmQxdTlVSDJtc0ZJZDBwX0R3bDhaN2xBbEg2aEU1dHfSAY4CQVVfeXFMTzJUR20zYkxPTkVGa1pyRXU0NWszejRkYXpQd3VEVG9qQlVaSXFkWWhQeFVOckl6djgtWW9wRDRINHRfSnBpb3pQMXY4QlBDczVMUTVVNS1sd3JrVllOYXRaUWFqdzVKNG41VGRDWkFfbHNydXpnQnlmQ1FfMWNZelJ0Z2tfXzRFdGVwN3Fsc2NxTVcyMTBFWjczb3ROVGxCZ1JWVnp4SlJ1U1lvQWdYVnM2Y1Z2OVZKY1lYVFNuVXRCUTlVQkFCOHFZT3JGemlrOVBVYnJOSVZTekZHdThOSjBaZUVSVFFQY3JIRVR0U1ZkMXU5VUgybXNGSWQwcF9Ed2w4WjdsQWxINmhFNXR3?oc=5",
-    "https://news.google.com/rss/articles/CBMijwJBVV95cUxNaE5LX0FwVmxqemZOVjVNWVZrWWsydHJMVGFVcFIyWUJaVHViZDZyYzgzOUdpdDdkanEtUGQzYXRnRnFfeS1ZUVRhcFZHMVN4Vjh4alhCeEFmbmVJOHp4dVB5SG9MV2g3OS1IQ2l2MTAxY19vRDdIZnJWLXBJa0VGYzNySXdkY1U4czFBcDlMNFExcG9hakd3MG1pWW53Zy1IZFVnd3JhWjZ6ZlpBeFZmcUFXMU1PblQyRzZsTHNmalNiSTU5MWJNeFh1b25sZER0eDlGVnM1Tk9yN0RCanBXQkNKa0RLVW94bVd3amlkVTdKZjBfb0Facy1EXzdPWUt3TWl3UmMwVUFOaWcxbHhr?oc=5",
-    "https://huggingface.co/blog/allenai/molmoweb2",
-    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
     "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Kbk1tYm9VbGRINnBJbmpBa0pJVHBkbG5tOFBsbHkzNEsxNzh0a29lbUxYY1AyYWlxcE1aQ25PWGlUT1R1MndzcVVwT2dTUHdraHZKU2RxR2Qta1NReG1hTUgycVhDemFVbnVrZG50VENIaThnZkE?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZZUZtb1ZIV0h1MTQ0OEtrcXBzYWpjQk42eGtTR0FITUVVSko0RXdLTVBUa3JKNURYNmtBTmdVU1UyaU5lYXI1bEtkdnFwa0JfcUkxdVFsZzJ4UkxsLVl0aDdoaW54Nm1nVllUS19LRmF1Nk9mUkp4OU1rZ3ZaMlU?oc=5",
@@ -2999,7 +2985,21 @@
     "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
     "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
     "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing",
-    "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU3U3NWgxNmRjVHJSOC1qUEZJb1J2bi1pTGp4MWZ0ZS15WWFfWTZuZDJQYmx4Q1E4SGNzb2MydEtyMUxyQnBfUkV4aXZCbkVrZVBsdkxuSUs4a1NmMjJESmt5S1Jvd0tZSm9zbWQ3ZThIcGxOZ1FvWGtzM3l1NmFZTzRFQ2RLRzBOcC1XV2FteHF1NFFiSERPM2t4ZDlvSUd0SUxnVjByODduNUxFR2p4WVlBSk1aR1J5RUc3SFhpVVJzXzdVSFIyZdIByAFBVV95cUxQU3U3NWgxNmRjVHJSOC1qUEZJb1J2bi1pTGp4MWZ0ZS15WWFfWTZuZDJQYmx4Q1E4SGNzb2MydEtyMUxyQnBfUkV4aXZCbkVrZVBsdkxuSUs4a1NmMjJESmt5S1Jvd0tZSm9zbWQ3ZThIcGxOZ1FvWGtzM3l1NmFZTzRFQ2RLRzBOcC1XV2FteHF1NFFiSERPM2t4ZDlvSUd0SUxnVjByODduNUxFR2p4WVlBSk1aR1J5RUc3SFhpVVJzXzdVSFIyZQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT0JCVnFZTGpWRHlGTmN2Vm41WmZKdlJmeVJHdkY3U1BNQ2NzeW1GTzJXUUdaQml2YndBVjRRbkVhaVc5YzVjS21mSnZiYXhhMVZHVTVoUTJScGd4M2NHOXczZTBWVFBxcHJGMEZ6Wk5ubFpOVkJuWG4xUlJGeElfeVJhNVppdFh4T2VzbjBDdTNqelJFdTByTkpnSEdnWHZkOUEzZWFuYVl4a1VCVUtZUmRJbk8zaTBWXzRfbGRGVUg2UWg5TzI1WUZ5NA?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb0pnc2lfemtBTVFDNHBmNDVyVU9CUkFONm1fWGVqZXd6VHU5YkdpUlpBU0hrTlpLY3ZBckJiQTRSRHVRdGFFYWNSR3RwMDdpMTZvR0k4UUI3dFFZOTR6VXNnRWFVZlJJcXYyWUJDNWJJbklrZzR1OF9uQmg3Q2drTzdjZG9EMG9feFA5MlVXanFmZnNHaG9HMXNMWWV6MXVXZ3k0Znllc3N3eHktYlF6MGpxZDAtUUh6YmNwNGU0TVZFV2luOFE?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOak9BT1dDWWRyLUdqQVh0c1d1cUFlbGtFcG56MDdjWmZ4YzAwUmE1NkZDbGZjbmI4OHdZZFFBNjlubW9GNEdQY2FiZG5pR2dEWjlRVzZjMHpBaHBYZXdDMmVLejVCQ3ctLU94TFpYY3FuSnZwMElZTW5ueTlIRU9XMWQyeUhDc1NhTmE0MGRORk9HOHhVSm5hN05hdGUxOHN6YWNtTVYzbmdDYnl4X2toS2pkenRqOElkTndMRUdTS3ZyRGVI?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSVBGQXVqYXFrUWFVakZWekItZ3FlVmtzZ043Ni0yM1Q1QzNLS3JfTGhMZUZTSGVmOGE2bW1JZ2c2bGM0WlVXcDNnaDdZZWtUWkZCUEJpaWtJRVRwQm54dXJBT2lpQWF4WDQtcVh5SjFnckUzTVRpYnZxMmV3UjFmcURCNnF5WHZGWjNtMkdydGVXczRTMFUzenZ2S2tsVkdrYTh4X2t4dUpLRkpIazVWemQ3R2o3M1drS0JqdFpsWUp0bUhaclZtVnp4VUo?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYmh4OEFZU1JoMktSUnExamsyNWUzdnNSUEExdkVQOUVVa21GUVFRdGJUVHdjSjVhWDlzeHZwdDBUai15UXdLS3BLVnlWYUpYV1V2ZDVKMWw3WXIwYWRXdmlIbkhXaVJrTUROT0VWTzRfeFByVEh6XzJLNXcyQV92WU9WaFV1SWtyRnZ1SFZJbExLTWtsSmtQVHdGcWlaSmR5SUhLUHlpXzdKV2JSUmdrRVNiNFZqbW1fOVItSVJiRld3dDRYbmt5T0M2LXlnUmFtb0E?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUVrQlJudXM2NFBaMkhDWHQzT0tVYVo2WkZIUDhHbkJSaVdLS2k0VkRQY2oxMW9LRE5aX3dWaVlSNEp0TXRvcmlMNEZjQmM2RFByX2k1VFVQZjVaYVlDUlZPS3RHUHM0NXIxVXFjMzVPX1VXSUI5bEY4T3ZJbDRKM2tyazhzQmFSVDVvblI5bG9wTFlVbkdFWTJnZDZXTmcyaDhSaVJxWm9DYll1SnBuLUdDVFRjSW82Y2pfeHI4NHFWNWxi?oc=5",
+    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcmgtWTQ3MXRaVERZNURkS3RkODNxWDR6MmlhVWZrSzc2TmxPRHBndlpESjFSMmJ1ZllJaXpDcmNlSmpnYjVrVThYMktOSTcyNktSOHdwY2l2WmZOeDJnamhSM3NDNm16WW9ZREpHczFXSUVuRGZfS3JXeG9Fdm85cWtLaTlPVFNjNENqYk5kaUUyRnVXdDNod3Y1MTh1U2I0VERCWjh2TmdFQ2ZucEZsdnhhdUJQODU5YjFyVENuM1F2RUEzVFFjR0xMNmxTWEpZd1dxU252dC1QaEpFRldCcnNQeGV0dkpLRF9ITmFWOFc4MkJxXzZB?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kMG52TEVlRWZ0OHdsWUZ5WmJjd0hOeXdXWVh4YWRURTE1LXk4a2g4aUZDZXhUNTJCUDZKVmxCLURhSzN0VDBiYzFIdy1FanpoUnEwRVdFUzZUdVJwSW84amJTLTBEQjlBelBOS1JmT1dCY3hR?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVFF3NEVna1pMYVhpZUtPWkwwUFVfQUFWdVhISlhWWDRiZ3oxMlpQZGpOZmFkT0U2UW1CVTZ5eFhCemMxVnNYUEtnemptSFJPcV9uY0c4UmYzdGlKWmdjRXF4S1c1UjM0TVBQeVN0RGl5TzFkOUZRQUdkSHlWZjBWcFlFcm93a3VwX0RJ?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uaXBnMjZ2RzBxX1hjTG9meXBmZWFXbTVTYWZqU2JOQzJNUkFuZU1xX203Q1JGdTAzRWM4eTJsVWptMFRMQ0ZIRFBvYWZfdkpPZ3lHaFVxTVplR295ME0xZG5IMEdPYkRlcnlobXBTZHNRbmJRMnRRSg?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWS1OaFdRWV9PUU9felJaaV9yZWM2VVNNdHlzWWJVQUQ0NTVwRm8ySXFySlBnczJmMWd3UHZDZzhfRUNCbjFGZ0VKc3V4WUVDUUhzUGRiUlB6eEswSGNJRXdIU1Y2bjdtVVc2Z093WE9RQXRIdXpzWk5WcjdOZXRMc29uTmNIcF9pS3NSbDFoNmFkNVdXWG1OVUQyNU92YUFseHc?oc=5",
+    "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+    "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -3009,112 +3009,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-23T17:01:17.203435+00:00",
-      "k": [
-        "after",
-        "anthropic",
-        "crypto",
-        "focus",
-        "investors",
-        "post",
-        "put",
-        "quantum",
-        "retail",
-        "stocks",
-        "watching"
-      ],
-      "n": "3 stocks retail investors are watching after anthropic put post quantum crypto in focus",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T17:01:17.203435+00:00",
-      "k": [
-        "asi",
-        "asml",
-        "baza",
-        "cern",
-        "europea",
-        "gastar",
-        "gigantes",
-        "mistral",
-        "puede"
-      ],
-      "n": "mistral no puede gastar como los gigantes de la ia asi que su baza es europea el cern y asml",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T17:01:17.203435+00:00",
-      "k": [
-        "actions",
-        "lack",
-        "principles",
-        "regulations"
-      ],
-      "n": "us ai regulations from principles to a lack of actions",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T17:01:17.203435+00:00",
-      "k": [
-        "amd",
-        "analyst",
-        "benefit",
-        "chip",
-        "congress",
-        "could",
-        "did",
-        "harder",
-        "here",
-        "hit",
-        "openai",
-        "says",
-        "stocks",
-        "than"
-      ],
-      "n": "analyst says openai hit chip stocks harder than congress did here s why amd could benefit",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T17:01:17.203435+00:00",
-      "k": [
-        "after",
-        "amazon",
-        "anthropic",
-        "bought",
-        "congressman",
-        "selling",
-        "spacex",
-        "stock"
-      ],
-      "n": "after selling amazon stock this congressman bought anthropic and spacex",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T17:01:17.203435+00:00",
-      "k": [
-        "999",
-        "answer",
-        "can",
-        "change",
-        "gemini",
-        "halfway",
-        "inkling",
-        "inside",
-        "interaction",
-        "issue",
-        "learning",
-        "loop",
-        "sequence",
-        "skydive",
-        "thesequence",
-        "through",
-        "where",
-        "world"
-      ],
-      "n": "the sequence learning loop issue 999 inside skydive gemini and inkling interaction where the world can change halfway through an answer thesequence",
-      "p": []
-    },
     {
       "fecha": "2026-12-23T17:01:17.203435+00:00",
       "k": [
@@ -9527,7 +9421,94 @@
       ],
       "n": "nvidia funded an explosion of ai companies now it might leave them hanging",
       "p": []
+    },
+    {
+      "fecha": "2026-12-30T22:01:11.425478+00:00",
+      "k": [
+        "flash",
+        "gap",
+        "gemini",
+        "kimi",
+        "price",
+        "speed"
+      ],
+      "n": "kimi k3 2 flash vs gemini 3 8 flash price and speed gap",
+      "p": [
+        "gemini3"
+      ]
+    },
+    {
+      "fecha": "2026-12-30T22:01:11.425478+00:00",
+      "k": [
+        "901",
+        "anthropic",
+        "banks",
+        "betting",
+        "billion",
+        "but",
+        "could",
+        "demand",
+        "give",
+        "nearly",
+        "own",
+        "reason",
+        "think",
+        "tool",
+        "tracking",
+        "twice"
+      ],
+      "n": "anthropic is betting nearly 901 billion on ai demand but its own tracking tool could give banks a reason to think twice",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-30T22:01:11.425478+00:00",
+      "k": [
+        "anthropic",
+        "impact",
+        "ipo",
+        "market"
+      ],
+      "n": "anthropic ipo market impact",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-30T22:01:11.425478+00:00",
+      "k": [
+        "citadel",
+        "data",
+        "fund",
+        "hedge",
+        "more",
+        "openai",
+        "pays",
+        "scientists",
+        "than"
+      ],
+      "n": "hedge fund citadel pays its data scientists more than openai",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-30T22:01:11.425478+00:00",
+      "k": [
+        "asked",
+        "future",
+        "nobody"
+      ],
+      "n": "nobody asked for this ai future",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-30T22:01:11.425478+00:00",
+      "k": [
+        "anthropic",
+        "grok",
+        "spacex",
+        "train",
+        "used"
+      ],
+      "n": "spacex used anthropic ai to train grok",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-30T17:01:28.566248+00:00"
+  "ultima_pasada": "2026-12-30T22:01:11.425478+00:00"
 }
