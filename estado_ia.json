@@ -1,20 +1,5 @@
 {
   "alertados": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNkdvRGtpU3pEdUtobVJMUmtfNkRGeDJLYnF2MU5iZmRuSFF6YjlncmtGM1F5ZVFkalBIcW9xTWxPRUdVTFQwNE5iSWwyX1JTZmRMNWtlRGNKZkthWGdBXzJRNi1uRWJ0Tk9tOGhFS3JMUC1IenhJN3NkNFZyOG5JclJLOG5NYnIzdXkxcmdBM1JKVTFDVFFoLXo5Q21xWDY3XzZCdUhR?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLUJpcTQ2V1NTTVRXbmRPU0t2d1A1eWRrVzR1bnItb3NvZzM2ZHVhTW5YSzNlODdGQ0FhTVUzQXdXdVR5dFBJRXRiclFCZWdjNlJibzk2OUhLOGI4UnNuVEZQTzA5VHdpczlGakMzbmRlVVhwSFpOQkFwQWNEbFZoaU8tUlRlTnRwdk5pdWJtaTRjaDVWRUp3Vm03S3RPeEFqV1E?oc=5",
-    "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
-    "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
-    "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR3FYMVpHOU1YYzRhN19lR21qdFJGRFJaWEdpd2hkM1QxTHpCXzFFa2VtSnc0ZDZodHpWbzhYeU9wUDJKR09rdkUzU1JIem9XNmp6VlZtd1JWYlBTdE5mMFVaRER5dE1RX21jd1lRRXdUZXhtR2NsaWZkOTFUdWo2RDV3SXVtbWU5aTBFblV2Umg4dXJBZ0tIWWNOMlRrMjRGUmdZ?oc=5",
-    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQ0ZhVDNmaTM5d3ctQmpEd0ROcVRUUjFNaVBGQ2kxd3RnOVRIQ3J5UGVkSUw0Z3liVGtrS00xeE5lZ2I5SFVaT1JsVzh4S1F4amlYMGdKeTF1M1E2YTMxSVlhMWFadnBjUmtxRzJkczJzTXR3aHZWdVdqRGZrVzB6U2RaSXFiNzJ2UlA5MlJCdVViYU4wYjJkRXM2ejN2ZW9nU2Q2YzJpMFpFbDFQSWkwQ21DRTNiRkgwU0RPUEVoTG1MaDVaLS1feHZ2WFE0TUstN19vd1d5ei05dWM?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTNVeGQ3N1VMY2RaUTJpZ0ZYVGVHRjhIb2s5MlJrb2N5R2FPUkxmQVRpZ3pwTENXZm9HbzBDN1drNHU0TzVpRFFQWmY3UnRPU0g1b2M1Y2ppb3RKbnNPUUhwR3FKX3lnbDlUSUdlTFN0QXZoV2R5S1VxU1ItODJZaVl0RXd3ZGVkSHJTNmJxWEM3eV90V0xhNFhqcmlPZ2o0Q2s3dC1pSFFDMEU?oc=5",
-    "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
-    "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date",
-    "https://www.xataka.com/empresas-y-economia/primera-vez-millonarios-ia-copan-lista-ricos-china-2026",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWGhReXlDM0RSN0FjQkxBNzhQbGtEa05xdDhPVDk5YVhfM0hwQVJodTgwcG05TXgzdl85OHlIWTJQc3pxR2FNckFuN0YyOG9QODBYTk1KRmZveUNYYXNSY3RzVExBUVU0UjJ6empsVHI1QTRDNWhiVWZnb2pJd3ZKNmxiY2NNeFhhZ2J2QmFhU2NtaUFWQk4xdjc4RXhXVGRMTUhmWmV3TQ?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE91VjFWaUdOOHk2R01Cb1l6MUF1d2thcG1rYTJGdUtabDFkOUhiWG5WdHVPbVZ2VnE4SnJjaS1yZGpHN2JoZm5PbDVWZkl4TGVEZi0xWWN5dWxMeml2MVp0bE94SERsdHNlaHJYeV84QQ?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE96YWhqZGdLOUtXeFhuM3RRNjgyNnhqakdxLVVEVk1sY1pwMF96NW1iZzB2MU5ibUFINF8xNkNxOVA1VE9TVmJRMEtuTTZZdnoxbE42ZXo1Vy1GbEZNWVJQR051NlJiamxpMW5FY2JR?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IdE80SVJXVXRmRmc3Y3NkUVdtbW9hU1BFQ21xOFVIVlMtcFVIWGJSRjI0STJjd2trLU5EMk5vXzBVenhtMHNoSURRR1Nkb0EzTmdRSHNZUUZ4aW9HaHkyWHBOMUFUd0JlYUd3bGNoOGNtN1E?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJanlwdDc5U3pCWnZ6QzZFbGlRVlBMTDY5V2RXeWgwWDZDclZleklCdlZ0aWhwa0ZESjVBWUU3S0c4NW5yc2M4ZlhZajk1VFNzNlpEUVJKa2tXNXpkZGpTdU5XXzJWU0xiTVpjUw?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE83RVQyU1NJUkpTUGJGNmpzSndWZWYyNWhsb1NIT295UWFQeWxIZHFOSUd0M0FCRVRYVWQ0aldhZlYweVRpSGRNaXBaS3ZndWIxdHVTZUpBeWtGREk1UUUtdllfcnZVMmpfM2VSZ0toUGU?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2x2UzRVRXE1OVJ4ajg0dWZDdzI0UUsyVDVad2F2alItY3k5NlQ1aFRHSFNfeW9aeGIzQ2JXWEdVSWJDUDBMb1ZxRGY2YmVpUnViSkxuUEZ3YzlzSFdwVC1EZFE3Q3NTSnpLOWxRMm53T3o1OUZBYnNHZV81MklIbjg3dGZqZWtjTDZBTUhqUDZ3bmg5TXhSQzVn?oc=5",
@@ -2999,7 +2984,22 @@
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMDF6aV9TZE5yZnZlbGFBVWlubGhGX1lpMURPQXhHQzNyenBjSDl6T1U3NTVMaWtWWXZfLU9NSTI5aWxBZVNOR3dfNWtodU9NQnotRmpadHMtMk5tUG54RmlFWlFWc29WZFd4N1oyYlhJYkZ1QU5FaUI5dDZ5TmNZT2pPa1VNY0dHaFBYR1phOXkxazN2S2ZzWXNKb09UcWVJUkZ5SjllNmVXM2c?oc=5",
     "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQ2wwWlc0T2dhemYzUXctdUlURS0tcVRvMG16c0o5TkhHTzM2ckJjaDFJeVdIZ19ieHpTX1ZXTC1VYTdtZWxQc25BTTdoUlI4Nlp2alJRZlJzM2pob0ZRYjFqb1JQaUllcW1sSW5lSnUzRnc2TXBvQkxMZ3poNG81am45MnV4dUV3Nm01UkRsVXVxLUUtd1YwSnNoVWRaYU40UVZHWkctSTFxMG9sUHVCeloyZ0gxSE5MLTNNeUdPc28yZ3BDbjV3ampTWi1HRUR5M2NzRkhtZTF1OWNpRXhjLVgwcnhzc2FJY2RSaGt0bVQ1NTh6MFUyMTM0WVA3RXlGWjRIYnliVQ?oc=5",
     "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
-    "https://osano.ai/words/anthropic-is-evil"
+    "https://osano.ai/words/anthropic-is-evil",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT2RrYk5KUDdVRUFEcHF0eDZ0VEtOWDIwQW5aNEV2Zzg4SVc5Mm1lLWtaOUJMWFR1OGNhbDdnWDlWdVdzWkxNU0s1d2hQbkkzYm1XaGlKRVdTN3hETmE3UG9TRE0wc3ZrQnBBVTFrYzY4clZ6RkdnVXVEMWpTdDY2MnR2OWpCWTVtTE1YMGIyV1FWVXVPYVFaX3RkZ2ZwdjhvWTVDNDVBUEVPdzFxbnF5Y3p6Um1FblBVMlFBSUlGVHk2Ul9mdGpiU2U1NGdwQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CSnBBZlN3b28ybl9iS3FkcWhIY0E1c1lmQTdKa3E0eFAxeXhtd2hkNms3V1RucXVJRFdoeGpBNGFYMEEtRWRnNV9uMm5NME4xZDZMdnhodmJNLXhXTlZMNG9sODJ4SFV3eHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
+    "https://trinkle23897.github.io/beating-neural-nets",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPejhacGdsQ1RuZlF6ZWhCaUxPd0JGeEFPMDVrZlZCWUlGdG11QjdlY0VQUy1aVHE0TXFTQ1VmS0ZWSU1DOHMyX25SUlZZc0NudUcwTzhPWEU4S1V1UFdyZGdSQ2V6UDBpWVRYbmRJMnVDdW1xUDBVSkY1dlEyeDNaTExmdlZuTXo3M2lvZGI4Zjc2VDhacUgxTWtXMlB6cXBXeVZhbHZDc1Q?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV2VEaTR6SlN3cmV5bEhfRE5vMUFRbll1dklVS1FmZjBQR1NSajY4c3BXekpVZWJncGpZSG9xa3ZEdWgzN0FyYkF1X2s2NGxETjlkOU5OOFhNbWwzNjh5VjhfQV9DYVQyY3ZCWFkybDZqRGoxbElzcnEtSGg3Umw1R9IBhgFBVV95cUxPWHZuLXpLU01HTzlDYUtadGZiUjhmZk5RemFsc0JiX09ZbUhheTlFd0ZDVVZRYU9uRm5wOHltUmRJV3FaSUxCeDJIUlFnazRka0xaSG9Yb2xiTkZmdVlfZTFreDFBckR4ckt6bGFkS3g5U0d5OWoyYi03aEhoV0h2WENtQ2xDZw?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUdsWUdFS294cnRnYno1UkFrc0xqQTJpbzhNWlRWaUs2bmdiSjhEVDc4QVVNcXFwMGtRVFRPOGEyVFZIRW5mTUVqR0FMWHM0T0c1MFJVcVVzWS1RM1lHaUZpRDRkRzJRa1VfNVBVX2tHMG8yT0lNbmdMeVJPbHJISnFfdmFNVlZoeWQ2WDV6M013b3BhV28wZmVR?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdW44ZlJfUzJid3J1eGpRaUdHeGZldXdRSmd0T1NDdGprZ0x4VmViN1hoWTdRbHAtb29tdVFWd2NXOXpCcGZOd2NNZnF4dmhOajNBM3pSS01ucTNHMXZlSnpOZ21DN2E4VVJDd1l3SGRobTFydmMyVmJPQTk2MGpZOXlQMGdSMU53SVhidlBOSVltWWlUZEJFLQ?oc=5",
+    "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+    "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+    "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+    "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+    "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ2R3LVJldmtzMVdRbXRrMmZPbG83YllHLTVqZ0lCd0dqTm0wbHc3dnpEdUxDMnJ6Z2lpNUZ2aEt4QW12bmNCaXZBc1dpUzlyVGp1WlB2WkpsaXZCczBpWVZhZTNHTngtT1FSeFNtYk5Qa0t0QTR2SlBON2ZTM1dka25tVVR2VGo5Y1QzT3FLakJEcnhrdy1nQzJGSnFTNHQ0WTduX21ZWl9IWFl4bUtMS1lOTzhBMWlOQWg5YmNMNncyWFVCZVhpWkJYQ19iYm9PV0hCakE3SWFwa0ZsZTZHTg?oc=5"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -3009,186 +3009,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-23T07:01:15.906503+00:00",
-      "k": [
-        "anthropic",
-        "firms",
-        "goldman",
-        "ipo",
-        "jpmorgan",
-        "minority",
-        "morgan",
-        "presses",
-        "role",
-        "sachs",
-        "sharpton",
-        "stanley"
-      ],
-      "n": "al sharpton presses anthropic goldman sachs morgan stanley and jpmorgan on minority firms ipo role",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T07:01:15.906503+00:00",
-      "k": [
-        "after",
-        "anthropic",
-        "cryptographic",
-        "design",
-        "praises",
-        "price",
-        "rallies",
-        "zcash"
-      ],
-      "n": "zcash price rallies 17 after anthropic praises its cryptographic design",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T07:01:15.906503+00:00",
-      "k": [
-        "authors",
-        "expert",
-        "feature",
-        "grammarly",
-        "lawsuit",
-        "over",
-        "review",
-        "settles"
-      ],
-      "n": "grammarly settles lawsuit from authors over its ai expert review feature",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T07:01:15.906503+00:00",
-      "k": [
-        "approvals",
-        "checks",
-        "makes",
-        "mandatory",
-        "openai",
-        "research",
-        "safety",
-        "tightens",
-        "workloads"
-      ],
-      "n": "openai tightens ai safety checks makes approvals mandatory for research workloads",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T07:01:15.906503+00:00",
-      "k": [
-        "after",
-        "anthropics",
-        "calls",
-        "claude",
-        "crypto",
-        "cryptography",
-        "leads",
-        "most",
-        "quantum",
-        "rally",
-        "research",
-        "security",
-        "sophisticated",
-        "zcashs",
-        "zec"
-      ],
-      "n": "zec leads crypto rally after anthropics new research on quantum security claude calls zcashs cryptography most sophisticated",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T07:01:15.906503+00:00",
-      "k": [
-        "all",
-        "cases",
-        "frontier",
-        "makes",
-        "mandatory",
-        "openai",
-        "projects",
-        "research",
-        "safety"
-      ],
-      "n": "openai makes safety cases mandatory for all frontier ai research projects",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T07:01:15.906503+00:00",
-      "k": [
-        "anthropic",
-        "bitcoin",
-        "ease",
-        "quantum",
-        "research",
-        "sparks",
-        "surge",
-        "worries"
-      ],
-      "n": "bitcoin s quantum worries ease anthropic s research sparks 6 surge",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T07:01:15.906503+00:00",
-      "k": [
-        "agent",
-        "anthropic",
-        "assessment",
-        "control",
-        "independent",
-        "metr",
-        "monitoring",
-        "systems"
-      ],
-      "n": "metr independent assessment of anthropic s agent control and monitoring systems",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T07:01:15.906503+00:00",
-      "k": [
-        "morgan",
-        "pdf",
-        "report",
-        "tracker"
-      ],
-      "n": "jp morgan ai tracker report pdf",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T07:01:15.906503+00:00",
-      "k": [
-        "cloudflare",
-        "data",
-        "don",
-        "llms",
-        "page",
-        "responsible",
-        "saying",
-        "stops",
-        "they",
-        "train",
-        "your"
-      ],
-      "n": "cloudflare s responsible ai page stops saying they don t train llms on your data",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T12:01:16.461759+00:00",
-      "k": [
-        "astra",
-        "behind",
-        "gpt",
-        "growth",
-        "numbers",
-        "openai",
-        "puts",
-        "sales",
-        "work"
-      ],
-      "n": "openai puts gpt 6 3 astra to work on the numbers behind sales growth",
-      "p": [
-        "gpt6"
-      ]
-    },
     {
       "fecha": "2026-12-23T12:01:16.461759+00:00",
       "k": [
@@ -9499,7 +9319,185 @@
       ],
       "n": "why anthropic is a bad company",
       "p": []
+    },
+    {
+      "fecha": "2026-12-30T07:01:08.669964+00:00",
+      "k": [
+        "code",
+        "cyber",
+        "focused",
+        "gemini",
+        "google",
+        "including",
+        "intruder",
+        "models",
+        "says",
+        "stole",
+        "two"
+      ],
+      "n": "google says intruder stole code from two gemini 4 models including cyber focused ai",
+      "p": [
+        "gemini4"
+      ]
+    },
+    {
+      "fecha": "2026-12-30T07:01:08.669964+00:00",
+      "k": [
+        "billion",
+        "broadcom",
+        "chips",
+        "lines",
+        "openai",
+        "oracle",
+        "report",
+        "says"
+      ],
+      "n": "oracle lines up to 15 7 billion from broadcom for openai chips report says",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-30T07:01:08.669964+00:00",
+      "k": [
+        "billion",
+        "borrowing",
+        "buy",
+        "chips",
+        "jalapeno",
+        "openais",
+        "oracle"
+      ],
+      "n": "oracle borrowing up to 16 billion to buy openais jalapeno chips",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-30T07:01:08.669964+00:00",
+      "k": [
+        "california",
+        "ipo",
+        "openais",
+        "tax",
+        "will",
+        "windfall"
+      ],
+      "n": "will openais ipo be a tax windfall for california",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-30T07:01:08.669964+00:00",
+      "k": [
+        "acts",
+        "artist",
+        "biggest",
+        "crash",
+        "listeners",
+        "lost",
+        "months",
+        "spotify",
+        "their"
+      ],
+      "n": "ai artist crash spotify biggest ai acts lost 68 of their listeners in 6 months",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-30T07:01:08.669964+00:00",
+      "k": [
+        "claude",
+        "ethical",
+        "judgments",
+        "opus",
+        "over",
+        "own",
+        "project",
+        "sabotaged",
+        "silently"
+      ],
+      "n": "claude opus 5 6 silently sabotaged project over its own ethical judgments",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-30T07:01:08.669964+00:00",
+      "k": [
+        "chatgpt",
+        "friend",
+        "not",
+        "your"
+      ],
+      "n": "chatgpt is not your friend",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-30T07:01:08.669964+00:00",
+      "k": [
+        "about",
+        "been",
+        "but",
+        "chief",
+        "different",
+        "has",
+        "meta",
+        "officer",
+        "painted",
+        "picture",
+        "private",
+        "selling",
+        "story",
+        "sunny"
+      ],
+      "n": "meta has been selling a sunny story about ai but in private its chief ai officer painted a different picture",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-30T07:01:08.669964+00:00",
+      "k": [
+        "2026",
+        "dug",
+        "favorite",
+        "our",
+        "pestered",
+        "published",
+        "scoops"
+      ],
+      "n": "we dug we pestered we published our favorite scoops of 2026",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-30T07:01:08.669964+00:00",
+      "k": [
+        "called",
+        "chief",
+        "dont",
+        "humans",
+        "metas",
+        "post",
+        "predicted",
+        "society",
+        "stupid",
+        "where",
+        "work"
+      ],
+      "n": "metas ai chief called humans stupid and predicted a post ai society where humans dont work",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-30T07:01:08.669964+00:00",
+      "k": [
+        "action",
+        "agents",
+        "approval",
+        "can",
+        "human",
+        "least",
+        "one",
+        "production",
+        "respondents",
+        "say",
+        "sensitive",
+        "take",
+        "without"
+      ],
+      "n": "78 of respondents with ai agents in production say at least one can take a sensitive action without human approval",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-29T22:01:08.743426+00:00"
+  "ultima_pasada": "2026-12-30T07:01:08.669964+00:00"
 }
