@@ -1,17 +1,5 @@
 {
   "alertados": [
-    "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Kbk1tYm9VbGRINnBJbmpBa0pJVHBkbG5tOFBsbHkzNEsxNzh0a29lbUxYY1AyYWlxcE1aQ25PWGlUT1R1MndzcVVwT2dTUHdraHZKU2RxR2Qta1NReG1hTUgycVhDemFVbnVrZG50VENIaThnZkE?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZZUZtb1ZIV0h1MTQ0OEtrcXBzYWpjQk42eGtTR0FITUVVSko0RXdLTVBUa3JKNURYNmtBTmdVU1UyaU5lYXI1bEtkdnFwa0JfcUkxdVFsZzJ4UkxsLVl0aDdoaW54Nm1nVllUS19LRmF1Nk9mUkp4OU1rZ3ZaMlU?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenhFZlI1YlRXNm1hQ3UxSlo5UHNySmZBZHNYeUtQYjRtaGJnbGU1RkFzZjB3UjBxbW44aXJlY0kwTk5KM19za0RMdVhpaU1Wek1YSnJ4LXozaVRwTUFFZDllaGdaeFJIanNGUmJ5SC01QUxpS2VoZEkzU0x6OF83ejZVQWVpdGpqcjZYdzI4b0VUcmhvMC1pWmNJTk1mMnFnSU94MElTME1Gdw?oc=5",
-    "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-    "https://www.xataka.com/empresas-y-economia/locutora-gana-casi-5-000-dolares-al-mes-alquilando-su-voz-a-empresas-ia-dia-grabacion-ahora-fuente-ingresos-abrir-boca",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMVAyM1NOWnNBZDNqOXZkVldfSTFZSkxwenh2VkdyWEE0ZWpXY08zQXFrY1FCWTZvaDFNckFDdzRWLXU0M0pOMmc0c0E3T0xXU1lTb1Z1V25ZZ0N3dHp4cGR1ay1aVFlNVGI2WnN2M2pwNFR3MWtiQ2ZEbnhpN0tlaHJMSTgtMnlPZEkyRHRRemhkTFhnUmZ4SV9sdlpTR3pWYUdKWWhKcEdZdw?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5",
-    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeS1PT2RyOUxXQ3ZVRk1CWnJDY0xGdnp1REJrb1NXR2VhZUF1NTNwdmV6aDR6RFpBdTRiekgtRVRnQXQ4aEMtM1ktM19pMW1Ld2RTRGpGSDNGQWR0STcwSktxQkZheFRaQkdsWWMzTW5Ca240bHRzdW5yZjNOR2RUWTlnNDdyV0VQTXN6MjNxbTNtQVhNejlBaWdpU2pqREd0WVZiMGotNFJ3TEJqaHpKU2IzS2JmRC1RQzdjOEtKQ3Jyd2JEbzJ1NnJXYmxmVlBzZ1F2eENITEFKSzJjZHdZNTIyYWVvTVM5TVF0NWR1UE5mVVN6aTdN?oc=5",
-    "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNHlkeTRfRHRkcVhRMEtyVWxNNFBWNVpBYllNS0l1SXVpazk0SkhTUnJ0SU44b0dYNG1tS2RjUWR5ZG12bnI1LXZBUnVOeTdEekt1NkhXZWx3YW1Mbm5Cb2pwYU5ILTRjV2d6aWthaVlSejBMZzU3Zzk1czl5Mi1BckdXRWk4bVJhY2F6Z0hB?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWlRMUnNyUFEzajRtX3FCVnVJbWExaFJsNUJzcFREb1J5QlFiU2RZbzRhYkIwNEIwc3Q3bEhOSllnT1UwRkFNTURieThGRFlZaXh3Y21MTG5PcVlzY2w4V21RdG5RaHh1NEZHRXNoZjI5SWxYbHdJLUswSGJXN21XT0NaRVo2NG1EQ0lwYVZYa0VvZw?oc=5",
     "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMDVpR0kxbzZycHpJaVpPcEczVzJPak5iTlNLTE1Sc0ZyX193MFJWZU9OYXdkUWpZMS1SY0dqS1dxaXRWRFZlazUwX0JTQmNFemlocVlVd3BsZUgtVGhQNV84MmN1WTFWUXpMVlF5SndzTFVndUZMblRGaUF6ZllnXzd1VWNxdWpOM2s0X1hIbG1uNklEYS1iWl9GVm03YTlXYzI0cU0zRWtiM01KTWNpb1lwYU1VY3huRURSVDVjX2dzcUxWUWFRMEs5T1lZQUIycVBnb2NlVXgtakxlN29wT1Z2RFlkZw?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTBTNExjTldTY1ltbjhyOHBfUGE0S1l0UTlPeEMzaTBfZnp1dllSYjhhc0M1b0t0Vk83Rkk2WTdUbUpCRm5JQjUzVjRfNGl0RXpQc1hIa3UtLThMZjU1Y2twSFpLWjVPYzNQeTJmOUoxMGl6bURGMXdHMkdQblF3SGlyaHZtMENrcFFUS3pKSVhhYmRiTUE?oc=5",
@@ -2999,7 +2987,19 @@
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uaXBnMjZ2RzBxX1hjTG9meXBmZWFXbTVTYWZqU2JOQzJNUkFuZU1xX203Q1JGdTAzRWM4eTJsVWptMFRMQ0ZIRFBvYWZfdkpPZ3lHaFVxTVplR295ME0xZG5IMEdPYkRlcnlobXBTZHNRbmJRMnRRSg?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWS1OaFdRWV9PUU9felJaaV9yZWM2VVNNdHlzWWJVQUQ0NTVwRm8ySXFySlBnczJmMWd3UHZDZzhfRUNCbjFGZ0VKc3V4WUVDUUhzUGRiUlB6eEswSGNJRXdIU1Y2bjdtVVc2Z093WE9RQXRIdXpzWk5WcjdOZXRMc29uTmNIcF9pS3NSbDFoNmFkNVdXWG1OVUQyNU92YUFseHc?oc=5",
     "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-    "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWkFCTHFuNks0OVY4XzU1YWJOOF92SklhN0gxY180UUV0ZFVXa1U2Nk1CTHBTUFgtckQ2Ti1uUFFaR3NEaDcxczBsWXhuRUQwcWVwaWxzaVlaaUZha2V4d2VFc0t4OEtIUFhOeXV6d00wbTlrbzBNUW9qZlpnQXhvSkxueXFpSS1wN2JpUGs0VWdZdw?oc=5",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWk5ZMXZtaTZVeE1TMDk4SkVRcW0teWRRb3h2WmhWSGNLRUZ0bjdtZ1I3OGd6NDFCMGUzZFhfakJ5dVJsS2xfNlFhZ2dKM3B3UTBiaVBIQjlpUTRCSDJBMHVHMVVHUDNhVnNYT09nbEJmZy1PRjdtSzdFallaclZRVTdXM0pMVnhvYXRiWjhISUdBY2dFS2trQlYtT280UEQyOXQ1LXNYVlpvekdnYTFBMEViNGgzbzFya3VwOHQ3dnhCX1NvdHNBQ25vY0pORmFm0gHWAUFVX3lxTE5YUGg1XzZUTzJ6TnFSVF9sRXBZMWF3dHFuQTRQenJmVFNERUZKTzhQMDYxdEo1X25BbWdFZDYwOEwzTm1PVk5uSFF0V1ZwdWZiLWJOVDg0QXBBYjdhZFBSUnBlMXFuY2VEdjh0bFJMUjZGUkw5WUJQYXAxbEhUSkJfYUdWcXdqWVlSVVE4QmpPZzNWOGtVMjFwZkF2YW1mWkZKVkY0TnZVQzVXRTczTHRQMW9CanVqbVlHUTZNWUo0TE8wdWh1U0JBcnJrMU0zVEl1ZGtEcHc?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSWNCd2VzODBic2RHUFhVX2hibjZxWU1HZWRBdUo4UjgxWWVHeVRUTGZTR3VHNjFyQ0dJemRjYTd1cTh6WnpoQzlFcGJHYVhLZHJVbE16VFVpRlFHSHBQdEY1cTJyM1EzUk96VHo2TDVTc3NiOGFhQ3VPb0lyYUhzVWNpSjFkMlRIXzF4SFlYUmwwdmNJOFcwckN1TVQtcEt3eVFua0dVbw?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yVmpWbmVFRVpzNk8xdXhfb3dFaHVHbDNrc2puTTliMzlnWDRPb1Y3eUVmekRKUmxJaUhzNnlHUTVSVHNpZXpCaUhQX2lnMmY4cW5xUlZhWTFXLUJSNW1Sb2xGZW9UZlhmWVl2Y29zUjlqNVAyN1E?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU1VyWWpjUjg5ZVRTd1Z2M18zMHNHSjJnZ1pJUFFnendCVDNCRUVtWkRsVTZJbGpaRFctaVhJLS1fUmhNUjFpQklLRTgtVzdudHkzXzYtUy12TkJzY0NfTjNURHFiYnQ4MVI4X3FmQ01LSGxTNmVhak5jNFFGU1hRWUV1U0NxaHlJVmpzeVhFc2gxVUp3UzIzMjREc0ZWZ25PR0pmWmk2eE9aX19KeU9uejhoaktKX09ma0UtSWJ4azBsS1FCbndLUF90ZXpGOGdtTm5wd1B6LTZOV3dISDNuWDBn?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IX0hLanRqTTJQTlRVc0g2b0dUSDBQalljNkF1RzNFcHlFZURxTWlDTUptV1BWSnc4aXBrUkVMUDNZdjNDOUlSUjBFRW5rejNhMDNjUmp4OUxDbmJncXp2LVN6MjItcWk2cDFhWHdpek1FZXppYlctTFR3?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNTBsY1BPbUdpUXNVeUIyZzl5MkVZTUtpb0FjUlRidW5qbjRHeUFTNkExelhhQnJvRF9GSGhHTVhkVWhWRUtRMGpoS2g3U1l3TTI1cVpfVXJPeUFXZW1rZmtaeHIzVXVpODNSVkdEeU1DOFhPT0YtQzktVmJWV1dvSXY3QzdiV2Y2TG5Rb1l3VVVuTkEzVnFQaExvMzZQWjZnZ1pNVjdZTnVDTkN5UmU4TnQyaVhVeEZUb2VMUmdn?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE94RGtPXzJFZWNSUmZkNXhTQ2JncFVoWjdvX2lzT2VGN1NycnFSNWt1eEgtR19LeUlvWVZGWVdCejUtOFRPMnBzc1dnaVM3TXFOZ0tOZ0pqcEVabG9GRndtQU1SVlctR2N6M0xkQy1pMDE?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW9PeWpuWmtCcjhZU2dVWnlJVzI4NGtOam9GXzhfd1pnRHlfQ0VTTFd6bS1TNlg5alRiaWJTNWlhX184N1Bmd1VTdmJhOWI3TkFVRTlHVGVYMHJwZl85NFhsZ1VYREpTNmtVN3UyOVVMWWZXWllEdF9SU1l3THdWaEhZTEl0OHlyQ0RlX0t3M3Rja0RS?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZVBzQldBZUp4eDJieUgxNUVVbFg4MlVfUmdQVGVfRlFsTUVrX1BfZU5vRUh5LUZLSTQ2Sk1LaDRiZDRhbGlPOUQzTUI1bTZCVEtBb0hLV29UV24tSGRtZzRuYS1JR1J2YnZBSlI5alp5ZnROUndCQnBwTmFHSXI1d1prZUU0Y2pqdnh3?oc=5",
+    "https://declauding.org/",
+    "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -3009,114 +3009,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-23T17:01:17.203435+00:00",
-      "k": [
-        "against",
-        "anthropics",
-        "back",
-        "claude",
-        "pushing",
-        "restrictions",
-        "scientists"
-      ],
-      "n": "why scientists are pushing back against anthropics claude ai restrictions",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T17:01:17.203435+00:00",
-      "k": [
-        "anthropics",
-        "better",
-        "could",
-        "evading",
-        "get",
-        "models",
-        "oversight",
-        "researchers",
-        "safety",
-        "warn"
-      ],
-      "n": "anthropics ai models could get better at evading oversight safety researchers warn",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T17:01:17.203435+00:00",
-      "k": [
-        "anthropics",
-        "cant",
-        "fully",
-        "humans",
-        "monitor",
-        "researchers",
-        "warn"
-      ],
-      "n": "researchers warn humans cant fully monitor anthropics ai",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T17:01:17.203435+00:00",
-      "k": [
-        "agents",
-        "anthropic",
-        "bbc",
-        "bypass",
-        "can",
-        "find",
-        "mechanisms",
-        "researchers",
-        "safety"
-      ],
-      "n": "researchers find anthropic ai agents can bypass safety mechanisms bbc",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T17:01:17.203435+00:00",
-      "k": [
-        "000",
-        "calls",
-        "cloudflare",
-        "cyberattack",
-        "december",
-        "hacking",
-        "jump",
-        "off",
-        "reports",
-        "response",
-        "takes"
-      ],
-      "n": "cloudflare reports 3 000 jump in cyberattack response calls in december as ai hacking takes off",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T17:01:17.203435+00:00",
-      "k": [
-        "also",
-        "becomes",
-        "next",
-        "openai",
-        "unusable"
-      ],
-      "n": "openai also becomes unusable what next",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-23T17:01:17.203435+00:00",
-      "k": [
-        "95b",
-        "engine",
-        "gib",
-        "inferrax",
-        "llm",
-        "metal",
-        "moe",
-        "running",
-        "rust",
-        "show"
-      ],
-      "n": "show hn inferrax rust and metal 4 1 llm engine running 95b moe in 23 gib",
-      "p": []
-    },
     {
       "fecha": "2026-12-23T17:01:17.203435+00:00",
       "k": [
@@ -9508,7 +9400,115 @@
       ],
       "n": "spacex used anthropic ai to train grok",
       "p": []
+    },
+    {
+      "fecha": "2026-12-31T07:01:09.168043+00:00",
+      "k": [
+        "deepseek",
+        "models",
+        "muse",
+        "only",
+        "open",
+        "pro",
+        "real",
+        "spark"
+      ],
+      "n": "muse spark open vs deepseek v4 1 pro real models only",
+      "p": [
+        "deepseek4"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T07:01:09.168043+00:00",
+      "k": [
+        "2026",
+        "explicitly",
+        "gemini",
+        "google",
+        "recruiting",
+        "team"
+      ],
+      "n": "google recruiting ad team explicitly for gemini 12 08 2026",
+      "p": [
+        "gemini12"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T07:01:09.168043+00:00",
+      "k": [
+        "around",
+        "bay",
+        "code",
+        "day",
+        "gemini",
+        "google",
+        "model",
+        "stolen"
+      ],
+      "n": "day around the bay google gemini 4 model code stolen",
+      "p": [
+        "gemini4"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T07:01:09.168043+00:00",
+      "k": [
+        "bet",
+        "change",
+        "chip",
+        "could",
+        "ipo",
+        "openai",
+        "story"
+      ],
+      "n": "openai s chip bet could change its ipo story",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-31T07:01:09.168043+00:00",
+      "k": [
+        "anthropic",
+        "backs",
+        "ceo",
+        "computing",
+        "confirms",
+        "law",
+        "research",
+        "security",
+        "target",
+        "too",
+        "tying",
+        "was"
+      ],
+      "n": "anthropic confirms it was a target too ceo backs law tying ai research computing to security",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-31T07:01:09.168043+00:00",
+      "k": [
+        "claude",
+        "data",
+        "request",
+        "your"
+      ],
+      "n": "request your claude data",
+      "p": []
+    },
+    {
+      "fecha": "2026-12-31T07:01:09.168043+00:00",
+      "k": [
+        "another",
+        "anthropic",
+        "finch",
+        "glistening",
+        "replaced",
+        "spyware",
+        "summit",
+        "umber"
+      ],
+      "n": "anthropic replaced the spyware umber finch with another glistening summit",
+      "p": []
     }
   ],
-  "ultima_pasada": "2026-12-30T22:01:11.425478+00:00"
+  "ultima_pasada": "2026-12-31T07:01:09.168043+00:00"
 }
