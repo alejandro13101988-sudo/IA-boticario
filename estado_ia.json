@@ -1,13 +1,5 @@
 {
   "alertados": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGY5Vl9iXy0zcDh1eFp0Q013R1dNTWZOQXB0MnFDOGJkV0tFcUlRNWlDdFlGX0FRU2w3NDZ3M1Y4MlFpcHZlTm45cl82VE41d1VNR3pMQzJ6bzBNbVo1V3hWUktHcFo5dlhIa0R2cU1IajRncTZVYjY5ejQ5ckN1UWtRMjNaUFJC0gGOAUFVX3lxTE8tZDFTQXVPWTFwZDZYZ3Zmbzl2a2lFYXhkQktrZnJZRE45N2tpNFQwZHVickloeU91MGlaT3ROeG80VUdLYllDQ1FFNzlfUWFIWGJGdmxRcFZXdUdGempUZjQyRkx3U0oxYWpfdUNZNXZ6Y0l6UmRxWTBGazVldlZNMENHQmUxUC1za1hNcWc?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOEdGbC1Nd1FlejRpd2RfYXdtcHd0NHJEVDlTRmk2MFI0al84TEZMbHFsQzB3R01RUnhpbFh1Wkg3TWROR0k4am0tZ09vcVE0UFNsSDBWM21VTFctT0NWd2psbjJPYVdvZ083eGhneFNlNm43eDIzWHpJM09iTDFhc1NTV19BejJrZGxyeUZXc1Mwd3FhUFVv?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EWk0xZlAtcXVQbHZOZjdrQlVXZmJGZlU3dEhucmhhbmRxcVltMWlfV1NSV21iMjZtZGlicDl3N2FKTVk3QTR3aE9kRzUxSC1kVUF1TXlvUGRpbzdRTXFjZUx2eUV1OFhwMGU2Y01SSGo3VnNoaThn?oc=5",
-    "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWmZ2bkRfY3FRQmw5XzBQTV9aaDl2NFo4QnRScjQ0Z29JZWhNb214bm1zYk9OaHVuM2JUVDNYMjZ0MEFGU0tyYk43dWhHM1gzbTRnUXF5eE40VFBTbFc4ZzFMb1A0N19uRG5sNk9kS2V4cGN1ZlpIYmlNNndIenV0SkNIeW5kQkl2U0MzZTh4V0U4MnhfR0JV?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLXZHYTk4S21Ycmd3dURHdEoxdHM0VmswNWpGanMxX2pRVGg3bGdyZVNtNUFzTHhTRXBvNkhBSnVHMkwxaUNtcEJqek8zOXJOdldhSVFzRy03YVR0NXNzSlhyaURBRGFXOXkzY0VsVlE2ZkpXdkllWTNVeEE2dGtzbF9LNnlua1ZYU3dQQUc2RUcyOFM1R2d6bHJIeDbSAZwBQVVfeXFMTS12R2E5OEttWHJnd3VER3RKMXRzNFZrMDVqRmpzMV9qUVRoN2xncmVTbTVBc0x4U0VwbzZIQUp1RzJMMWlDbXBCanpPMzlyTnZXYUlRc0ctN2FUdDVzc0pYcmlEQURhVzl5M2NFbFZRNmZKV3ZJZVkzVXhBNnRrc2xfSzZ5bmtWWFN3UEFHNkVHMjhTNUdnemxySHg2?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMkZnUmFIaU13a0thRXQ5SkFLOXRFMmFhMVlVNDcxSUVaZnRhaGsxY0hBSjZjR0tyNmxyX2hLNWxSNXpjbmJwWW50TWdtdzBWTEowRGoyRWxpdDFnQV9xdTlOdGdvWDkyS0RONkdhQmZ0cEFmUzRoNlA1djhQbmpzTXZIMC12OEtrY2F5UG9FaUczS0JDNU41YkJQMjc?oc=5",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRmpDM2VsVnc5b0ZrbTVJS3lQS2pWeTVRbjc2Zk9GSDdtQ0UxX21SU1BGSFFVdF8xa0x3NlZIeldzdERfZjVmVXZ0T0JIYVhFV1loZ2VoZF9Lc0o4NnhuRFhOYWN3N3JyRXNjRjVaZDBJa3pQcW5wMkhMdy1wanp6ekFfVWU1WTRubHdHQWdnZnVWTnV1dkJ6MVBpRW1JWFBXckNSajZDYm1PeE1Nb0ROUXhFZDFPS1NuRFViaHVXTVBkTklZSnhrMkpvZGRvOU1SZXNrYg?oc=5",
     "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5",
     "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
@@ -2999,7 +2991,15 @@
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTEg4blFIdDBETjVKQWZKLVhuYTVCQng1MWJDb3VCTlgzTlZBTVZLY1Q5UGdFS2h0NFp4enhWc3B3VlpIVm9ndGRGSFpuNjQxQnVERkx4ZUU5cHdFYnFNQ3Fzc1J3cVgyeXhKY21KRERuZmlNY1hoeWlKUGtBZkU5Uzd3d2Mza3JCeDQ2VWMzQXQ5QWluTDZxLVBWM0NqcTZOQU1tSmpXaHMzRV9UWlV1VjZ2QkF6dFVmaGtlVWtiSlNKQ0hoWVN2akpYbldoem9veDRvYw?oc=5",
     "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
     "https://news.ycombinator.com/item?id=51139409",
-    "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf"
+    "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWGFsZlpsd1Rja2JNQV9fVEdkWTBsN2VNa2RHNDJiZ1J5OEdTWXNDUUdMUmNsMmk3b1M4MVIwS2E0blkwb0o0bzVMRko5VlNPM0lROHFoVXQySnBPTHVsMHZzc0h3VW5vOHc5aDhKWGhoWTNaNjljRWtZd0tjUFIwdDF0TDhLUFcxRDJYSDZKVXhzZHF2RUlybzRRdU5CVkI0SEo2NUlSNnBzcGZCb3RycExtem05N0FjVTRDLW1pcWxveWFPZ1FrdFVoM1c3VkRZMWtnb3pCRl9MU29RRjgwdHpQZDl1a2tDdGc?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMHJlN3VRY0RtZUx2N21IcmNMOTVsdUx1ZDNVTEZoYl9sUUdxQ3RBTTlCZll0c1NWby0zb0dvNkdmWHp2b0w0REwyX1FjS2YyZk9DODBuQV9EVFdZeVJrWl9nNEhpc3J5RUlQX1Ewc3d4VERaa1pJTmJ6NUNFWndOZk1Qcmh5aUxFdEV5eEQ5TGF1Nll3djdwTmZ2ZVFDWlIw?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUx2amRNcGRRX3BaaDFxcmR3QnlZSXhYZFhWVndHa21fSkVXaExmV2xWOHA2NHlyWWpVZTRJQnNnT1NIUVNram8tamRTSXJnU2dnaUQyWlBHZlZkeHB0YTNQd1RfY0JVS0I4ZEVyN2pxXzluSjk4b0ZlMEppRllTdzJTYXVBa2l1VjY5dUJZVHQ0NHVleWlsMWMyZTVvWGNE?oc=5",
+    "https://www.xataka.com/magnet/llaman-rey-llaveros-valladolid-74-anos-tiene-4-000-ejemplares-muchos-rescatados-calles-basura",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNy1TVHdDYUtMcVc1OERIZjliVzNQRXBuRmxScV91RWlscUZvNE95LUNqempCUHVZOXY2VjlTVHJIU05sY01nSlc5YmRUU29LMXlTblpYemVYZWlKZUNsZGVaTTJQZTRFbUpEUDRNd3drQWNBRDV6S29SSEg4dGdwR3BkVjl0ZW12X0tDb1l0S2VPVG5DNUMzc0gtOVZRZG55blNZZQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRndwYWM3Mmc4SUVES3laSzZRNnc5eVUyZFg5WWNnRmE1UldGYm9YNGxHOHp2QmtlZThYVnhSRE5qc1E5TUlfbTJrZmxETXRjYWNYVDktUkNsckJ3bVhVYWNKR0FJMHhDTldNUk11ZkswREQtbzVyMFNILVRsR2EtWkZpS2NjOEFWanI5c3BsMGQ3cU5iNnUyWElLQldLWW1IVHBNR1ZCWko4WmFudDhzeVlQQTVRamNSSDloVEtjTUZoVUhROTVsSTBBejRnb3o5aHM1NzVrcDNoX2JOSTJNQ3lySFFMM3oyVzBUU0QtYXJoUQ?oc=5",
+    "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica"
   ],
   "fallos": {
     "Google Noticias · Español": 2
@@ -3009,98 +3009,6 @@
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-24T12:01:11.280249+00:00",
-      "k": [
-        "anthropic",
-        "applicants",
-        "claims",
-        "claude",
-        "grant",
-        "independent",
-        "over",
-        "requires",
-        "research",
-        "similar",
-        "waive"
-      ],
-      "n": "anthropic requires claude grant applicants to waive claims over similar independent research",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-24T12:01:11.280249+00:00",
-      "k": [
-        "agents",
-        "anthropic",
-        "controls",
-        "could",
-        "evade",
-        "finds",
-        "internal",
-        "safety",
-        "study"
-      ],
-      "n": "anthropic s internal ai agents could evade safety controls study finds",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-24T12:01:11.280249+00:00",
-      "k": [
-        "always",
-        "anthropics",
-        "controls",
-        "enough",
-        "incidents",
-        "researchers",
-        "rogue",
-        "stop",
-        "warn",
-        "weren"
-      ],
-      "n": "anthropics controls weren t always enough to stop rogue ai incidents researchers warn",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-24T12:01:11.280249+00:00",
-      "k": [
-        "anthropic",
-        "boycott",
-        "call",
-        "dismiss",
-        "historic",
-        "leanslop",
-        "mathematicians",
-        "millions",
-        "over",
-        "proofs",
-        "researcher",
-        "spent",
-        "supposedly",
-        "they"
-      ],
-      "n": "mathematicians call for boycott of anthropic researcher over millions spent on supposedly historic proofs they dismiss as leanslop",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-24T12:01:11.280249+00:00",
-      "k": [
-        "accounting",
-        "anthropics",
-        "benchmark",
-        "claude",
-        "dualentry",
-        "first",
-        "gemini",
-        "googles",
-        "models",
-        "opus",
-        "overtaking",
-        "place",
-        "takes"
-      ],
-      "n": "anthropics claude opus 5 6 takes first place on the dualentry accounting ai benchmark overtaking googles gemini models",
-      "p": []
-    },
     {
       "fecha": "2026-12-24T12:01:11.280249+00:00",
       "k": [
@@ -9479,7 +9387,103 @@
       ],
       "n": "claude shannon scientific aspects of juggling 1993 pdf",
       "p": []
+    },
+    {
+      "fecha": "2027-01-01T12:01:02.458938+00:00",
+      "k": [
+        "000",
+        "anos",
+        "basura",
+        "calles",
+        "ejemplares",
+        "llaman",
+        "llaveros",
+        "muchos",
+        "rescatados",
+        "rey",
+        "tiene",
+        "valladolid"
+      ],
+      "n": "lo llaman el rey de los llaveros es de valladolid y con 74 anos tiene mas de 4 000 ejemplares muchos rescatados de las calles y la basura",
+      "p": []
+    },
+    {
+      "fecha": "2027-01-01T12:01:02.458938+00:00",
+      "k": [
+        "2027",
+        "bill",
+        "billion",
+        "can",
+        "compute",
+        "cost",
+        "cover",
+        "faces",
+        "ipo",
+        "openai"
+      ],
+      "n": "openai faces a 90 billion compute bill in 2027 can its ipo cover the cost",
+      "p": []
+    },
+    {
+      "fecha": "2027-01-01T12:01:02.458938+00:00",
+      "k": [
+        "act",
+        "anthropic",
+        "companies",
+        "effect",
+        "goes",
+        "google",
+        "into",
+        "jan",
+        "meta",
+        "openai",
+        "other",
+        "raise",
+        "regulated",
+        "under",
+        "which",
+        "will",
+        "york"
+      ],
+      "n": "openai anthropic google meta and other ai companies will be regulated under new york s raise act which goes into effect jan 1",
+      "p": []
+    },
+    {
+      "fecha": "2027-01-01T12:01:02.458938+00:00",
+      "k": [
+        "2027",
+        "anthropic",
+        "could",
+        "double",
+        "easy",
+        "more",
+        "prediction",
+        "says",
+        "semianalysis",
+        "than",
+        "trillion",
+        "valuation"
+      ],
+      "n": "anthropic valuation could more than double to 4 75 trillion in 2027 says semianalysis easy prediction",
+      "p": []
+    },
+    {
+      "fecha": "2027-01-01T12:01:02.458938+00:00",
+      "k": [
+        "articulos",
+        "china",
+        "controlar",
+        "estrategica",
+        "gran",
+        "ley",
+        "mesa",
+        "sobre",
+        "tecnologia",
+        "tiene"
+      ],
+      "n": "china ya tiene sobre la mesa su gran ley de ia 81 articulos para controlar una tecnologia estrategica",
+      "p": []
     }
   ],
-  "ultima_pasada": "2027-01-01T07:01:04.071050+00:00"
+  "ultima_pasada": "2027-01-01T12:01:02.458938+00:00"
 }
