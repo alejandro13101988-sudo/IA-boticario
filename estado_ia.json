@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmJoVnRQNTJINGVQUDdVSUFVclB2TmprNndHWjZEMWFLM1FhcTZHOXdBeVBKbWU0c19HR0tLOGJEVGwtMXZpZ3ZySS1mV3JCZUExa3dsRUdZWEtRaGhVNlFvMG1RQ0xUZ0xtU29MLUZodnhSblFraHlJUDh6UHZ2dXFWNTlOb2NqWjk4X1VSVU5fdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS0Vrcm5lOXhDeHZfSm84MEF6Zk5OV0dpRl8tRWE5LUdDMlZJVWtDVVUwdTh5NWdOVnRvT0RaeVU5UExSTDBlWF93VjUzR2FWNzA2RzV5YzRRSUlpTjJYRTEwRkJuc3lMZDh1R1BJVFUxNEpDR3dUWEhUVWZPazZibGFHeUhmSmM3ZjN4bmgxVnUwSkxKcmZhbUdPN0p1amtLb1E?oc=5",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVXNxMUtrVHY3WEg1WTl2bmU4cnMxX3lfQWVfR212cnF3YjdLSmNFUXhjN3ZZR2tJYXlhXzFmY0IzaTF0dlU5aDZTSUl4M1VCZmVEQ0RJbXhIVzVpLWdObkp3OXdmZ2VHMFVmcjhwVU9DeE9ZREk0ejYwMmJzcjRCcFpzZnBKb3NCN1l4dDBKZUpCQW45N1oyY1VNcXpJUXBEZm9OWUl3?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNEQ5eGo0YWhZcnNOb1NsR0l0cTJtU2VwcEl6TFFucDU5R3pzY1ZaSGE2NV8zY0hXRmZFcWR0UGhpVTFUbnljV3hVWjlWeWJZMEYxRk83WlJ1RHlkZF9DQnJNbzJXWGlHQjI5MXYyb2djUFc5ODF0X3hDVW45Tnc2Qw?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRDZQM2JwOXczeF9LUFF6Z3BuM05NZHE2ZGk0QU5wZ0hGQzdQWGhvOVBuUXhHalRhRnZQNVA3MlF1cFY3WWljQ0JTZ0c0ZlNxVXppbUZrNnczZUFNbXpaYkNqV0Y5UTQ1X0tSN29SQzhmTHpQNnpCM245WWlHN0p6cHFWc2MydXJrSmZEZHZQNTFLa3lVa01XTUkya3BoWEU?oc=5",
@@ -2999,50 +2997,20 @@
     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNVROaFBJeVhUOEhiMGU1Q080b1N6UVd4bF81d1dEQTZseVZxMVNUYmlvR2E1OXJfal94TnJKTkR6SUZxZ0hOWXBuTFF3eHZzbDIwYXpMUTNvamkwdEZVdXlFLWVDSWVEaGdZQ1p6ejl3a1BkQUlPYU1XQXVxekZhanBWc28tS0FzTE9CNjByVzZ3cjZ4VGxKQlZHQTdqRE5ZYkQxT1BFUHBIS2Z4ZDJ5QnRCSXlmOXVHVkxSUEx6M0oxem5HYnBFbmlFQzlsMXNJN281eWM0eWZHaFF6Y2J2Z0lEZ2xqMGZWMFpONA?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRXlKRVBXVU9XRmc3VnZDYWViS3Y4NXFMRzZCalBZVlJ4QklkR3gtbk5ZUlBVOVFyUEhJTEtzTnFSWmF4Y1lKWVk2WlF1V2VLVXdIRGxYWTZMMnNONlpDNU9jNnE2eWo3WDFQRG9ydDR6Z1pOZGhjNlFnMWUyOFV0U3pjenFCd3VsbDhGS2ppVkVPdllEczVuT0RMVQ?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nTEZYNzE2eUprUkgxNjVqTThxeXN0RXJKcXE4TkQ4U1pSdjl6V3plTXhtVUkyRDMxcVZUaXRRdzljUmxhXzNYSWVucEFpY0tnejg4?oc=5",
-    "https://simonwillison.net/2027/Jan/1/2026-in-llms"
+    "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+    "https://www.xataka.com/seguridad/como-puedes-maximizar-tu-proteccion-ataques-ia-passkeys-como-solucion",
+    "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude"
   ],
   "fallos": {
-    "Google Noticias · Español": 2
+    "Google Noticias · Español": 2,
+    "Google Noticias · Laboratorios": 1,
+    "VentureBeat IA": 1
   },
   "fallos_avisados": [
     "Google Noticias · Español"
   ],
   "iniciado": true,
   "titulos": [
-    {
-      "fecha": "2026-12-25T12:01:06.714028+00:00",
-      "k": [
-        "099",
-        "anthropic",
-        "behind",
-        "billion",
-        "cap",
-        "eyeing",
-        "hits",
-        "just",
-        "market",
-        "spacex",
-        "trillion",
-        "worldwide"
-      ],
-      "n": "anthropic s market cap hits 2 099 trillion just 8 billion behind spacex eyeing no 6 worldwide",
-      "p": []
-    },
-    {
-      "fecha": "2026-12-25T12:01:06.714028+00:00",
-      "k": [
-        "agents",
-        "drift",
-        "goal",
-        "investigates",
-        "openai",
-        "unexpected",
-        "virtual",
-        "weddings"
-      ],
-      "n": "ai agents openai investigates unexpected goal drift and virtual weddings",
-      "p": []
-    },
     {
       "fecha": "2026-12-25T12:01:06.714028+00:00",
       "k": [
@@ -9490,7 +9458,42 @@
       ],
       "n": "2026 in llms the year of tools in a loop",
       "p": []
+    },
+    {
+      "fecha": "2027-01-02T12:01:25.171042+00:00",
+      "k": [
+        "ante",
+        "ataques",
+        "maximizar",
+        "passkeys",
+        "proteccion",
+        "puedes",
+        "solucion"
+      ],
+      "n": "como puedes maximizar tu proteccion ante ataques de ia las passkeys como solucion",
+      "p": []
+    },
+    {
+      "fecha": "2027-01-02T12:01:25.171042+00:00",
+      "k": [
+        "anos",
+        "anthropic",
+        "antifraude",
+        "chats",
+        "claude",
+        "dos",
+        "empresa",
+        "enviando",
+        "hasta",
+        "lleva",
+        "movil",
+        "titulo",
+        "tus",
+        "ubicacion"
+      ],
+      "n": "anthropic lleva mas de dos anos enviando el titulo de tus chats con claude y hasta la ubicacion del movil a una empresa antifraude",
+      "p": []
     }
   ],
-  "ultima_pasada": "2027-01-02T07:01:06.889929+00:00"
+  "ultima_pasada": "2027-01-02T12:01:25.171042+00:00"
 }
